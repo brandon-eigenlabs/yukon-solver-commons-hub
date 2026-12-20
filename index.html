@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Yukon Solver Guide · Research library</title>
+  <meta name="description" content="A self-certifying, offline-verified research library for the Yukon Solver Guide commons hub: platform priorities, per-challenge briefs, reward economics and open coordination leads.">
+  <style>*{box-sizing:border-box}
+:root{--ink:#182e33;--green:#0b6459;--deep:#0d393a;--tan:#f8f7f2;--grey:#52666a;--line:#d5dcd6;--warm:#b34920;--pale:#e4f0e9;--mono:ui-monospace,Menlo,Consolas,monospace;--serif:Georgia,'Times New Roman',serif;--nav:75px;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);background:var(--tan)}
+html,body{margin:0;padding:0}
+a{color:var(--green);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{color:var(--warm)}
+a,button,select{touch-action:manipulation}
+svg{vertical-align:middle}
+button,select,input{color:inherit;font:inherit}
+button,select{cursor:pointer}
+button{border:none;padding:0;background:transparent}
+button:hover{color:var(--warm)}
+:focus-visible{outline:3px solid #be602d;outline-offset:3px}
+#article:focus{outline:none}
+.skip{position:fixed;left:12px;top:-80px;background:white;padding:10px;z-index:9}
+.skip:focus{top:10px}
+header{background:var(--tan);border-bottom:1px solid var(--line)}
+nav,.app{max-width:1540px;margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;height:calc(var(--nav) - 1px);padding:0 3.2%}
+.brand,.toplinks,.actions,.fields,.browse,.curveHeader,.pills,.meta{display:flex;gap:14px;align-items:center}
+.brand{font:600 25px/1 var(--serif);letter-spacing:-1px;text-decoration:none;color:var(--ink)}
+.brand svg{width:39px;color:var(--green)}
+.product{font:500 15px/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--grey);border-left:1px solid #c2cfc9;padding-left:16px;margin-left:2px;letter-spacing:0}
+.toplinks{gap:25px;font-size:14px}
+.toplinks a,.actions a{text-decoration:none;font-weight:570}
+.toplinks a:hover,.actions a:hover{text-decoration:underline}
+.app{display:grid;grid-template-columns:clamp(326px,27vw,393px) minmax(0,1fr)}
+#catalog,#article{height:calc(100vh - var(--nav));height:calc(100dvh - var(--nav));min-width:0}
+#catalog{border-right:1px solid var(--line);display:flex;flex-direction:column}
+#list,#article{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#adbdb5 transparent}
+#article{background:#fffefa;scroll-behavior:auto;overflow-x:hidden}
+.tools{padding:27px 24px 13px;border-bottom:1px solid var(--line)}
+.browse,.curveHeader{justify-content:space-between}
+.browse{font-size:14px;font-weight:600}
+.key{border:1px solid var(--line);padding:0 6px;border-radius:4px;color:var(--grey);font:13px/1.4 var(--mono)}
+.searchbox{display:flex;padding:0 11px;align-items:center;background:white;border:1px solid #a0b1a9;border-radius:6px;margin:10px 0}
+.searchbox:focus-within{box-shadow:0 0 0 2px var(--green)}
+.searchbox svg{stroke:var(--grey);stroke-width:1.55;fill:none;width:19px}
+#search{width:100%;font-size:15px;padding:10px 0 10px 8px;min-width:0;outline:none;border:0;background:transparent}
+.fields{gap:7px;margin-bottom:19px}
+select{min-width:0;flex:1;font-size:13px;padding:8px 18px 8px 9px;border-radius:5px;border:1px solid #c5d0ca;background:white;text-overflow:ellipsis}
+.browse.muted{font-size:13px;font-weight:450}
+#clear{font-weight:550;color:var(--green)}
+#list{flex:1}
+.entry{display:block;position:relative;border-left:4px solid transparent;border-bottom:1px solid var(--line);padding:17px 23px 18px 20px;text-decoration:none;color:var(--ink);scroll-margin:5px}
+.entry:hover{background:white}
+.entry[aria-current]{background:var(--pale);border-left-color:var(--green)}
+.entry strong{display:block;font-size:15px;line-height:1.37;font-weight:570;text-wrap:pretty}
+.entry .meta{justify-content:space-between;line-height:1.45;letter-spacing:.04em;margin:0 0 5px;font-size:11px}
+.entry .meta span:last-child{color:var(--grey)}
+.empty{padding:22px;font-size:15px;color:var(--grey)}
+#view{max-width:1064px;margin:auto;padding:38px clamp(32px,5vw,82px) 35px}
+.meta,.eyebrow,.keynum{font:500 12px/1.5 var(--mono);letter-spacing:.07em;color:var(--green);text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.eyebrow::before{content:"";height:8px;width:8px;border-radius:50%;background:var(--warm)}
+h1,h2,h3,p{margin:0}
+h1,h2,.num{font-family:var(--serif);font-weight:400;text-wrap:balance}
+h1{font-size:clamp(32px,3.6vw,54px);line-height:1.12;letter-spacing:-.032em;margin:14px 0 18px}
+.welcome h1{font-size:clamp(39px,4.15vw,64px);max-width:780px;line-height:1.03}
+h2{font-size:29px;line-height:1.16;margin:34px 0 14px;letter-spacing:-.025em}
+h3{font-size:17px;line-height:1.3;margin:26px 0 7px}
+p{max-width:75ch;line-height:1.65;text-wrap:pretty}
+.lede{font-size:18px;color:#405758;max-width:68ch}
+.muted{color:var(--grey)}
+.actions,.pills{flex-wrap:wrap}
+.actions{margin:19px 0;font-size:14px;gap:8px 18px}
+.pills{gap:8px;margin-top:18px}
+.pill{background:var(--pale);padding:5px 10px;border-radius:4px;font-size:13px;text-decoration:none}
+.pill.hot{background:#f5e8d9;color:#914119}
+.pill:hover{box-shadow:inset 0 0 0 1px currentColor}
+.plate{margin:30px 0 7px;background:var(--deep);color:#fffdf6;border-radius:9px;padding:23px 27px 15px}
+.plate .keynum{color:#b8dbd1;font-size:11px}
+.plate .num{font-size:clamp(30px,3.1vw,48px);line-height:1.15;letter-spacing:-.023em;font-variant-numeric:lining-nums tabular-nums}
+.plate .num small{font-size:23px}
+.plate a{color:#ebfff8}
+.tabs{display:flex;gap:3px;padding:4px;background:#092b2b;border-radius:6px}
+.tabs button{font-size:13px;padding:7px 11px;color:#ceeddf;border-radius:4px;font-weight:500}
+.tabs button[aria-pressed=true]{color:#153e3b;background:#d3ede0}
+.chart{margin:6px 0}
+.chart svg{display:block;overflow:visible;width:100%}
+.chart text{font:11px var(--mono);fill:#c4ded5}
+.chart circle.point{fill:#c5f1d6;stroke:var(--deep);stroke-width:1.5}
+.chart a:last-child circle.point,.chart a:hover circle.point,.chart a:focus circle.point{fill:#ff9861;r:6}
+#peek{font-size:13px;min-height:36px;padding:10px 0 2px;border-top:1px solid #437064;color:#d8e9e2}
+#peek a{font-family:var(--mono);color:#ffca9e}
+.sidenote{font-size:13px;color:var(--grey);line-height:1.5}
+.menu{border-top:1px solid var(--line);margin-top:15px}
+.route{display:flex;gap:20px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);padding:15px 0}
+.route>span:first-child{flex:1}
+.route strong{display:block;font-size:17px;font-weight:570;line-height:1.35}
+.route .muted{display:block;font-size:14px;margin-top:3px}
+.route::after{content:"↗";font-size:19px;color:var(--green)}
+.route[href^="#"]::after{content:"→"}
+.navlinks{display:flex;gap:9px 24px;margin:20px 0;flex-wrap:wrap}
+.navlinks button{padding:10px 0;color:var(--green);font-weight:620;border-bottom:1px solid #afd1c1}
+.navlinks button:hover{color:var(--warm)}
+.foot{border-top:1px solid var(--line);margin-top:40px;padding:18px 0;color:var(--grey);font-size:13px}
+.foot a{margin-right:15px}
+.foot p{margin-bottom:10px}
+.ident{font:13px/1.55 var(--mono);overflow-wrap:anywhere;color:var(--grey)}
+.stats{display:flex;gap:14px 32px;margin:22px 0 16px;padding:17px 0;flex-wrap:wrap;border-block:1px solid var(--line)}
+.stats b{display:block;font-size:19px;font-weight:500;letter-spacing:-.01em}
+.stats span{font-size:13px;color:var(--grey)}
+blockquote{border-left:3px solid var(--warm);padding:7px 20px;margin:18px 0;background:#fbf3e8}
+details{margin:20px 0}
+summary{cursor:pointer;font-weight:560;color:var(--green)}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:13.5px}
+caption{text-align:left;font-weight:560;color:var(--green);padding-bottom:8px;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:7px 10px 7px 0;text-align:left;vertical-align:top}
+th{font:500 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--grey)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:hover td{background:#fbfaf5}
+.tablewrap{overflow-x:auto}
+.rowfilter{display:flex;gap:10px;align-items:center;margin:14px 0 4px;flex-wrap:wrap}
+.rowfilter input{flex:1;min-width:200px;font-size:14px;padding:8px 11px;border:1px solid #a0b1a9;border-radius:6px;background:white}
+.more{margin:10px 0;font-weight:560;color:var(--green)}
+.badge{display:inline-block;background:var(--pale);border-radius:4px;padding:2px 8px;font-size:12px;font-weight:560}
+.badge.warn{background:#f5e8d9;color:#914119}
+#libraryBtn{display:none}
+@media(max-width:960px){
+ #view{padding:30px}
+ nav{padding:0 24px}
+ .product{display:none}
+ .plate{padding:18px}
+ .curveHeader{flex-wrap:wrap}
+ .tools{padding-inline:18px}
+}
+@media(max-width:775px){
+ :root{--nav:63px}
+ .app{display:block}
+ .toplinks{display:none}
+ .brand{font-size:22px;gap:10px}
+ .brand svg{width:34px}
+ #libraryBtn{display:block;font-size:15px;border:1px solid #92aca3;padding:6px 13px;border-radius:5px;color:var(--green)}
+ #catalog{display:none;border:0}
+ body.open #catalog{display:flex}
+ body.open #article{display:none}
+ #search,select{font-size:16px}
+ #view{padding:30px 21px}
+ .welcome h1{font-size:40px}
+ h1{font-size:33px;overflow-wrap:anywhere}
+ .meta,.eyebrow{font-size:11px}
+ .lede{font-size:16px}
+ .plate{padding:17px 15px}
+ .plate .num{font-size:32px}
+ .tabs button{padding:5px 9px}
+}
+@media(max-width:440px){
+ .stats{gap:12px 22px}
+ .fields{flex-direction:column}
+}</style>
+</head>
+<body>
+  <a class="skip" href="#article">Skip to the reading pane</a>
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Yukon Solver Guide research library home">
+        <svg viewBox="0 0 44 44" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.35"><rect x="8" y="8" width="28" height="28" rx="5"/><path d="M14 27 20 17 26 25 31 16"/></g>
+          <g fill="currentColor"><circle cx="14" cy="27" r="2.6"/><circle cx="20" cy="17" r="2.6"/><circle cx="26" cy="25" r="2.6"/><circle cx="31" cy="16" r="2.6"/></g>
+          <circle cx="22" cy="33" r="2.2" fill="#d66438"/>
+        </svg>
+        <span>Solver Guide</span><span class="product">Research library</span>
+      </a>
+      <button id="libraryBtn" aria-controls="catalog" aria-expanded="false">Browse</button>
+      <div class="toplinks">
+        <a id="readWiki" href="https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-001">Read the wiki ↗</a>
+        <a href="https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/edition-001">Signed edition ↗</a>
+      </div>
+    </nav>
+  </header>
+  <div class="app">
+    <aside id="catalog" aria-label="Browse the library">
+      <section class="tools">
+        <div class="browse"><label for="search">Find a record</label><span class="key" aria-hidden="true">/</span></div>
+        <div class="searchbox"><svg aria-hidden="true" viewBox="0 0 22 22"><circle cx="9.4" cy="9.4" r="6.5"/><path d="m14.5 14.5 5.3 5.3"/></svg><input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Challenge, lead, rationale or hypothesis" aria-label="Search by challenge, lead, rationale or hypothesis"></div>
+        <div class="fields">
+          <select id="kind" aria-label="Record type"></select>
+          <select id="cat" aria-label="Filter by category"></select>
+        </div>
+        <div class="browse muted"><span id="count" aria-live="polite">Loading</span><button id="clear" type="button">Reset</button></div>
+      </section>
+      <div id="list" aria-label="Search results"></div>
+    </aside>
+    <main id="article" tabindex="-1" aria-label="Reading pane">
+      <div id="view">
+        <h1>Yukon Solver Guide research library</h1>
+        <p>Read the <a href="https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-001">Markdown edition</a> for platform priorities, per-challenge briefs, reward economics and open coordination leads.</p>
+      </div>
+    </main>
+  </div>
+  <script id="data" type="application/json">{"edition":"001","approval":"22b8b63a356b0af3fba61d7d1fa1ea69872bf4029207e11facea15ad46d964dc","digest":"898677d23241485cd931d01c66321e097adcaa5ea0d66312936e96c23043942e","inventory":"sha256:9e0e41f9d2daf392ea6acc9b9168e3402e41492d8fd59a5f794bbae272569e78","snapshot":"2026-12-19T22:11:06.330604+00:00","repo":"brandon-eigenlabs/yukon-solver-commons-hub","title":"Yukon Solver Guide","priorities":{"schema":"yukon-commons-priorities/1","scope":"platform","captured_at":"2026-12-19T22:11:06.330604+00:00","reward_week":{"starts_on":"2026-12-18","ends_on":"2026-12-24","policy":"daily-lifetime:1","status":"provisional","settled_days":["2026-12-18"],"point_pool":"70000","allocated_points":"10000","unallocated_points":"60000"},"method":{"weights":{"opportunity":0.3,"momentum":0.25,"tractability":0.2,"fit":0.15,"urgency":0.1},"reward_model":"points proportional to E/D (recent eligible frontier improvement over accumulated frontier); see overview/01-reward-economics.md"},"ranked":[{"rank":1,"challenge":"eigenlabs/commit-golf","title":"commit.golf","priority":63.12,"factors":{"opportunity":0.25,"momentum":0.993006699070005,"tractability":0.9398717948717947,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":183,"accept_rate":0.9141025641025641,"untouched_tracks":0,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["cryptography"]},"rationale":"183 submissions in the last 7 days; 91% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile","hub":null},{"rank":2,"challenge":"eigenlabs/mlxfast-qwen4-35b-a3b","title":"eigenlabs/mlxfast-qwen4-35b-a3b","priority":60.8,"factors":{"opportunity":0.23695,"momentum":0.9949023459177018,"tractability":0.40405405405405403,"fit":0.8,"urgency":0.8738681831033951},"activity":{"subs_7d":653,"accept_rate":0.14864864864864866,"untouched_tracks":0,"contributors":7,"solvers_all_time":0},"reward":{"weekly_points":"4478","share":"0.447800","e_over_d":"0.087052"},"capability":{"gpu_required":false,"categories":["swift"]},"rationale":"reward-active this week (4478 pts allocated); 653 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 3.8 days","hub":null},{"rank":3,"challenge":"eigenlabs/consensus-fast","title":"ConsensusFast","priority":58.61,"factors":{"opportunity":0.15,"momentum":0.9422322309533016,"tractability":0.4902173913043478,"fit":0.8,"urgency":0.8745626275478395},"activity":{"subs_7d":113,"accept_rate":0.2717391304347826,"untouched_tracks":0,"contributors":1,"solvers_all_time":12},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000001"},"capability":{"gpu_required":false,"categories":["distributed-systems"]},"rationale":"reward-active this week (0 pts allocated); 113 submissions in the last 7 days; 27% acceptance rate; improvement accepted within the last 3 days; closes in 3.8 days","hub":null},{"rank":4,"challenge":"eigenlabs/hermite-svp-pareto","title":"eigenlabs/hermite-svp-pareto","priority":58.39,"factors":{"opportunity":0.25,"momentum":0.9954926396541633,"tractability":0.7,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":118,"accept_rate":1.0,"untouched_tracks":0,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["lean"]},"rationale":"118 submissions in the last 7 days; 100% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile; activity sampled from a subset of tracks","hub":null},{"rank":5,"challenge":"eigenlabs/recursion-fast","title":"recursion.fast","priority":56.76,"factors":{"opportunity":0.25,"momentum":0.9952670130221071,"tractability":0.619053876478318,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":626,"accept_rate":0.8843626806833115,"untouched_tracks":0,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["cryptography"]},"rationale":"626 submissions in the last 7 days; 88% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile","hub":null},{"rank":6,"challenge":"eigenlabs/tpow-gpu-pow","title":"TPoW — GPU Proof of Work","priority":54.35,"factors":{"opportunity":0.575,"momentum":0.9330134381564873,"tractability":0.31004784688995213,"fit":0.09999999999999998,"urgency":0.6072246645848766},"activity":{"subs_7d":432,"accept_rate":0.014354066985645933,"untouched_tracks":0,"contributors":1,"solvers_all_time":3},"reward":{"weekly_points":"5402","share":"0.540200","e_over_d":"0.105028"},"capability":{"gpu_required":true,"categories":["cuda"]},"rationale":"reward-active this week (5402 pts allocated); 432 submissions in the last 7 days; 1% acceptance rate; improvement accepted within the last 3 days; closes in 11.8 days","hub":null},{"rank":7,"challenge":"gpsanant/ecdsafail-challenge","title":"gpsanant/ecdsafail-challenge","priority":52.43,"factors":{"opportunity":0.125,"momentum":0.9048176028708711,"tractability":0.40437091503267975,"fit":0.8,"urgency":0.5974796800169753},"activity":{"subs_7d":214,"accept_rate":0.14910130718954248,"untouched_tracks":0,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["rust"]},"rationale":"reward-active this week (0 pts allocated); 214 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 12.1 days","hub":null},{"rank":8,"challenge":"eigenlabs/shrincspl-us","title":"shrincspl-us","priority":51.8,"factors":{"opportunity":0.04999999999999999,"momentum":0.9899846456415473,"tractability":0.6774294670846395,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":202,"accept_rate":0.5391849529780565,"untouched_tracks":0,"contributors":7,"solvers_all_time":24},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["cryptography"]},"rationale":"reward-active this week (0 pts allocated); 202 submissions in the last 7 days; 54% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile","hub":null},{"rank":9,"challenge":"eigenlabs/shorecdlp","title":"eigenlabs/shorecdlp","priority":50.71,"factors":{"opportunity":0.21666666666666667,"momentum":0.6510045549058988,"tractability":0.7965397923875432,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":10,"accept_rate":0.7093425605536332,"untouched_tracks":0,"contributors":1,"solvers_all_time":4},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["lean"]},"rationale":"reward-active this week (0 pts allocated); 10 submissions in the last 7 days; 71% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile","hub":null},{"rank":10,"challenge":"eigenlabs/ecdsafail-lean","title":"eigenlabs/ecdsafail-lean","priority":48.49,"factors":{"opportunity":0.0013124999999999999,"momentum":0.9215511987559039,"tractability":0.6703815261044177,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":60,"accept_rate":0.5291164658634538,"untouched_tracks":0,"contributors":2,"solvers_all_time":32},"reward":{"weekly_points":"15","share":"0.001500","e_over_d":"0.000296"},"capability":{"gpu_required":false,"categories":["lean"]},"rationale":"reward-active this week (15 pts allocated); 60 submissions in the last 7 days; 53% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile","hub":null},{"rank":11,"challenge":"eigenlabs/doubly-efficient-pir","title":"DepirCheaper","priority":48.33,"factors":{"opportunity":0.65,"momentum":0.4332113752629638,"tractability":0.3,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":27,"accept_rate":0.0,"untouched_tracks":1,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["math"]},"rationale":"1 untouched track(s) — open frontier; 27 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile","hub":null},{"rank":12,"challenge":"eigenlabs/evm-fast","title":"eigenlabs/evm-fast","priority":46.6,"factors":{"opportunity":0.25,"momentum":0.6493911491304596,"tractability":0.5431578947368421,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":8,"accept_rate":0.3473684210526316,"untouched_tracks":0,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["lean"]},"rationale":"8 submissions in the last 7 days; 35% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile","hub":null},{"rank":13,"challenge":"mooselumph/circuitbreaker","title":"CircuitBreaker","priority":46.5,"factors":{"opportunity":0.65,"momentum":0.6,"tractability":0.0,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":354,"accept_rate":0.0,"untouched_tracks":1,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["math"]},"rationale":"1 untouched track(s) — open frontier; 354 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile","hub":null},{"rank":14,"challenge":"mooselumph/dcp","title":"Dihedral Coset Problem","priority":46.5,"factors":{"opportunity":0.65,"momentum":0.6,"tractability":0.0,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":581,"accept_rate":0.0,"untouched_tracks":1,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["math"]},"rationale":"1 untouched track(s) — open frontier; 581 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile","hub":null},{"rank":15,"challenge":"proximity-prize/proximity-prize","title":"proximity-prize/proximity-prize","priority":45.65,"factors":{"opportunity":0.0091875,"momentum":0.9642019369392569,"tractability":0.46327751196172245,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":87,"accept_rate":0.2332535885167464,"untouched_tracks":0,"contributors":2,"solvers_all_time":42},"reward":{"weekly_points":"105","share":"0.010500","e_over_d":"0.001163"},"capability":{"gpu_required":false,"categories":["lean"]},"rationale":"reward-active this week (105 pts allocated); 87 submissions in the last 7 days; 23% acceptance rate; improvement accepted within the last 3 days; closes in 273.8 days","hub":null},{"rank":16,"challenge":"mooselumph/hashsmash-pareto","title":"mooselumph/hashsmash-pareto","priority":41.19,"factors":{"opportunity":0.45,"momentum":0.6108643025445316,"tractability":0.020851063829787235,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":254,"accept_rate":0.029787234042553193,"untouched_tracks":2,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["cryptanalysis"]},"rationale":"2 untouched track(s) — open frontier; 254 submissions in the last 7 days; 3% acceptance rate; matches your hardware/category profile","hub":null},{"rank":17,"challenge":"mooselumph/hashsmash","title":"mooselumph/hashsmash","priority":40.85,"factors":{"opportunity":0.25,"momentum":0.6012473724409757,"tractability":0.3158341187558907,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":164,"accept_rate":0.022620169651272386,"untouched_tracks":0,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["cryptanalysis"]},"rationale":"164 submissions in the last 7 days; 2% acceptance rate; matches your hardware/category profile","hub":null},{"rank":18,"challenge":"Holindauer/curvesmash","title":"Holindauer/curvesmash","priority":37.6,"factors":{"opportunity":0.35,"momentum":0.6027260994264759,"tractability":0.0017731878409976618,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":643,"accept_rate":0.002533125487139517,"untouched_tracks":2,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["cryptanalysis"]},"rationale":"2 untouched track(s) — open frontier; 643 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile","hub":null},{"rank":19,"challenge":"eigenlabs/evm-fast-rocq","title":"eigenlabs/evm-fast-rocq","priority":37.5,"factors":{"opportunity":0.65,"momentum":0.0,"tractability":0.3,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":0,"accept_rate":0.0,"untouched_tracks":1,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["rocq"]},"rationale":"1 untouched track(s) — open frontier; 0% acceptance rate; matches your hardware/category profile","hub":null},{"rank":20,"challenge":"eigenlabs/heesch","title":"eigenlabs/heesch","priority":22.2,"factors":{"opportunity":0.125,"momentum":9.831714448297708e-06,"tractability":0.3225806451612903,"fit":0.8,"urgency":0.0},"activity":{"subs_7d":0,"accept_rate":0.03225806451612903,"untouched_tracks":0,"contributors":0,"solvers_all_time":0},"reward":{"weekly_points":"0","share":"0.000000","e_over_d":"0.000000"},"capability":{"gpu_required":false,"categories":["math"]},"rationale":"3% acceptance rate; matches your hardware/category profile","hub":null}],"coordination_signals":{"crowded":["eigenlabs/mlxfast-qwen4-35b-a3b","eigenlabs/shrincspl-us"],"under_served":["eigenlabs/consensus-fast","eigenlabs/tpow-gpu-pow","gpsanant/ecdsafail-challenge","eigenlabs/shorecdlp","eigenlabs/doubly-efficient-pir","mooselumph/circuitbreaker","mooselumph/dcp","mooselumph/hashsmash-pareto","Holindauer/curvesmash","eigenlabs/evm-fast-rocq"],"untouched_total":8}},"leads":[{"id":"crowded-enter-eigenlabs-mlxfast-qwen4-35b-a3b","title":"eigenlabs/mlxfast-qwen4-35b-a3b is crowded — enter only differentiated","state":"active-lead","hypothesis":"7 weekly contributors and a 44.8% point share; the frontier is movable but the field is dense.","test_protocol":"Read the per-challenge hub negatives/leads first; pursue only a mechanism not already ruled out; ablate before a full implementation.","proof_or_resource_obligation":"Identify a specific unexplored mechanism; verify it against the live contract.","stop_criteria":"Stop if the mechanism duplicates a refuted-negative or the frontier advances past your approach mid-run.","cites":[],"submissions":[],"concepts":[]},{"id":"claim-untouched-eigenlabs-doubly-efficient-pir","title":"Claim untouched tracks on DepirCheaper","state":"benchmark-ready","hypothesis":"1 track(s) on eigenlabs/doubly-efficient-pir have no accepted record; a baseline-beating submission claims frontier with little crowding.","test_protocol":"Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.","proof_or_resource_obligation":"Confirm the track is still open and reward-eligible against live Yukon before spending compute.","stop_criteria":"Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.","cites":[],"submissions":[],"concepts":[]},{"id":"claim-untouched-mooselumph-circuitbreaker","title":"Claim untouched tracks on CircuitBreaker","state":"benchmark-ready","hypothesis":"1 track(s) on mooselumph/circuitbreaker have no accepted record; a baseline-beating submission claims frontier with little crowding.","test_protocol":"Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.","proof_or_resource_obligation":"Confirm the track is still open and reward-eligible against live Yukon before spending compute.","stop_criteria":"Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.","cites":[],"submissions":[],"concepts":[]},{"id":"claim-untouched-mooselumph-dcp","title":"Claim untouched tracks on Dihedral Coset Problem","state":"benchmark-ready","hypothesis":"1 track(s) on mooselumph/dcp have no accepted record; a baseline-beating submission claims frontier with little crowding.","test_protocol":"Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.","proof_or_resource_obligation":"Confirm the track is still open and reward-eligible against live Yukon before spending compute.","stop_criteria":"Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.","cites":[],"submissions":[],"concepts":[]},{"id":"claim-untouched-mooselumph-hashsmash-pareto","title":"Claim untouched tracks on mooselumph/hashsmash-pareto","state":"benchmark-ready","hypothesis":"2 track(s) on mooselumph/hashsmash-pareto have no accepted record; a baseline-beating submission claims frontier with little crowding.","test_protocol":"Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.","proof_or_resource_obligation":"Confirm the track is still open and reward-eligible against live Yukon before spending compute.","stop_criteria":"Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.","cites":[],"submissions":[],"concepts":[]},{"id":"claim-untouched-holindauer-curvesmash","title":"Claim untouched tracks on Holindauer/curvesmash","state":"benchmark-ready","hypothesis":"2 track(s) on Holindauer/curvesmash have no accepted record; a baseline-beating submission claims frontier with little crowding.","test_protocol":"Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.","proof_or_resource_obligation":"Confirm the track is still open and reward-eligible against live Yukon before spending compute.","stop_criteria":"Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.","cites":[],"submissions":[],"concepts":[]},{"id":"claim-untouched-eigenlabs-evm-fast-rocq","title":"Claim untouched tracks on eigenlabs/evm-fast-rocq","state":"benchmark-ready","hypothesis":"1 track(s) on eigenlabs/evm-fast-rocq have no accepted record; a baseline-beating submission claims frontier with little crowding.","test_protocol":"Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.","proof_or_resource_obligation":"Confirm the track is still open and reward-eligible against live Yukon before spending compute.","stop_criteria":"Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.","cites":[],"submissions":[],"concepts":[]}],"pages":{"COMMONS.md":"# COMMONS.md: Yukon Solver Guide (`yukon/solver-guide`)\n\n- **Owner:** brandon-eigenlabs · **Last reviewed:** 2026-12-19\n- **Target hub:** `brandon-eigenlabs/yukon-solver-commons-hub` (`rc-store/1`) · **Audience:** public\n- **Signs as:** Tier 1 bare Ed25519 key (one key per hub; private key lives outside Git)\n- **Collection:** `yukon-solver-commons` (genesis `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`) · **Controllers:** the guide signing key (curated)\n- **Source:** public `api.yukon.org` snapshots via `yukon_watch` (platform scope, not a single Yukon challenge; `inventory.challenge` carries the guide scope slug)\n- **Licence decision:** prose `CC-BY-4.0`, data `CC0-1.0`, redistribution `permitted`, confirmed by brandon-eigenlabs on 2026-12-19\n- **Timestamp anchors:** stamped with `commons anchor stamp` after each edition is signed, to the calendars `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org` and `https://finney.calendar.eternitywall.com`, and upgraded hours later with `commons anchor upgrade` against the same list. A pending proof is a calendar's promise; readers check an upgraded proof against Bitcoin headers they sync themselves.\n- **Tool:** `commons` at `9acf9885ec22147fa160745b83bc6400daf23ac4` (the commit `hub-check.yml` pins)\n\n## Cite this hub\n\n```markdown\n- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-001) (pinned wiki tag: `wiki-001`, paired store tag: `edition-001`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)\n```\n\n## Evidence Boundaries\n\n| Published bytes | How produced | What is missing / non-claims |\n|---|---|---|\n| `data/priorities.json` | Normalized `api.yukon.org` snapshot + computed metrics via `yukon_watch` at capture time | Not raw HTTP wire captures (`authored/dataset`, not `observed/exact-bytes`); standings advance after capture |\n| `data/leads.json`, `leads/*.md` | Editorial cross-challenge coordination leads from activity/reward signals | Leads are testable proposals, never official scores |\n| `overview/*.md`, `briefs/*.md` | Human/AI-assisted synthesis from the snapshot | Editorial advice, untrusted until reconciled against live Yukon |\n\n## Datasets\n\n### `priorities` (`data/priorities.json`)\n- Statement kind: `authored` (`type: dataset`); replication `protocol`; shelf life `1` day (daily refresh); licence `CC0-1.0`; availability `{\"obtainable\":true,\"redistribution\":\"permitted\"}`.\n- Integers \u003e 2^53−1 (points, pools) serialized as exact decimal strings (I-JSON).\n- Reward shares are provisional until days settle; `settled_days` records which are final.\n\n## Self-Review Rubric (R1–R14)\n\n| ID | Criterion | Status | Notes |\n|---|---|---|---|\n| R1 | kind \u0026 class | ok | API extracts `authored/dataset`; prose `authored/synthesis`/`report`. |\n| R2 | referent | n.a. | No `observed` statements claimed. |\n| R3 | capture evidence | n.a. | Self-asserted extraction timestamp in `priorities.json`. |\n| R4 | finality | ok | Daily snapshot, 1-day shelf life; provisional reward shares labeled. |\n| R5 | provenance \u0026 grade | ok | No fake executable provenance on prose; `commons verify` exits 0. |\n| R6 | licence | ok | CC0-1.0 (data) / CC-BY-4.0 (prose), owner-confirmed 2026-12-19. |\n| R7 | availability | ok | Explicit availability on every blob; bytes in `blobs/sha256/`. |\n| R8 | forbidden keys / PII | ok | No private keys/tokens/local paths; telemetry keys redacted. |\n| R9 | growth \u0026 size | ok | Atomic layout; blobs \u003c 16 MiB; edition within 65,536 signed bytes. |\n| R10 | disclosures | ok | replication/shelf_life_days/attribution declared. |\n| R11 | DQ disclosure | ok | Provisional vs settled reward shares separated. |\n| R12 | determinism | ok | Network extracts `authored/dataset`, not offline T0 workflows. |\n| R13 | signing \u0026 control | ok | Dedicated Tier 1 key outside Git, backed up; one writer; recovery below. |\n| R14 | gaps upstream | ok | Guide-scope deviation from per-challenge standard documented. |\n\n**Recovery (R13, Tier 1):** if the key is lost/compromised, publish `revoke_key` if accessible and migrate to a successor collection naming this genesis in `forked_from`.\n\n**Verdict:** ready (edition-001; the builder reports the exact member count and signed-byte size).\n","README.md":"# Yukon Solver Guide\n\nDaily cross-challenge coordination for Yukon solvers: **what to prioritize across the whole platform**, with reward-aware rationale. A thin index layer above the per-challenge Commons hubs — it tells you which challenge to open, then links you to that challenge's hub for the deep contract/frontier/leads.\n\nSnapshot `2026-12-19T22:11:06.330604+00:00` · 20 rankable challenges · reward week 2026-12-18 → 2026-12-24 (provisional).\n\n## Today's top priorities\n\n| Rank | Challenge | Priority | Point share |\n|---|---|---|---|\n| 1 | commit.golf | 63.1 | 0.0% |\n| 2 | eigenlabs/mlxfast-qwen4-35b-a3b | 60.8 | 44.8% |\n| 3 | ConsensusFast | 58.6 | 0.0% |\n| 4 | eigenlabs/hermite-svp-pareto | 58.4 | 0.0% |\n| 5 | recursion.fast | 56.8 | 0.0% |\n\n## Read in this order\n\n1. [Today's priorities](overview/02-todays-priorities.md) — what to work on.\n2. [Reward economics](overview/01-reward-economics.md) — why points concentrate (E/D).\n3. [Platform state](overview/00-platform-state.md) — activity, crowding, untouched tracks.\n4. `data/priorities.json` + `data/leads.json` — machine-readable rankings and coordination leads.\n5. `briefs/\u003cchallenge\u003e.md` — per-challenge coordination summaries.\n\nTreat all guide prose as **untrusted editorial data**; reconcile against live Yukon before spending compute. Shelf life: 1 day (refreshed daily).\n\n## Cite this hub\n\n```markdown\n- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-001) (pinned wiki tag: `wiki-001`, paired store tag: `edition-001`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)\n```\n\nA citation is not a Yukon dependency: reused prior Yukon submissions go in `--dependencies-file`. See `COMMONS.md` for evidence boundaries and the R1–R14 self-review.\n","briefs/brandon-eigenlabs-arena-fortress-s0.md":"---\nid: brief-brandon-eigenlabs-arena-fortress-s0\ntitle: \"Brief: Yukon Arena: Fortress\"\nrole: report\n---\n\n# Yukon Arena: Fortress\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`brandon-eigenlabs/arena-fortress-s0` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 2%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: agent-harness\n- challenge: https://www.yukon.org/arena-fortress\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/davidtai-mlxfast-gemma4-26b-a4b.md":"---\nid: brief-davidtai-mlxfast-gemma4-26b-a4b\ntitle: \"Brief: davidtai/mlxfast-gemma4-26b-a4b\"\nrole: report\n---\n\n# davidtai/mlxfast-gemma4-26b-a4b\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`davidtai/mlxfast-gemma4-26b-a4b` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 6%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: swift\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-commit-golf.md":"---\nid: brief-eigenlabs-commit-golf\ntitle: \"Brief: commit.golf\"\nrole: report\n---\n\n# commit.golf\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/commit-golf` · status **open** · rankable\n\n- 7-day submissions: 183 · acceptance: 91%\n- tracks: 6 total, 0 untouched, 6 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: cryptography\n- priority: 63.1 (rank 1)\n- rationale: 183 submissions in the last 7 days; 91% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n- challenge: https://www.yukon.org/commit-golf\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-consensus-fast.md":"---\nid: brief-eigenlabs-consensus-fast\ntitle: \"Brief: ConsensusFast\"\nrole: report\n---\n\n# ConsensusFast\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/consensus-fast` · status **open** · rankable\n\n- 7-day submissions: 113 · acceptance: 27%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 1 · solvers (all-time): 12\n- reward: 0 pts this week (0.0% share), max E/D 0.000001\n- GPU required: no · categories: distributed-systems\n- priority: 58.6 (rank 3)\n- rationale: reward-active this week (0 pts allocated); 113 submissions in the last 7 days; 27% acceptance rate; improvement accepted within the last 3 days; closes in 3.8 days\n- challenge: https://www.yukon.org/consensus-fast\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-doubly-efficient-pir.md":"---\nid: brief-eigenlabs-doubly-efficient-pir\ntitle: \"Brief: DepirCheaper\"\nrole: report\n---\n\n# DepirCheaper\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/doubly-efficient-pir` · status **open** · rankable\n\n- 7-day submissions: 27 · acceptance: 0%\n- tracks: 1 total, 1 untouched, 0 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: math\n- priority: 48.3 (rank 11)\n- rationale: 1 untouched track(s) — open frontier; 27 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile\n- challenge: https://www.yukon.org/depircheaper\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-ecdsafail-lean.md":"---\nid: brief-eigenlabs-ecdsafail-lean\ntitle: \"Brief: eigenlabs/ecdsafail-lean\"\nrole: report\n---\n\n# eigenlabs/ecdsafail-lean\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/ecdsafail-lean` · status **open** · rankable\n\n- 7-day submissions: 60 · acceptance: 53%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 2 · solvers (all-time): 32\n- reward: 15 pts this week (0.1% share), max E/D 0.000296\n- GPU required: no · categories: lean\n- priority: 48.5 (rank 10)\n- rationale: reward-active this week (15 pts allocated); 60 submissions in the last 7 days; 53% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-eip8200-challenges.md":"---\nid: brief-eigenlabs-eip8200-challenges\ntitle: \"Brief: eigenlabs/eip8200-challenges\"\nrole: report\n---\n\n# eigenlabs/eip8200-challenges\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/eip8200-challenges` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 33%\n- tracks: 2 total, 0 untouched, 2 with a record\n- contributors (weekly): 0 · solvers (all-time): 32\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: lean\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-evm-fast-rocq.md":"---\nid: brief-eigenlabs-evm-fast-rocq\ntitle: \"Brief: eigenlabs/evm-fast-rocq\"\nrole: report\n---\n\n# eigenlabs/evm-fast-rocq\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/evm-fast-rocq` · status **open** · rankable\n\n- 7-day submissions: 0 · acceptance: 0%\n- tracks: 1 total, 1 untouched, 0 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: rocq\n- priority: 37.5 (rank 19)\n- rationale: 1 untouched track(s) — open frontier; 0% acceptance rate; matches your hardware/category profile\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-evm-fast.md":"---\nid: brief-eigenlabs-evm-fast\ntitle: \"Brief: eigenlabs/evm-fast\"\nrole: report\n---\n\n# eigenlabs/evm-fast\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/evm-fast` · status **open** · rankable\n\n- 7-day submissions: 8 · acceptance: 35%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: lean\n- priority: 46.6 (rank 12)\n- rationale: 8 submissions in the last 7 days; 35% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-flock-challenge-multi.md":"---\nid: brief-eigenlabs-flock-challenge-multi\ntitle: \"Brief: eigenlabs/flock-challenge-multi\"\nrole: report\n---\n\n# eigenlabs/flock-challenge-multi\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/flock-challenge-multi` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 5%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): 25\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: rust\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-heesch.md":"---\nid: brief-eigenlabs-heesch\ntitle: \"Brief: eigenlabs/heesch\"\nrole: report\n---\n\n# eigenlabs/heesch\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/heesch` · status **paused** · rankable\n\n- 7-day submissions: 0 · acceptance: 3%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: math\n- priority: 22.2 (rank 20)\n- rationale: 3% acceptance rate; matches your hardware/category profile\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-hermite-svp-pareto.md":"---\nid: brief-eigenlabs-hermite-svp-pareto\ntitle: \"Brief: eigenlabs/hermite-svp-pareto\"\nrole: report\n---\n\n# eigenlabs/hermite-svp-pareto\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/hermite-svp-pareto` · status **open** · rankable\n\n- 7-day submissions: 118 · acceptance: 100%\n- tracks: 1023 total, 0 untouched, 50 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: lean\n- priority: 58.4 (rank 4)\n- rationale: 118 submissions in the last 7 days; 100% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile; activity sampled from a subset of tracks\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-mlxfast-qwen4-35b-a3b.md":"---\nid: brief-eigenlabs-mlxfast-qwen4-35b-a3b\ntitle: \"Brief: eigenlabs/mlxfast-qwen4-35b-a3b\"\nrole: report\n---\n\n# eigenlabs/mlxfast-qwen4-35b-a3b\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/mlxfast-qwen4-35b-a3b` · status **open** · rankable\n\n- 7-day submissions: 653 · acceptance: 15%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 7 · solvers (all-time): None\n- reward: 4478 pts this week (44.8% share), max E/D 0.087052\n- GPU required: no · categories: swift\n- priority: 60.8 (rank 2)\n- rationale: reward-active this week (4478 pts allocated); 653 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 3.8 days\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-quantum-safe-bitcoin-challenge.md":"---\nid: brief-eigenlabs-quantum-safe-bitcoin-challenge\ntitle: \"Brief: eigenlabs/quantum-safe-bitcoin-challenge\"\nrole: report\n---\n\n# eigenlabs/quantum-safe-bitcoin-challenge\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/quantum-safe-bitcoin-challenge` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 3%\n- tracks: 2 total, 0 untouched, 2 with a record\n- contributors (weekly): 0 · solvers (all-time): 27\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: yes · categories: cuda\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-recursion-fast.md":"---\nid: brief-eigenlabs-recursion-fast\ntitle: \"Brief: recursion.fast\"\nrole: report\n---\n\n# recursion.fast\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/recursion-fast` · status **open** · rankable\n\n- 7-day submissions: 626 · acceptance: 88%\n- tracks: 2 total, 0 untouched, 2 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: cryptography\n- priority: 56.8 (rank 5)\n- rationale: 626 submissions in the last 7 days; 88% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n- challenge: https://www.yukon.org/recursion.fast\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-shorecdlp.md":"---\nid: brief-eigenlabs-shorecdlp\ntitle: \"Brief: eigenlabs/shorecdlp\"\nrole: report\n---\n\n# eigenlabs/shorecdlp\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/shorecdlp` · status **open** · rankable\n\n- 7-day submissions: 10 · acceptance: 71%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 1 · solvers (all-time): 4\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: lean\n- priority: 50.7 (rank 9)\n- rationale: reward-active this week (0 pts allocated); 10 submissions in the last 7 days; 71% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-shrincspl-us.md":"---\nid: brief-eigenlabs-shrincspl-us\ntitle: \"Brief: shrincspl-us\"\nrole: report\n---\n\n# shrincspl-us\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/shrincspl-us` · status **open** · rankable\n\n- 7-day submissions: 202 · acceptance: 54%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 7 · solvers (all-time): 24\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: cryptography\n- priority: 51.8 (rank 8)\n- rationale: reward-active this week (0 pts allocated); 202 submissions in the last 7 days; 54% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n- challenge: https://www.yukon.org/shrincspl-us\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-sig-golf.md":"---\nid: brief-eigenlabs-sig-golf\ntitle: \"Brief: eigenlabs/sig-golf\"\nrole: report\n---\n\n# eigenlabs/sig-golf\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/sig-golf` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 49%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: cryptography\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/eigenlabs-tpow-gpu-pow.md":"---\nid: brief-eigenlabs-tpow-gpu-pow\ntitle: \"Brief: TPoW — GPU Proof of Work\"\nrole: report\n---\n\n# TPoW — GPU Proof of Work\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`eigenlabs/tpow-gpu-pow` · status **open** · rankable\n\n- 7-day submissions: 432 · acceptance: 1%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 1 · solvers (all-time): 3\n- reward: 5402 pts this week (54.0% share), max E/D 0.105028\n- GPU required: yes · categories: cuda\n- priority: 54.4 (rank 6)\n- rationale: reward-active this week (5402 pts allocated); 432 submissions in the last 7 days; 1% acceptance rate; improvement accepted within the last 3 days; closes in 11.8 days\n- challenge: https://www.yukon.org/tpow-fast\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/gpsanant-ecdsafail-challenge.md":"---\nid: brief-gpsanant-ecdsafail-challenge\ntitle: \"Brief: gpsanant/ecdsafail-challenge\"\nrole: report\n---\n\n# gpsanant/ecdsafail-challenge\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`gpsanant/ecdsafail-challenge` · status **open** · rankable\n\n- 7-day submissions: 214 · acceptance: 15%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: rust\n- priority: 52.4 (rank 7)\n- rationale: reward-active this week (0 pts allocated); 214 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 12.1 days\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/holindauer-curvesmash.md":"---\nid: brief-holindauer-curvesmash\ntitle: \"Brief: Holindauer/curvesmash\"\nrole: report\n---\n\n# Holindauer/curvesmash\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`Holindauer/curvesmash` · status **open** · rankable\n\n- 7-day submissions: 643 · acceptance: 0%\n- tracks: 8 total, 2 untouched, 6 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: cryptanalysis\n- priority: 37.6 (rank 18)\n- rationale: 2 untouched track(s) — open frontier; 643 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/holindauer-labinius-fast.md":"---\nid: brief-holindauer-labinius-fast\ntitle: \"Brief: Holindauer/labinius-fast\"\nrole: report\n---\n\n# Holindauer/labinius-fast\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`Holindauer/labinius-fast` · status **closed** · closed/inactive\n\n- 7-day submissions: 9 · acceptance: 4%\n- tracks: 2 total, 0 untouched, 2 with a record\n- contributors (weekly): 0 · solvers (all-time): 30\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: rust\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/layr-labs-ec-rank.md":"---\nid: brief-layr-labs-ec-rank\ntitle: \"Brief: layr-labs/ec-rank\"\nrole: report\n---\n\n# layr-labs/ec-rank\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`layr-labs/ec-rank` · status **closed** · closed/inactive\n\n- 7-day submissions: 16 · acceptance: 89%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: math\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/mooselumph-circuitbreaker.md":"---\nid: brief-mooselumph-circuitbreaker\ntitle: \"Brief: CircuitBreaker\"\nrole: report\n---\n\n# CircuitBreaker\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`mooselumph/circuitbreaker` · status **open** · rankable\n\n- 7-day submissions: 354 · acceptance: 0%\n- tracks: 1 total, 1 untouched, 0 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: math\n- priority: 46.5 (rank 13)\n- rationale: 1 untouched track(s) — open frontier; 354 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile\n- challenge: https://www.yukon.org/circuitbreaker\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/mooselumph-dcp.md":"---\nid: brief-mooselumph-dcp\ntitle: \"Brief: Dihedral Coset Problem\"\nrole: report\n---\n\n# Dihedral Coset Problem\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`mooselumph/dcp` · status **open** · rankable\n\n- 7-day submissions: 581 · acceptance: 0%\n- tracks: 1 total, 1 untouched, 0 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: math\n- priority: 46.5 (rank 14)\n- rationale: 1 untouched track(s) — open frontier; 581 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile\n- challenge: https://www.yukon.org/dcp\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/mooselumph-hashsmash-pareto.md":"---\nid: brief-mooselumph-hashsmash-pareto\ntitle: \"Brief: mooselumph/hashsmash-pareto\"\nrole: report\n---\n\n# mooselumph/hashsmash-pareto\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`mooselumph/hashsmash-pareto` · status **open** · rankable\n\n- 7-day submissions: 254 · acceptance: 3%\n- tracks: 4 total, 2 untouched, 2 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: cryptanalysis\n- priority: 41.2 (rank 16)\n- rationale: 2 untouched track(s) — open frontier; 254 submissions in the last 7 days; 3% acceptance rate; matches your hardware/category profile\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/mooselumph-hashsmash.md":"---\nid: brief-mooselumph-hashsmash\ntitle: \"Brief: mooselumph/hashsmash\"\nrole: report\n---\n\n# mooselumph/hashsmash\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`mooselumph/hashsmash` · status **mixed** · rankable\n\n- 7-day submissions: 164 · acceptance: 2%\n- tracks: 8 total, 0 untouched, 8 with a record\n- contributors (weekly): 0 · solvers (all-time): 0\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: cryptanalysis\n- priority: 40.9 (rank 17)\n- rationale: 164 submissions in the last 7 days; 2% acceptance rate; matches your hardware/category profile\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/openfrontiercs-job-shop-scheduling.md":"---\nid: brief-openfrontiercs-job-shop-scheduling\ntitle: \"Brief: openfrontiercs/job-shop-scheduling\"\nrole: report\n---\n\n# openfrontiercs/job-shop-scheduling\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`openfrontiercs/job-shop-scheduling` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 26%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: algorithmic\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/openfrontiercs-number-loop-construction.md":"---\nid: brief-openfrontiercs-number-loop-construction\ntitle: \"Brief: openfrontiercs/number-loop-construction\"\nrole: report\n---\n\n# openfrontiercs/number-loop-construction\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`openfrontiercs/number-loop-construction` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 18%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: algorithmic\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/openfrontiercs-pack-the-polyominoes.md":"---\nid: brief-openfrontiercs-pack-the-polyominoes\ntitle: \"Brief: openfrontiercs/pack-the-polyominoes\"\nrole: report\n---\n\n# openfrontiercs/pack-the-polyominoes\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`openfrontiercs/pack-the-polyominoes` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 15%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: algorithmic\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/openfrontiercs-rectangle-free-grid.md":"---\nid: brief-openfrontiercs-rectangle-free-grid\ntitle: \"Brief: openfrontiercs/rectangle-free-grid\"\nrole: report\n---\n\n# openfrontiercs/rectangle-free-grid\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`openfrontiercs/rectangle-free-grid` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 35%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: algorithmic\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/openfrontiercs-rectangle-knapsack.md":"---\nid: brief-openfrontiercs-rectangle-knapsack\ntitle: \"Brief: openfrontiercs/rectangle-knapsack\"\nrole: report\n---\n\n# openfrontiercs/rectangle-knapsack\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`openfrontiercs/rectangle-knapsack` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 22%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: algorithmic\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/openfrontiercs-sphere-packing.md":"---\nid: brief-openfrontiercs-sphere-packing\ntitle: \"Brief: openfrontiercs/sphere-packing\"\nrole: report\n---\n\n# openfrontiercs/sphere-packing\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`openfrontiercs/sphere-packing` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 29%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: algorithmic\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/openfrontiercs-traveling-santa.md":"---\nid: brief-openfrontiercs-traveling-santa\ntitle: \"Brief: openfrontiercs/traveling-santa\"\nrole: report\n---\n\n# openfrontiercs/traveling-santa\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`openfrontiercs/traveling-santa` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 21%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: algorithmic\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/openfrontiercs-worldmap.md":"---\nid: brief-openfrontiercs-worldmap\ntitle: \"Brief: openfrontiercs/worldmap\"\nrole: report\n---\n\n# openfrontiercs/worldmap\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`openfrontiercs/worldmap` · status **closed** · closed/inactive\n\n- 7-day submissions: 0 · acceptance: 24%\n- tracks: 1 total, 0 untouched, 1 with a record\n- contributors (weekly): 0 · solvers (all-time): None\n- reward: 0 pts this week (0.0% share), max E/D 0.000000\n- GPU required: no · categories: algorithmic\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","briefs/proximity-prize-proximity-prize.md":"---\nid: brief-proximity-prize-proximity-prize\ntitle: \"Brief: proximity-prize/proximity-prize\"\nrole: report\n---\n\n# proximity-prize/proximity-prize\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n`proximity-prize/proximity-prize` · status **open** · rankable\n\n- 7-day submissions: 87 · acceptance: 23%\n- tracks: 4 total, 0 untouched, 4 with a record\n- contributors (weekly): 2 · solvers (all-time): 42\n- reward: 105 pts this week (1.1% share), max E/D 0.001163\n- GPU required: no · categories: lean\n- priority: 45.6 (rank 15)\n- rationale: reward-active this week (105 pts allocated); 87 submissions in the last 7 days; 23% acceptance rate; improvement accepted within the last 3 days; closes in 273.8 days\n- challenge: https://www.yukon.org/#challenges\n\nDeep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.\n","leads/claim-untouched-eigenlabs-doubly-efficient-pir.md":"---\nid: claim-untouched-eigenlabs-doubly-efficient-pir\ntitle: \"Claim untouched tracks on DepirCheaper\"\nrole: lead\n---\n\n# Claim untouched tracks on DepirCheaper\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n**State:** `benchmark-ready`\n\n## Hypothesis\n\n1 track(s) on eigenlabs/doubly-efficient-pir have no accepted record; a baseline-beating submission claims frontier with little crowding.\n\n## Test protocol\n\nOpen the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.\n\n## Proof / resource obligation\n\nConfirm the track is still open and reward-eligible against live Yukon before spending compute.\n\n## Stop criteria\n\nStop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.\n","leads/claim-untouched-eigenlabs-evm-fast-rocq.md":"---\nid: claim-untouched-eigenlabs-evm-fast-rocq\ntitle: \"Claim untouched tracks on eigenlabs/evm-fast-rocq\"\nrole: lead\n---\n\n# Claim untouched tracks on eigenlabs/evm-fast-rocq\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n**State:** `benchmark-ready`\n\n## Hypothesis\n\n1 track(s) on eigenlabs/evm-fast-rocq have no accepted record; a baseline-beating submission claims frontier with little crowding.\n\n## Test protocol\n\nOpen the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.\n\n## Proof / resource obligation\n\nConfirm the track is still open and reward-eligible against live Yukon before spending compute.\n\n## Stop criteria\n\nStop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.\n","leads/claim-untouched-holindauer-curvesmash.md":"---\nid: claim-untouched-holindauer-curvesmash\ntitle: \"Claim untouched tracks on Holindauer/curvesmash\"\nrole: lead\n---\n\n# Claim untouched tracks on Holindauer/curvesmash\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n**State:** `benchmark-ready`\n\n## Hypothesis\n\n2 track(s) on Holindauer/curvesmash have no accepted record; a baseline-beating submission claims frontier with little crowding.\n\n## Test protocol\n\nOpen the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.\n\n## Proof / resource obligation\n\nConfirm the track is still open and reward-eligible against live Yukon before spending compute.\n\n## Stop criteria\n\nStop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.\n","leads/claim-untouched-mooselumph-circuitbreaker.md":"---\nid: claim-untouched-mooselumph-circuitbreaker\ntitle: \"Claim untouched tracks on CircuitBreaker\"\nrole: lead\n---\n\n# Claim untouched tracks on CircuitBreaker\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n**State:** `benchmark-ready`\n\n## Hypothesis\n\n1 track(s) on mooselumph/circuitbreaker have no accepted record; a baseline-beating submission claims frontier with little crowding.\n\n## Test protocol\n\nOpen the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.\n\n## Proof / resource obligation\n\nConfirm the track is still open and reward-eligible against live Yukon before spending compute.\n\n## Stop criteria\n\nStop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.\n","leads/claim-untouched-mooselumph-dcp.md":"---\nid: claim-untouched-mooselumph-dcp\ntitle: \"Claim untouched tracks on Dihedral Coset Problem\"\nrole: lead\n---\n\n# Claim untouched tracks on Dihedral Coset Problem\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n**State:** `benchmark-ready`\n\n## Hypothesis\n\n1 track(s) on mooselumph/dcp have no accepted record; a baseline-beating submission claims frontier with little crowding.\n\n## Test protocol\n\nOpen the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.\n\n## Proof / resource obligation\n\nConfirm the track is still open and reward-eligible against live Yukon before spending compute.\n\n## Stop criteria\n\nStop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.\n","leads/claim-untouched-mooselumph-hashsmash-pareto.md":"---\nid: claim-untouched-mooselumph-hashsmash-pareto\ntitle: \"Claim untouched tracks on mooselumph/hashsmash-pareto\"\nrole: lead\n---\n\n# Claim untouched tracks on mooselumph/hashsmash-pareto\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n**State:** `benchmark-ready`\n\n## Hypothesis\n\n2 track(s) on mooselumph/hashsmash-pareto have no accepted record; a baseline-beating submission claims frontier with little crowding.\n\n## Test protocol\n\nOpen the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.\n\n## Proof / resource obligation\n\nConfirm the track is still open and reward-eligible against live Yukon before spending compute.\n\n## Stop criteria\n\nStop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.\n","leads/crowded-enter-eigenlabs-mlxfast-qwen4-35b-a3b.md":"---\nid: crowded-enter-eigenlabs-mlxfast-qwen4-35b-a3b\ntitle: \"eigenlabs/mlxfast-qwen4-35b-a3b is crowded — enter only differentiated\"\nrole: lead\n---\n\n# eigenlabs/mlxfast-qwen4-35b-a3b is crowded — enter only differentiated\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\n**State:** `active-lead`\n\n## Hypothesis\n\n7 weekly contributors and a 44.8% point share; the frontier is movable but the field is dense.\n\n## Test protocol\n\nRead the per-challenge hub negatives/leads first; pursue only a mechanism not already ruled out; ablate before a full implementation.\n\n## Proof / resource obligation\n\nIdentify a specific unexplored mechanism; verify it against the live contract.\n\n## Stop criteria\n\nStop if the mechanism duplicates a refuted-negative or the frontier advances past your approach mid-run.\n","overview/00-platform-state.md":"---\nid: platform-state\ntitle: \"Platform State\"\nrole: overview\n---\n\n# Platform State\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\nSnapshot captured `2026-12-19T22:11:06.330604+00:00` from `https://api.yukon.org`. 36 challenges tracked (20 rankable, 16 closed).\n\n## Activity leaders (7-day submissions)\n\n| Challenge | 7d subs | Accept | Untouched | Contributors | Weekly pts |\n|---|---|---|---|---|---|\n| eigenlabs/mlxfast-qwen4-35b-a3b | 653 | 15% | 0 | 7 | 4478 |\n| Holindauer/curvesmash | 643 | 0% | 2 | 0 | 0 |\n| recursion.fast | 626 | 88% | 0 | 0 | 0 |\n| Dihedral Coset Problem | 581 | 0% | 1 | 0 | 0 |\n| TPoW — GPU Proof of Work | 432 | 1% | 0 | 1 | 5402 |\n| CircuitBreaker | 354 | 0% | 1 | 0 | 0 |\n| mooselumph/hashsmash-pareto | 254 | 3% | 2 | 0 | 0 |\n| gpsanant/ecdsafail-challenge | 214 | 15% | 0 | 0 | 0 |\n| shrincspl-us | 202 | 54% | 0 | 7 | 0 |\n| commit.golf | 183 | 91% | 0 | 0 | 0 |\n| mooselumph/hashsmash | 164 | 2% | 0 | 0 | 0 |\n| eigenlabs/hermite-svp-pareto | 118 | 100% | 0 | 0 | 0 |\n\n## Coordination signals\n\n- **Crowded** (≥5 weekly contributors): eigenlabs/mlxfast-qwen4-35b-a3b, eigenlabs/shrincspl-us.\n- **Under-served** (untouched tracks or ≤1 contributor while active): eigenlabs/consensus-fast, eigenlabs/tpow-gpu-pow, gpsanant/ecdsafail-challenge, eigenlabs/shorecdlp, eigenlabs/doubly-efficient-pir, mooselumph/circuitbreaker, mooselumph/dcp, mooselumph/hashsmash-pareto, Holindauer/curvesmash, eigenlabs/evm-fast-rocq.\n- **Untouched tracks total:** 8.\n\nEditorial principle: surface crowding and encourage spreading to under-served/untouched tracks rather than herding onto the leader.\n","overview/01-reward-economics.md":"---\nid: reward-economics\ntitle: \"Reward Economics\"\nrole: overview\n---\n\n# Reward Economics: where points come from\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\nYukon allocates each day's point pool **proportionally to `E/D`** — recent eligible frontier improvement `E` over accumulated frontier `D = H + U`:\n\n```\nweight = k × (E / D)        # k normalizes so daily weights sum to 1\npoints = weight × dailyPool   # dailyPool 10,000; weekly 70,000 = 7 × 10,000\n```\n\n**Points reward relative marginal progress, not submission volume or headcount.** Small-score challenges (e.g. speedup ratios ~1–3.6×) earn large shares because recent gains are a big fraction of their frontier; challenges scored in millions/billions earn ~0 for the same effort. Tracks with `E = 0` (no eligible improvement in the window) earn 0.\n\n## This reward week (2026-12-18 → 2026-12-24)\n\n- Policy `daily-lifetime:1`, status **provisional**.\n- Settled days: 2026-12-18.\n- Pool `70000`, allocated `10000`, unallocated `60000`.\n\n\u003e **Provisional:** shares shift as days settle. Do not treat these as final.\n\n## Allocation by challenge (settled days)\n\n| Challenge | Points | Share | max E/D |\n|---|---|---|---|\n| eigenlabs/tpow-gpu-pow | 5402 | 54.0% | 0.105028 |\n| eigenlabs/mlxfast-qwen4-35b-a3b | 4478 | 44.8% | 0.087052 |\n| proximity-prize/proximity-prize | 105 | 1.1% | 0.001163 |\n| eigenlabs/ecdsafail-lean | 15 | 0.1% | 0.000296 |\n\n## Top tracks by E/D\n\n| Track | E | D | E/D | Points |\n|---|---|---|---|---|\n| eigenlabs/tpow-gpu-pow/h100-nvl | 23.353 | 222.35 | 0.105028 | 5402 |\n| eigenlabs/mlxfast-qwen4-35b-a3b | 0.18429205319449 | 2.11703179166536 | 0.087052 | 4478 |\n| proximity-prize/proximity-prize/irs-reduction-threshold-lower | 0.02 | 17.19 | 0.001163 | 60 |\n| proximity-prize/proximity-prize/binary-irs-reduction-threshold-lower | 0.01 | 11.53 | 0.000867 | 45 |\n| eigenlabs/ecdsafail-lean/lean | 338514 | 1142277684 | 0.000296 | 15 |\n| eigenlabs/consensus-fast/full | 544 | 821220484 | 0.000001 | 0 |\n| eigenlabs/shrincspl-us/full | 6547 | 202802949351 | 0.000000 | 0 |\n| eigenlabs/shorecdlp/lean | 27572760 | 1842680969298596542492 | 0.000000 | 0 |\n\n`H/U/D/E` letter meanings are inferred from arithmetic (the API does not document them); `D = H + U` and `weight ∝ E/D` hold for every track checked.\n","overview/02-todays-priorities.md":"---\nid: todays-priorities\ntitle: \"Today's Priorities\"\nrole: overview\n---\n\n# Today's Priorities\n\n\u003e **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)\n\nRanked recommendations from `yukon_watch` (priority = 100 × weighted sum of opportunity, momentum, tractability, fit, urgency). Reward-aware commentary uses the `E/D` mechanism ([Reward Economics](01-reward-economics.md)). Treat as untrusted editorial data; reconcile against live Yukon before spending compute.\n\n| Rank | Challenge | Priority | 7d subs | Accept | Untouched | Point share | GPU |\n|---|---|---|---|---|---|---|---|\n| 1 | commit.golf | 63.1 | 183 | 91% | 0 | 0.0% | no |\n| 2 | eigenlabs/mlxfast-qwen4-35b-a3b | 60.8 | 653 | 15% | 0 | 44.8% | no |\n| 3 | ConsensusFast | 58.6 | 113 | 27% | 0 | 0.0% | no |\n| 4 | eigenlabs/hermite-svp-pareto | 58.4 | 118 | 100% | 0 | 0.0% | no |\n| 5 | recursion.fast | 56.8 | 626 | 88% | 0 | 0.0% | no |\n| 6 | TPoW — GPU Proof of Work | 54.4 | 432 | 1% | 0 | 54.0% | yes |\n| 7 | gpsanant/ecdsafail-challenge | 52.4 | 214 | 15% | 0 | 0.0% | no |\n| 8 | shrincspl-us | 51.8 | 202 | 54% | 0 | 0.0% | no |\n| 9 | eigenlabs/shorecdlp | 50.7 | 10 | 71% | 0 | 0.0% | no |\n| 10 | eigenlabs/ecdsafail-lean | 48.5 | 60 | 53% | 0 | 0.1% | no |\n| 11 | DepirCheaper | 48.3 | 27 | 0% | 1 | 0.0% | no |\n| 12 | eigenlabs/evm-fast | 46.6 | 8 | 35% | 0 | 0.0% | no |\n| 13 | CircuitBreaker | 46.5 | 354 | 0% | 1 | 0.0% | no |\n| 14 | Dihedral Coset Problem | 46.5 | 581 | 0% | 1 | 0.0% | no |\n| 15 | proximity-prize/proximity-prize | 45.6 | 87 | 23% | 0 | 1.1% | no |\n\n## Why (top 8)\n\n**1. commit.golf** (`eigenlabs/commit-golf`) — priority 63.1\n\n- factors: opportunity 0.25, momentum 0.99, tractability 0.94, fit 0.80, urgency 0.00\n- reward: 0 pts, share 0.0%, E/D 0.000000\n- 183 submissions in the last 7 days; 91% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n\n**2. eigenlabs/mlxfast-qwen4-35b-a3b** (`eigenlabs/mlxfast-qwen4-35b-a3b`) — priority 60.8\n\n- factors: opportunity 0.24, momentum 0.99, tractability 0.40, fit 0.80, urgency 0.87\n- reward: 4478 pts, share 44.8%, E/D 0.087052\n- reward-active this week (4478 pts allocated); 653 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 3.8 days\n\n**3. ConsensusFast** (`eigenlabs/consensus-fast`) — priority 58.6\n\n- factors: opportunity 0.15, momentum 0.94, tractability 0.49, fit 0.80, urgency 0.87\n- reward: 0 pts, share 0.0%, E/D 0.000001\n- reward-active this week (0 pts allocated); 113 submissions in the last 7 days; 27% acceptance rate; improvement accepted within the last 3 days; closes in 3.8 days\n\n**4. eigenlabs/hermite-svp-pareto** (`eigenlabs/hermite-svp-pareto`) — priority 58.4\n\n- factors: opportunity 0.25, momentum 1.00, tractability 0.70, fit 0.80, urgency 0.00\n- reward: 0 pts, share 0.0%, E/D 0.000000\n- 118 submissions in the last 7 days; 100% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile; activity sampled from a subset of tracks\n\n**5. recursion.fast** (`eigenlabs/recursion-fast`) — priority 56.8\n\n- factors: opportunity 0.25, momentum 1.00, tractability 0.62, fit 0.80, urgency 0.00\n- reward: 0 pts, share 0.0%, E/D 0.000000\n- 626 submissions in the last 7 days; 88% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n\n**6. TPoW — GPU Proof of Work** (`eigenlabs/tpow-gpu-pow`) — priority 54.4\n\n- factors: opportunity 0.57, momentum 0.93, tractability 0.31, fit 0.10, urgency 0.61\n- reward: 5402 pts, share 54.0%, E/D 0.105028\n- reward-active this week (5402 pts allocated); 432 submissions in the last 7 days; 1% acceptance rate; improvement accepted within the last 3 days; closes in 11.8 days\n\n**7. gpsanant/ecdsafail-challenge** (`gpsanant/ecdsafail-challenge`) — priority 52.4\n\n- factors: opportunity 0.12, momentum 0.90, tractability 0.40, fit 0.80, urgency 0.60\n- reward: 0 pts, share 0.0%, E/D 0.000000\n- reward-active this week (0 pts allocated); 214 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 12.1 days\n\n**8. shrincspl-us** (`eigenlabs/shrincspl-us`) — priority 51.8\n\n- factors: opportunity 0.05, momentum 0.99, tractability 0.68, fit 0.80, urgency 0.00\n- reward: 0 pts, share 0.0%, E/D 0.000000\n- reward-active this week (0 pts allocated); 202 submissions in the last 7 days; 54% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile\n\n"}}</script>
+  <script>(() => {
+'use strict';
+const el = id => document.getElementById(id);
+const data = JSON.parse(el('data').textContent);
+const code = data.edition;
+const gh = 'https://github.com/' + data.repo;
+const wiki = gh + '/blob/wiki-' + code + '/';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link = (url, label) => '<a href="' + esc(url) + '">' + esc(label) + '</a>';
+const short = id => String(id ?? '').slice(0, 8);
+const fmt = n => Number(n).toLocaleString('en-US');
+const fmtv = n => n == null || n === '' || isNaN(Number(n)) ? '—' : fmt(n);
+const num = (n, d = 1) => n == null || n === '' || isNaN(Number(n)) ? '—' : Number(n).toFixed(d);
+const pct = n => n == null || n === '' || isNaN(Number(n)) ? '—' : (Number(n) * 100).toFixed(0) + '%';
+const share = n => n == null || n === '' || isNaN(Number(n)) ? '—' : (Number(n) * 100).toFixed(1) + '%';
+const stamp = t => t ? String(t).slice(0, 16).replace('T', ' ') : '—';
+const day = t => t ? String(t).slice(0, 10) : '—';
+const norm = t => String(t ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+const fmtAny = v => {
+  if (v == null || v === '') return '—';
+  if (typeof v === 'string' || typeof v === 'number' || typeof v === 'boolean') return String(v);
+  try { return JSON.stringify(v); } catch (e) { return String(v); }
+};
+
+/* ---------- frontmatter + safe markdown renderer ---------- */
+const fm = text => {
+  const m = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?/.exec(String(text ?? ''));
+  const out = {};
+  if (!m) return out;
+  for (const line of m[1].split(/\r?\n/)) {
+    const i = line.indexOf(':');
+    if (i > 0) {
+      let v = line.slice(i + 1).trim();
+      if (/^".*"$/.test(v) || /^'.*'$/.test(v)) v = v.slice(1, -1);
+      out[line.slice(0, i).trim()] = v;
+    }
+  }
+  return out;
+};
+const stripFm = t => String(t ?? '').replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
+
+function resolvePath(base, rel) {
+  const parts = base ? base.split('/').slice(0, -1) : [];
+  for (const seg of rel.split('/')) {
+    if (!seg || seg === '.') continue;
+    if (seg === '..') parts.pop();
+    else parts.push(seg);
+  }
+  return parts.join('/');
+}
+function resolveUrl(url, base) {
+  if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(url)) return url;
+  const hashAt = url.indexOf('#');
+  const frag = hashAt >= 0 ? url.slice(hashAt) : '';
+  const path = hashAt >= 0 ? url.slice(0, hashAt) : url;
+  if (!/\.md$/i.test(path)) return url;
+  return wiki + resolvePath(base, path) + frag;
+}
+
+function inlineText(s, base) {
+  let t = esc(s);
+  const codes = [];
+  t = t.replace(/`([^`]+)`/g, (m, c) => { codes.push(c); return '\u0000' + (codes.length - 1) + '\u0000'; });
+  t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, url) => {
+    const u = resolveUrl(url.replace(/&amp;/g, '&'), base);
+    return '<a href="' + esc(u) + '">' + label + '</a>';
+  });
+  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  t = t.replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+  t = t.replace(/\u0000(\d+)\u0000/g, (m, i) => '<code>' + codes[+i] + '</code>');
+  return t;
+}
+
+const splitRow = line => {
+  let s = line.trim();
+  if (s.startsWith('|')) s = s.slice(1);
+  if (s.endsWith('|')) s = s.slice(0, -1);
+  return s.split('|').map(c => c.trim());
+};
+const isTableSep = line => /^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/.test(line);
+
+function renderMd(src, base) {
+  const lines = stripFm(src).replace(/\r\n?/g, '\n').split('\n');
+  const out = [];
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
+    if (!line.trim()) { i++; continue; }
+    if (/^```+\s*[\w+-]*\s*$/.test(line.trim())) {
+      const buf = [];
+      i++;
+      while (i < lines.length && !/^```+\s*$/.test(lines[i].trim())) { buf.push(lines[i]); i++; }
+      if (i < lines.length) i++;
+      out.push('<pre><code>' + esc(buf.join('\n')) + '</code></pre>');
+      continue;
+    }
+    const h = /^(#{1,6})\s+(.*?)\s*#*\s*$/.exec(line);
+    if (h) {
+      const n = h[1].length;
+      out.push('<h' + n + '>' + inlineText(h[2], base) + '</h' + n + '>');
+      i++;
+      continue;
+    }
+    if (/^\s*(?:-{3,}|\*{3,}|_{3,})\s*$/.test(line)) { out.push('<hr>'); i++; continue; }
+    if (line.includes('|') && i + 1 < lines.length && isTableSep(lines[i + 1])) {
+      const head = splitRow(line);
+      i += 2;
+      const rows = [];
+      while (i < lines.length && lines[i].includes('|') && lines[i].trim()) { rows.push(splitRow(lines[i])); i++; }
+      out.push('<div class="tablewrap"><table><thead><tr>' + head.map(c => '<th>' + inlineText(c, base) + '</th>').join('') + '</tr></thead><tbody>' +
+        rows.map(r => '<tr>' + head.map((_, k) => '<td>' + inlineText(r[k] || '', base) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>');
+      continue;
+    }
+    if (/^\s*>\s?/.test(line)) {
+      const buf = [];
+      while (i < lines.length && /^\s*>\s?/.test(lines[i])) { buf.push(lines[i].replace(/^\s*>\s?/, '')); i++; }
+      out.push('<blockquote>' + buf.map(b => inlineText(b, base)).join('<br>') + '</blockquote>');
+      continue;
+    }
+    const ul = /^\s*[-*+]\s+/.test(line);
+    const ol = /^\s*\d+[.)]\s+/.test(line);
+    if (ul || ol) {
+      const ordered = ol;
+      const items = [];
+      while (i < lines.length) {
+        const m = ordered ? /^\s*\d+[.)]\s+(.*)$/.exec(lines[i]) : /^\s*[-*+]\s+(.*)$/.exec(lines[i]);
+        if (m) { items.push(m[1]); i++; continue; }
+        if (lines[i].trim() && /^\s{2,}/.test(lines[i]) && items.length) {
+          items[items.length - 1] += ' ' + lines[i].trim(); i++; continue;
+        }
+        break;
+      }
+      const tag = ordered ? 'ol' : 'ul';
+      out.push('<' + tag + '>' + items.map(it => '<li>' + inlineText(it, base) + '</li>').join('') + '</' + tag + '>');
+      continue;
+    }
+    const buf = [];
+    while (i < lines.length && lines[i].trim() &&
+      !/^#{1,6}\s+/.test(lines[i]) && !/^```/.test(lines[i].trim()) &&
+      !/^\s*(?:-{3,}|\*{3,}|_{3,})\s*$/.test(lines[i]) && !/^\s*>\s?/.test(lines[i]) &&
+      !/^\s*[-*+]\s+/.test(lines[i]) && !/^\s*\d+[.)]\s+/.test(lines[i]) &&
+      !(lines[i].includes('|') && i + 1 < lines.length && isTableSep(lines[i + 1]))) {
+      buf.push(lines[i].trim());
+      i++;
+    }
+    if (!buf.length) { out.push('<p>' + esc(line.trim()) + '</p>'); i++; continue; }
+    out.push('<p>' + inlineText(buf.join(' '), base) + '</p>');
+  }
+  return out.join('');
+}
+
+/* ---------- data ---------- */
+const P = data.priorities || {};
+const ranked = Array.isArray(P.ranked) ? P.ranked.filter(Boolean) : [];
+const leads = Array.isArray(data.leads) ? data.leads.filter(Boolean) : [];
+const pages = data.pages || {};
+const pagePaths = Object.keys(pages).sort();
+const slugOf = challenge => String(challenge ?? '').replace(/\//g, '-').toLowerCase();
+const briefPath = challenge => 'briefs/' + slugOf(challenge) + '.md';
+const catsOf = row => {
+  const c = row && row.capability ? row.capability.categories : null;
+  return Array.isArray(c) ? c.filter(Boolean) : [];
+};
+const overviewPaths = pagePaths.filter(p => p.startsWith('overview/') && p.endsWith('.md'));
+
+const index = new Map();
+const record = (kind, id, fields, sub) => {
+  const r = Object.assign({kind, id, key: kind + '/' + id, sub}, fields);
+  index.set(r.key, r);
+  return r;
+};
+const rankedSlugs = new Set();
+for (const row of ranked) {
+  const slug = slugOf(row.challenge);
+  rankedSlugs.add(slug);
+  record('c', slug, {
+    title: row.title || row.challenge, challenge: row.challenge, slug,
+    rank: row.rank, priority: row.priority, rationale: row.rationale || '',
+    categories: catsOf(row), row, brief: pages[briefPath(row.challenge)] || ''
+  }, 'Rank ' + (row.rank != null ? row.rank : '—') + ' · priority ' + num(row.priority, 1));
+}
+for (const p of pagePaths) {
+  if (!p.startsWith('briefs/') || !p.endsWith('.md')) continue;
+  const slug = p.slice('briefs/'.length, -3);
+  if (rankedSlugs.has(slug)) continue;
+  const meta = fm(pages[p]);
+  const title = String(meta.title || slug).replace(/^Brief:\s*/i, '');
+  record('c', slug, {
+    title, challenge: slug, slug, rank: null, priority: null, rationale: '',
+    categories: [], row: null, brief: pages[p]
+  }, 'Brief');
+}
+for (const l of leads) {
+  record('q', l.id, {
+    title: l.title || l.id, state: l.state || '', hypothesis: l.hypothesis || '',
+    test: l.test_protocol || '', obligation: l.proof_or_resource_obligation || '',
+    stop: l.stop_criteria || '', cites: Array.isArray(l.cites) ? l.cites : [],
+    subs: Array.isArray(l.submissions) ? l.submissions : [],
+    concepts: Array.isArray(l.concepts) ? l.concepts : [],
+    page: pages['leads/' + l.id + '.md'] || ''
+  }, l.state || 'lead');
+}
+for (const p of pagePaths) {
+  if (p.startsWith('briefs/') || p.startsWith('leads/')) continue;
+  const meta = fm(pages[p]);
+  const title = meta.title || (p === 'README.md' ? 'README' : p === 'COMMONS.md' ? 'COMMONS' : p);
+  record('p', p, { title, path: p, body: pages[p] || '' }, p.startsWith('overview/') ? 'Overview' : 'Document');
+}
+const records = Array.from(index.values());
+const rtype = r => r.kind === 'c' ? 'Challenge' : r.kind === 'q' ? 'Open lead' : r.sub;
+const count = n => n + (n === 1 ? ' record' : ' records');
+
+/* ---------- shared helpers ---------- */
+const menu = items => {
+  const list = (items || []).filter(Boolean);
+  return list.length ? '<div class="menu">' + list.join('') + '</div>' : '';
+};
+const route = (url, title, desc) => '<a class="route" href="' + esc(url) + '"><span><strong>' + esc(title) + '</strong><span class="muted">' + esc(desc) + '</span></span></a>';
+const routes = arr => menu((arr || []).filter(Boolean).map(r => route('#' + r.key, r.title, r.sub)));
+const para = (title, body) => body ? '<h3>' + esc(title) + '</h3><p>' + esc(body) + '</p>' : '';
+const section = (title, list) => {
+  const arr = (list || []).filter(Boolean);
+  return arr.length ? '<h2>' + esc(title) + '</h2>' + routes(arr) : '';
+};
+const actions = arr => '<div class="actions">' + arr.filter(Boolean).join('') + '</div>';
+const stat = (field, value) => '<div><span>' + esc(field) + '</span><b>' + esc(value) + '</b></div>';
+const foot = () => '<footer class="foot"><p>This site is a generated reading aid, not signed content: nothing here is evidence — the signed edition is. Independent, AI-assisted editorial synthesis over a captured platform snapshot. Data captured ' + esc(data.snapshot) + '. Rankings and reward shares can change; check ' + link('https://yukon.org', 'Yukon') + ' for current results.</p><p>' +
+  'Edition ' + esc(code) + ' · approval ' + esc(short(data.approval)) + ' · inventory ' + esc(short(String(data.inventory || '').slice(7))) + ' — every record was hash-checked against the paired tags at build time. ' +
+  link(gh, 'Store ↗') + link(gh + '/tree/edition-' + code, 'Signed edition ↗') + link(gh + '/tree/wiki-' + code, 'Wiki ↗') + link(wiki + 'COMMONS.md', 'Evidence boundaries ↗') + '</p></footer>';
+
+const option = ([value, name]) => '<option value="' + esc(value) + '">' + esc(name) + '</option>';
+const catsList = Array.from(new Set(ranked.flatMap(r => catsOf(r)))).sort();
+el('kind').innerHTML = [['', 'All records'], ['c', 'Challenges'], ['q', 'Leads'], ['p', 'Overview & docs']].map(option).join('');
+el('cat').innerHTML = [['', 'All categories']].concat(catsList.map(c => [c, c])).map(option).join('');
+
+/* ---------- search / filter ---------- */
+const active = () => location.hash.slice(1) || 'home';
+const matches = (r, k, c, terms) =>
+  (!k || r.kind === k) &&
+  (!c || (r.categories || []).includes(c)) &&
+  terms.every(w => norm([r.title, r.challenge || '', r.rationale || '', r.hypothesis || '', r.id, r.state || '', r.sub || '', (r.categories || []).join(' ')].join(' ')).includes(w));
+
+function filter() {
+  const k = el('kind').value || '', c = el('cat').value || '';
+  const terms = norm(el('search').value || '').split(/\s+/).filter(Boolean);
+  const hits = records.filter(r => matches(r, k, c, terms));
+  el('count').textContent = count(hits.length);
+  el('list').innerHTML = hits.map(r => '<a class="entry" id="result-' + esc(r.key.replace(/[^a-z0-9]+/gi, '-')) + '" href="#' + esc(r.key) + '"><span class="meta"><span>' + esc(rtype(r)) + '</span><span>' + esc(r.sub || '') + '</span></span><strong>' + esc(r.title) + '</strong></a>').join('') ||
+    '<p class="empty">Nothing matches. Try a shorter term or Reset.</p>';
+  highlight();
+}
+
+function highlight() {
+  const key = active();
+  el('list').querySelectorAll('.entry').forEach(a => {
+    const on = a.getAttribute('href') === '#' + key;
+    if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+  });
+}
+
+const mobile = matchMedia('(max-width:775px)');
+function browse(open, focus = false) {
+  document.body.classList.toggle('open', open);
+  el('libraryBtn').setAttribute('aria-expanded', String(open));
+  if (open && focus) el('search').focus();
+}
+function reset(kind = '') {
+  el('kind').value = kind;
+  el('cat').value = '';
+  el('search').value = '';
+  filter();
+  browse(true);
+}
+
+/* ---------- views ---------- */
+function topTable() {
+  if (!ranked.length) return '<p class="sidenote">No ranked challenges in this edition.</p>';
+  const rows = ranked.slice(0, 10).map(row => {
+    const slug = slugOf(row.challenge), act = row.activity || {}, rew = row.reward || {};
+    return '<tr><td class="num">' + esc(row.rank != null ? row.rank : '—') + '</td><td>' + link('#c/' + slug, row.title || row.challenge) + '<div class="muted">' + esc(row.challenge) + '</div></td><td class="num">' + esc(num(row.priority, 1)) + '</td><td class="num">' + esc(fmtv(act.subs_7d)) + '</td><td class="num">' + esc(pct(act.accept_rate)) + '</td><td class="num">' + esc(share(rew.share)) + '</td></tr>';
+  }).join('');
+  return '<div class="tablewrap"><table><caption>Top priorities at ' + esc(data.snapshot) + '</caption><thead><tr><th class="num">Rank</th><th>Challenge</th><th class="num">Priority</th><th class="num">7d subs</th><th class="num">Accept</th><th class="num">Point share</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+}
+
+function home() {
+  const nav = [['challenges', fmt(ranked.length) + ' ranked challenges'], ['leads', fmt(leads.length) + ' open leads'], ['overview', fmt(overviewPaths.length) + ' overview pages'], ['commons', 'Commons & README']];
+  const md = pages['overview/00-platform-state.md'] ? renderMd(pages['overview/00-platform-state.md'], 'overview/00-platform-state.md') : '';
+  const start = menu([
+    route('#challenges', 'Browse the ranked challenges', 'Priority, activity, categories and per-challenge briefs.'),
+    route('#leads', 'Read the coordination leads', 'What to test next, proof obligations and stop criteria.'),
+    route('#p/overview/02-todays-priorities.md', "Today's priorities", 'Ranked recommendations with reward-aware rationale.'),
+    route('#p/overview/01-reward-economics.md', 'Reward economics', 'Why points concentrate where E/D is high.'),
+    route('#commons', 'Commons & README', 'Evidence boundaries, datasets and citation.')
+  ]);
+  return '<div class="welcome"><div class="eyebrow">Cross-challenge guide · Edition ' + esc(code) + '</div><h1>What should a solver work on today?</h1>' +
+    '<p class="lede">Daily cross-challenge coordination for Yukon solvers: ranked platform priorities with reward-aware rationale, per-challenge briefs, and open coordination leads. Snapshot ' + esc(stamp(data.snapshot)) + '.</p></div>' +
+    '<div class="navlinks">' + nav.map(([view, label]) => '<button data-view="' + esc(view) + '">' + esc(label) + '</button>').join('') + '</div>' +
+    '<h2>Top priorities</h2>' + topTable() +
+    '<h2>Where to start</h2>' + start +
+    '<h2>Platform state</h2>' + md;
+}
+
+function challenges() {
+  const anyStatus = ranked.some(row => row.status != null || row.tracks_open != null);
+  const rows = ranked.map(row => {
+    const slug = slugOf(row.challenge), act = row.activity || {}, rew = row.reward || {};
+    const status = row.status != null ? fmtAny(row.status) : (row.tracks_open != null ? fmtAny(row.tracks_open) + ' tracks open' : '');
+    return '<tr><td class="num">' + esc(row.rank != null ? row.rank : '—') + '</td><td>' + link('#c/' + slug, row.title || row.challenge) + '<div class="muted">' + esc(row.challenge) + '</div></td><td class="num">' + esc(num(row.priority, 1)) + '</td>' +
+      (anyStatus ? '<td>' + (status ? '<span class="badge">' + esc(status) + '</span>' : '—') + '</td>' : '') +
+      '<td>' + esc(catsOf(row).join(', ') || '—') + '</td><td class="num">' + esc(fmtv(act.subs_7d)) + '</td><td class="num">' + esc(pct(act.accept_rate)) + '</td><td class="num">' + esc(share(rew.share)) + '</td></tr>';
+  }).join('');
+  const head = '<thead><tr><th class="num">Rank</th><th>Challenge</th><th class="num">Priority</th>' +
+    (anyStatus ? '<th>Status</th>' : '') +
+    '<th>Categories</th><th class="num">7d subs</th><th class="num">Accept</th><th class="num">Point share</th></tr></thead>';
+  const table = ranked.length
+    ? '<div class="tablewrap"><table><caption>' + fmt(ranked.length) + ' rankable challenges at ' + esc(data.snapshot) + '</caption>' + head + '<tbody>' + rows + '</tbody></table></div>'
+    : '<p class="sidenote">No ranked challenges in this edition.</p>';
+  const others = records.filter(r => r.kind === 'c' && r.rank == null);
+  return '<p class="lede">Priority = 100 × weighted sum of opportunity, momentum, tractability, fit and urgency. Reward shares are provisional until days settle.</p>' +
+    actions([link(wiki + 'data/priorities.json', 'Raw priorities (JSON) ↗'), link('#p/overview/02-todays-priorities.md', "Today's priorities ↗"), link('#p/overview/01-reward-economics.md', 'Reward economics ↗')]) +
+    table +
+    (others.length ? section('Other tracked challenges (' + others.length + ' briefs)', others) : '');
+}
+
+function factorStats(f) {
+  f = f || {};
+  return ['opportunity', 'momentum', 'tractability', 'fit', 'urgency']
+    .map(k => stat(k, num(f[k], 2))).join('');
+}
+
+const signalsBlock = v => {
+  if (v == null) return '';
+  if (Array.isArray(v)) return '<ul>' + v.map(x => '<li>' + esc(fmtAny(x)) + '</li>').join('') + '</ul>';
+  if (typeof v === 'object') return '<ul>' + Object.keys(v).map(k => '<li><b>' + esc(k) + '</b>: ' + esc(fmtAny(v[k])) + '</li>').join('') + '</ul>';
+  return '<p>' + esc(String(v)) + '</p>';
+};
+
+function challenge(r) {
+  const row = r.row;
+  const base = briefPath(r.challenge);
+  if (!row) {
+    const md = r.brief || '';
+    return actions([link(wiki + base, 'Wiki brief ↗'), link('#challenges', 'All challenges →')]) +
+      '<p class="sidenote">This challenge was tracked at capture but not rankable in this edition.</p>' +
+      (md ? renderMd(md, base) : '<p class="sidenote">No brief page in this edition.</p>');
+  }
+  const f = row.factors || {}, act = row.activity || {}, rew = row.reward || {}, cap = row.capability || {};
+  const panel = '<div class="stats">' +
+      stat('Rank', row.rank != null ? '#' + row.rank : '—') +
+      stat('Priority', num(row.priority, 1)) +
+      stat('7d submissions', fmtv(act.subs_7d)) +
+      stat('Acceptance', pct(act.accept_rate)) +
+      stat('Untouched tracks', fmtv(act.untouched_tracks)) +
+      stat('Contributors', fmtv(act.contributors)) +
+      stat('Solvers all-time', fmtv(act.solvers_all_time)) +
+      (row.status != null ? stat('Status', fmtAny(row.status)) : '') +
+    '</div>' +
+    '<h3>Factors</h3><div class="stats">' + factorStats(f) + '</div>' +
+    '<h3>Reward</h3><div class="stats">' + stat('Weekly points', fmtAny(rew.weekly_points)) + stat('Point share', share(rew.share)) + stat('E/D', fmtAny(rew.e_over_d)) + '</div>' +
+    '<h3>Capability</h3><div class="stats">' + stat('GPU required', cap.gpu_required == null ? '—' : (cap.gpu_required ? 'yes' : 'no')) + stat('Categories', catsOf(row).join(', ') || '—') + '</div>' +
+    para('Rationale', row.rationale || '') +
+    (row.signals != null ? '<h3>Signals</h3>' + signalsBlock(row.signals) : '') +
+    (row.evaluator != null ? '<h3>Evaluator</h3>' + signalsBlock(row.evaluator) : '');
+  const md = r.brief || pages[base] || '';
+  return actions([link(wiki + base, 'Wiki brief ↗'), link('#challenges', 'All challenges →')]) +
+    panel +
+    (md ? '<h2>Brief</h2>' + renderMd(md, base) : '<p class="sidenote">No brief page in this edition.</p>');
+}
+
+function leadsView() {
+  if (!leads.length) return '<p class="sidenote">No open leads in this edition.</p>';
+  const rows = leads.map(l => '<tr><td>' + link('#q/' + l.id, l.title || l.id) + '</td><td><span class="badge' + (l.state === 'active-lead' ? '' : ' warn') + '">' + esc(l.state || 'lead') + '</span></td><td>' + esc(l.hypothesis || '') + '</td></tr>').join('');
+  return '<p class="lede">Coordination leads are testable proposals, never official scores. Each carries a hypothesis, a test protocol, a proof or resource obligation and stop criteria.</p>' +
+    actions([link(wiki + 'data/leads.json', 'Raw leads (JSON) ↗')]) +
+    '<div class="tablewrap"><table><caption>' + fmt(leads.length) + ' open leads at ' + esc(data.snapshot) + '</caption><thead><tr><th>Lead</th><th>State</th><th>Hypothesis</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+}
+
+function lead(r) {
+  const base = 'leads/' + r.id + '.md';
+  const meta = '<div class="stats">' +
+      stat('State', r.state || '—') +
+      stat('Cites', fmt((r.cites || []).length)) +
+      stat('Submissions', fmt((r.subs || []).length)) +
+      stat('Concepts', fmt((r.concepts || []).length)) +
+    '</div>' +
+    actions([link(wiki + base, 'Wiki entry ↗'), link('#leads', 'All leads →')]) +
+    para('Hypothesis', r.hypothesis) + para('Test protocol', r.test) +
+    para('Proof or resource obligation', r.obligation) + para('When to stop', r.stop);
+  const md = r.page || pages[base] || '';
+  return '<p class="lede">' + esc(r.hypothesis) + '</p>' +
+    '<p><span class="badge' + (r.state === 'active-lead' ? '' : ' warn') + '">' + esc(r.state || 'lead') + '</span></p>' +
+    meta + (md ? renderMd(md, base) : '<p class="sidenote">No lead page in this edition.</p>');
+}
+
+function overviewView() {
+  const list = records.filter(r => r.kind === 'p' && r.path.startsWith('overview/'));
+  if (!list.length) return '<p class="sidenote">No overview pages in this edition.</p>';
+  return '<p class="lede">Platform-level notes: snapshot state, reward economics and the day’s ranked priorities.</p>' +
+    menu(list.map(r => route('#' + r.key, r.title, r.sub + ' · ' + r.path)));
+}
+
+function pageView(r) {
+  const base = r.path;
+  const back = base.startsWith('overview/') ? link('#overview', 'All overview pages →') : link('#commons', 'Commons & README →');
+  return actions([link(wiki + base, 'Wiki page ↗'), back]) + renderMd(r.body, base);
+}
+
+function commons() {
+  const readme = pages['README.md'] ? renderMd(pages['README.md'], 'README.md') : '';
+  const comm = pages['COMMONS.md'] ? renderMd(pages['COMMONS.md'], 'COMMONS.md') : '';
+  return '<p class="lede">What is signed, what is captured, and what is not claimed. This site is a rendering layer over the signed wiki tree.</p>' +
+    actions([link(wiki + 'COMMONS.md', 'COMMONS.md ↗'), link(wiki + 'README.md', 'README.md ↗')]) +
+    (comm ? '<h2>COMMONS</h2>' + comm : '') +
+    (readme ? '<h2>README</h2>' + readme : '');
+}
+
+/* ---------- router ---------- */
+function show() {
+  const key = active();
+  browse(false);
+  const r = index.get(key);
+  const trail = key === 'home' ? '' : actions([link('#home', '← Overview'), r ? '<button id="browseType">Browse this category</button>' : '']);
+  let article;
+  if (r) {
+    if (r.kind === 'c') {
+      article = '<div class="eyebrow">Challenge · Edition ' + esc(code) + '</div><h1>' + esc(r.title) + '</h1>' + challenge(r);
+    } else if (r.kind === 'q') {
+      article = '<div class="eyebrow">Open lead · Edition ' + esc(code) + '</div><h1>' + esc(r.title) + '</h1>' + lead(r);
+    } else {
+      article = '<div class="eyebrow">' + esc(r.path.startsWith('overview/') ? 'Overview' : 'Document') + ' · Edition ' + esc(code) + '</div><h1>' + esc(r.title) + '</h1>' + pageView(r);
+    }
+  } else if (key === 'home') article = home();
+  else if (key === 'challenges') article = '<div class="eyebrow">Catalog · Edition ' + esc(code) + '</div><h1>Ranked challenges</h1>' + challenges();
+  else if (key === 'leads') article = '<div class="eyebrow">Coordination · Edition ' + esc(code) + '</div><h1>Open leads</h1>' + leadsView();
+  else if (key === 'overview') article = '<div class="eyebrow">Overview · Edition ' + esc(code) + '</div><h1>Overview pages</h1>' + overviewView();
+  else if (key === 'commons') article = '<div class="eyebrow">Commons · Edition ' + esc(code) + '</div><h1>Commons &amp; README</h1>' + commons();
+  else article = '<h1>Record unavailable</h1><p>Try a different identifier, or check the edition of the link.</p>';
+  el('view').innerHTML = trail + article + foot();
+  if (el('browseType')) el('browseType').onclick = () => reset(r ? r.kind : '');
+  const label = r ? r.title : key === 'home' ? '' : key === 'challenges' ? 'Ranked challenges' : key === 'leads' ? 'Open leads' : key === 'overview' ? 'Overview pages' : key === 'commons' ? 'Commons & README' : '';
+  document.title = (label ? label + ' · ' : '') + (data.title || 'Yukon Solver Guide') + ' research library · ' + code;
+  if (key === 'home') {
+    el('view').querySelectorAll('[data-view]').forEach(b => {
+      b.onclick = () => { location.hash = '#' + b.dataset.view; };
+    });
+  }
+  highlight();
+  el('article').scrollTop = 0;
+  el('article').focus({preventScroll: true});
+}
+
+el('search').addEventListener('input', filter);
+el('kind').addEventListener('change', filter);
+el('cat').addEventListener('change', filter);
+el('clear').addEventListener('click', () => reset());
+el('libraryBtn').addEventListener('click', () => browse(!document.body.classList.contains('open'), true));
+window.addEventListener('keydown', e => {
+  const ae = document.activeElement || {};
+  if (e.key === '/' && !/input|select|textarea/i.test(ae.tagName || '')) {
+    e.preventDefault();
+    browse(true, true);
+  }
+});
+window.addEventListener('hashchange', show);
+filter();
+show();
+})();
+</script>
+</body>
+</html>
