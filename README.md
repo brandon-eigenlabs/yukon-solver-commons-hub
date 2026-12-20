@@ -51,6 +51,7 @@ Check that every file in `wiki-001` is the file that edition selects (no code fr
 ```sh
 git fetch origin refs/tags/wiki-001:refs/tags/wiki-001
 git clone https://github.com/brandon-eigenlabs/yukon-hub-guide.git ../yukon-hub-guide
+git -C ../yukon-hub-guide checkout a954ea3635ff542ad84eb08aface88a9964bec9b  # guide commit recorded for edition-001
 python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py \
   --store . --pin <APPROVAL_ID> --wiki-git-ref wiki-001
 ```
