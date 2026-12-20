@@ -10,10 +10,10 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 ## Current Snapshot
 
-- **Edition tag:** `edition-001` *(pending first edition)* · **Wiki tag:** `wiki-001` *(pending)* · **Captured:** `pending`
-- **Collection resource ID:** `assigned at genesis`
-- **Current edition ID:** `pending` (approval statement `pending`)
-- **Signed inventory (`inventory.json`):** `pending`
+- **Edition tag:** `edition-001` · **Wiki tag:** `wiki-001` · **Captured:** `2026-12-19T22:11:06Z`
+- **Collection resource ID:** `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`
+- **Current edition ID:** `898677d23241485cd931d01c66321e097adcaa5ea0d66312936e96c23043942e` (approval statement `22b8b63a356b0af3fba61d7d1fa1ea69872bf4029207e11facea15ad46d964dc`)
+- **Signed inventory (`inventory.json`):** `sha256:9e0e41f9d2daf392ea6acc9b9168e3402e41492d8fd59a5f794bbae272569e78`
 - **Curator authority:** `ed25519:6570126761b5f9776e6632647c6c30debf6eea4ab5cba59d744fb2142aaa57da` *(Tier 1 isolated bare key; see [`COMMONS.md`](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
 ## Cite this hub
@@ -21,7 +21,7 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 Suggested citation for the current edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its platform priorities, reward-economics reading, or coordination leads):
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-001) (pinned wiki tag: `wiki-001`, paired store tag: `edition-001`, collection ID: `assigned-at-genesis`)
+- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-001) (pinned wiki tag: `wiki-001`, paired store tag: `edition-001`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
 ```
 
 This copy is not signed and names the newest edition. From the first edition that carries it, each `wiki-NNN` tag has the line for its own edition under **Cite this hub** in its `README.md` or `COMMONS.md`; for an earlier edition, use its number from [Editions](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tags). A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared in its `--dependencies-file`. Because this hub changes every day, cite the specific `wiki-NNN` tag you read, not the moving `wiki` branch. The Yukon hub guide explains [how to use a hub](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md).
@@ -30,7 +30,7 @@ This copy is not signed and names the newest edition. From the first edition tha
 
 | Edition | Wiki Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---|---|
-| `edition-001` *(pending)* | `wiki-001` *(pending)* | `pending` | — | `pending` | `pending` |
+| `edition-001` | `wiki-001` | `2026-12-19T22:11:06Z` | 52 | `898677d23241485cd931d01c66321e097adcaa5ea0d66312936e96c23043942e` | `22b8b63a356b0af3fba61d7d1fa1ea69872bf4029207e11facea15ad46d964dc` |
 
 ## Offline Verification
 
