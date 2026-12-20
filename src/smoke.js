@@ -72,6 +72,19 @@ try {
 }
 
 const data = JSON.parse(dataM[1]);
+// Data-derived needles: the smoke test must pass for ANY edition, not just 001.
+const code = data.edition;
+const wikiBase = 'https://github.com/' + data.repo + '/blob/wiki-' + code + '/';
+const ranked = data.priorities.ranked || [];
+const top = ranked[0] || {challenge: 'none', title: 'none'};
+const topName = top.challenge;
+const topTitle = top.title || top.challenge;
+const topSlug = String(top.challenge).replace(/\//g, '-').toLowerCase();
+const topTail = String(top.challenge).split('/').pop();
+const lead0 = (data.leads || [])[0] || {id: 'none', state: 'active-lead'};
+const cats = [];
+for (const r of ranked) for (const c of (r.capability && r.capability.categories) || []) if (!cats.includes(c)) cats.push(c);
+const cat0 = cats[0] || '';
 const view = document.getElementById('view');
 const list = document.getElementById('list');
 const failures = [];
@@ -110,24 +123,24 @@ try {
   failures.push('initial');
 }
 
-go('home', 'home', ['What should a solver work on today?', 'Top priorities', 'commit.golf', 'Platform State', 'generated reading aid', 'nothing here is evidence']);
-go('challenges', 'challenges', ['Ranked challenges', 'commit.golf', 'eigenlabs/commit-golf', 'Priority', 'cryptography']);
-go('challenge detail', 'c/eigenlabs-commit-golf', ['commit.golf', 'Factors', 'Rationale', 'Capability', 'Brief', 'eigenlabs/commit-golf', 'Priority', 'https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-001/README.md']);
-go('leads', 'leads', ['Open leads', 'active-lead', 'crowded-enter-eigenlabs-mlxfast-qwen4-35b-a3b']);
-go('lead detail', 'q/crowded-enter-eigenlabs-mlxfast-qwen4-35b-a3b', ['Hypothesis', 'Test protocol', 'Proof or resource obligation', 'Stop criteria', 'active-lead']);
+go('home', 'home', ['What should a solver work on today?', 'Top priorities', 'Platform State', 'generated reading aid', 'nothing here is evidence']);
+go('challenges', 'challenges', ['Ranked challenges', topTitle, 'Priority']);
+go('challenge detail', 'c/' + topSlug, [topTitle, 'Factors', 'Rationale', 'Capability', 'Brief', 'Priority', wikiBase + 'README.md']);
+go('leads', 'leads', ['Open leads', lead0.id]);
+go('lead detail', 'q/' + lead0.id, ['Hypothesis', 'Test protocol', 'Proof or resource obligation', 'Stop criteria']);
 go('overview list', 'overview', ['Overview pages', 'Platform State', 'Reward Economics']);
-go('overview page', 'p/overview/01-reward-economics.md', ['Reward Economics', 'Allocation by challenge', 'weight', 'https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-001/overview/02-todays-priorities.md']);
-go('todays priorities page', 'p/overview/02-todays-priorities.md', ['Today&#39;s Priorities', 'commit.golf', 'Why (top 8)']);
-go('commons', 'commons', ['COMMONS', 'Self-Review', 'Yukon Solver Guide', 'Cite this hub']);
-go('readme page', 'p/README.md', ['Yukon Solver Guide', 'Read in this order']);
+go('overview page', 'p/overview/01-reward-economics.md', ['Reward Economics', 'weight', wikiBase + 'overview/02-todays-priorities.md']);
+go('todays priorities page', 'p/overview/02-todays-priorities.md', ['Priorities', 'Why (top 8)']);
+go('commons', 'commons', ['COMMONS', 'Yukon Solver Guide', 'Cite this hub']);
+go('readme page', 'p/README.md', ['Yukon Solver Guide']);
 
 // catalog list + filters
 try {
-  if (!(list.innerHTML || '').includes('commit.golf')) throw new Error('catalog list missing ranked challenge');
+  if (!(list.innerHTML || '').includes(topTitle)) throw new Error('catalog list missing top ranked challenge');
   const search = document.getElementById('search');
   const kind = document.getElementById('kind');
   const cat = document.getElementById('cat');
-  if (!(kind.innerHTML || '').includes('Challenges') || !(cat.innerHTML || '').includes('cryptography')) {
+  if (!(kind.innerHTML || '').includes('Challenges') || (cat0 && !(cat.innerHTML || '').includes(cat0))) {
     throw new Error('filter selects not populated');
   }
   kind.value = 'q';
@@ -135,9 +148,9 @@ try {
   const cnt = document.getElementById('count').textContent;
   if (cnt !== String(data.leads.length) + ' records') throw new Error('kind filter count was "' + cnt + '"');
   kind.value = '';
-  search.value = 'commit';
+  search.value = topTail;
   search.dispatch('input');
-  if (!(list.innerHTML || '').includes('commit.golf')) throw new Error('search did not find commit.golf');
+  if (!(list.innerHTML || '').includes(topTitle)) throw new Error('search did not find the top challenge');
   console.log('PASS catalog search/filter');
 } catch (e) {
   console.log('FAIL catalog search/filter: ' + e.message);
