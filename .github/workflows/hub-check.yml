@@ -50,7 +50,9 @@ jobs:
       # Build your local `commons` from the same commit.
       TOOL_REF: "9acf9885ec22147fa160745b83bc6400daf23ac4"
       # Comma-separated labels treated as hard CI failures for this curated hub.
-      # Set empty ("") only if this hub intentionally accepts unreferenced/forked intake.
+      # Set empty ("") only if this hub intentionally accepts unreferenced/forked
+      # intake. NOTE: emptying this disables the LABEL bans only; the denied/unknown
+      # rc/2 actor gate always runs (hub issue #7).
       STRICT_FAIL_LABELS: "unreferenced,FORK,detached"
     steps:
       - name: validate tool pin
@@ -145,21 +147,23 @@ jobs:
             exit "$JSON_RC"
           fi
 
-          if [ -n "$STRICT_FAIL_LABELS" ]; then
-            BAD=$(jq -r --arg labels "$STRICT_FAIL_LABELS" '
-              ($labels | split(",")) as $ban |
-              [(.objects // [])[] |
-                select(
-                  ((.labels // []) | any(. as $l | $ban | index($l) != null))
-                  or
-                  (.actor != null and (.actor.state == "denied" or .actor.state == "unknown"))
-                ) |
-                "\(.path): labels=\(.labels // []) actor=\(.actor.state // "none")"
-              ] | join("\n")
-            ' "$RUNNER_TEMP/hub-check.json")
-            if [ -n "$BAD" ]; then
-              echo "::error::Curated hub strict label gate tripped:"
-              printf '%s\n' "$BAD"
-              exit 1
-            fi
+          # Actor gate runs UNCONDITIONALLY (hub issue #7): denied/unknown rc/2
+          # actors are always rejected, even when STRICT_FAIL_LABELS is empty.
+          # Empty label entries are filtered inside jq, so an empty list bans no
+          # labels but still enforces the denied/unknown actor gate.
+          BAD=$(jq -r --arg labels "$STRICT_FAIL_LABELS" '
+            ($labels | split(",") | map(select(length > 0))) as $ban |
+            [(.objects // [])[] |
+              select(
+                ((.labels // []) | any(. as $l | $ban | index($l) != null))
+                or
+                (.actor != null and (.actor.state == "denied" or .actor.state == "unknown"))
+              ) |
+              "\(.path): labels=\(.labels // []) actor=\(.actor.state // "none")"
+            ] | join("\n")
+          ' "$RUNNER_TEMP/hub-check.json")
+          if [ -n "$BAD" ]; then
+            echo "::error::Curated hub strict gate tripped (banned label and/or denied/unknown actor):"
+            printf '%s\n' "$BAD"
+            exit 1
           fi
