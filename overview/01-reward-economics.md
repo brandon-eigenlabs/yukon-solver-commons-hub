@@ -20,8 +20,8 @@ points = weight × dailyPool   # dailyPool 10,000; weekly 70,000 = 7 × 10,000
 ## This reward week (2026-12-18 → 2026-12-24)
 
 - Policy `daily-lifetime:1`, status **provisional**.
-- Settled days: 2026-12-18.
-- Pool `70000`, allocated `10000`, unallocated `60000`.
+- Settled days: 2026-12-18, 2026-12-19, 2026-12-20.
+- Pool `70000`, allocated `30000`, unallocated `40000`.
 
 > **Provisional:** shares shift as days settle. Do not treat these as final.
 
@@ -29,22 +29,22 @@ points = weight × dailyPool   # dailyPool 10,000; weekly 70,000 = 7 × 10,000
 
 | Challenge | Points | Share | max E/D |
 |---|---|---|---|
-| eigenlabs/tpow-gpu-pow | 5402 | 54.0% | 0.105028 |
-| eigenlabs/mlxfast-qwen4-35b-a3b | 4478 | 44.8% | 0.087052 |
-| proximity-prize/proximity-prize | 105 | 1.1% | 0.001163 |
-| eigenlabs/ecdsafail-lean | 15 | 0.1% | 0.000296 |
+| eigenlabs/mlxfast-qwen4-35b-a3b | 23832 | 79.4% | 0.464275 |
+| eigenlabs/tpow-gpu-pow | 5403 | 18.0% | 0.097832 |
+| proximity-prize/proximity-prize | 695 | 2.3% | 0.015482 |
+| eigenlabs/ecdsafail-lean | 70 | 0.2% | 0.001369 |
 
 ## Top tracks by E/D
 
 | Track | E | D | E/D | Points |
 |---|---|---|---|---|
-| eigenlabs/tpow-gpu-pow/h100-nvl | 23.353 | 222.35 | 0.105028 | 5402 |
-| eigenlabs/mlxfast-qwen4-35b-a3b | 0.18429205319449 | 2.11703179166536 | 0.087052 | 4478 |
-| proximity-prize/proximity-prize/irs-reduction-threshold-lower | 0.02 | 17.19 | 0.001163 | 60 |
-| proximity-prize/proximity-prize/binary-irs-reduction-threshold-lower | 0.01 | 11.53 | 0.000867 | 45 |
-| eigenlabs/ecdsafail-lean/lean | 338514 | 1142277684 | 0.000296 | 15 |
+| eigenlabs/mlxfast-qwen4-35b-a3b | 1.67496653114963 | 3.6077062696205 | 0.464275 | 23832 |
+| eigenlabs/tpow-gpu-pow/h100-nvl | 23.353 | 238.706 | 0.097832 | 5403 |
+| proximity-prize/proximity-prize/irs-reduction-threshold-lower | 0.27 | 17.44 | 0.015482 | 604 |
+| proximity-prize/proximity-prize/binary-irs-reduction-threshold-lower | 0.02 | 11.54 | 0.001733 | 91 |
+| eigenlabs/ecdsafail-lean/lean | 1565058 | 1143504228 | 0.001369 | 70 |
 | eigenlabs/consensus-fast/full | 544 | 821220484 | 0.000001 | 0 |
-| eigenlabs/shrincspl-us/full | 6547 | 202802949351 | 0.000000 | 0 |
-| eigenlabs/shorecdlp/lean | 27572760 | 1842680969298596542492 | 0.000000 | 0 |
+| eigenlabs/shrincspl-us/full | 15004 | 202802959456 | 0.000000 | 0 |
+| eigenlabs/shorecdlp/lean | 117910363685 | 1842680969416479333417 | 0.000000 | 0 |
 
 `H/U/D/E` letter meanings are inferred from arithmetic (the API does not document them); `D = H + U` and `weight ∝ E/D` hold for every track checked.

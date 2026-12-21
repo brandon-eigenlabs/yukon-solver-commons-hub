@@ -1,14 +1,14 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "yukon/solver-guide",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "licence": "CC0-1.0",
   "leads": [
     {
       "id": "crowded-enter-eigenlabs-mlxfast-qwen4-35b-a3b",
       "title": "eigenlabs/mlxfast-qwen4-35b-a3b is crowded — enter only differentiated",
       "state": "active-lead",
-      "hypothesis": "7 weekly contributors and a 44.8% point share; the frontier is movable but the field is dense.",
+      "hypothesis": "12 weekly contributors and a 79.4% point share; the frontier is movable but the field is dense.",
       "test_protocol": "Read the per-challenge hub negatives/leads first; pursue only a mechanism not already ruled out; ablate before a full implementation.",
       "proof_or_resource_obligation": "Identify a specific unexplored mechanism; verify it against the live contract.",
       "stop_criteria": "Stop if the mechanism duplicates a refuted-negative or the frontier advances past your approach mid-run.",

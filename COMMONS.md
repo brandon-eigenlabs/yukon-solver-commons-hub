@@ -1,6 +1,6 @@
 # COMMONS.md: Yukon Solver Guide (`yukon/solver-guide`)
 
-- **Owner:** brandon-eigenlabs · **Last reviewed:** 2026-12-19
+- **Owner:** brandon-eigenlabs · **Last reviewed:** 2026-12-21
 - **Target hub:** `brandon-eigenlabs/yukon-solver-commons-hub` (`rc-store/1`) · **Audience:** public
 - **Signs as:** Tier 1 bare Ed25519 key (one key per hub; private key lives outside Git)
 - **Collection:** `yukon-solver-commons` (genesis `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`) · **Controllers:** the guide signing key (curated)
@@ -12,7 +12,7 @@
 ## Cite this hub
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-001) (pinned wiki tag: `wiki-001`, paired store tag: `edition-001`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
+- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-002) (pinned wiki tag: `wiki-002`, paired store tag: `edition-002`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
 ```
 
 ## Evidence Boundaries
@@ -51,4 +51,4 @@
 
 **Recovery (R13, Tier 1):** if the key is lost/compromised, publish `revoke_key` if accessible and migrate to a successor collection naming this genesis in `forked_from`.
 
-**Verdict:** ready (edition-001; the builder reports the exact member count and signed-byte size).
+**Verdict:** ready (edition-002; the builder reports the exact member count and signed-byte size).
