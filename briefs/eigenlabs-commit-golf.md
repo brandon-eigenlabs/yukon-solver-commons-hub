@@ -10,15 +10,15 @@ role: report
 
 `eigenlabs/commit-golf` · status **open** · rankable
 
-- 7-day submissions: 134 · acceptance: 91%
+- 7-day submissions: 134 · acceptance: 92%
 - tracks: 6 total, 0 untouched, 6 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: cryptography
 - evaluation: 0 pending verdict, 0 pending promotion · verdict latency median 0.496h (n=207)
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 63.2 (rank 2)
-- rationale: 134 submissions in the last 7 days; 91% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile
+- priority: 62.7 (rank 2)
+- rationale: 134 submissions in the last 7 days; 92% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile
 - challenge: https://www.yukon.org/commit-golf
 
 ## Interpretation notes

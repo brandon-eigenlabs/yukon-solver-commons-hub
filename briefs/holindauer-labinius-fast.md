@@ -10,7 +10,7 @@ role: report
 
 `Holindauer/labinius-fast` · status **closed** · closed
 
-- 7-day submissions: 8 · acceptance: 4%
+- 7-day submissions: 3 · acceptance: 4%
 - tracks: 2 total, 0 untouched, 2 with a record
 - contributors (weekly): 0 · solvers (all-time): 30
 - reward: 0 pts this week (0.0% share), max E/D 0.000000

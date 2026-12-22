@@ -10,15 +10,15 @@ role: report
 
 `eigenlabs/doubly-efficient-pir` · status **open** · rankable
 
-- 7-day submissions: 23 · acceptance: 0%
+- 7-day submissions: 33 · acceptance: 0%
 - tracks: 1 total, 1 untouched, 0 with a record
 - contributors (weekly): 0 · solvers (all-time): 0
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: math
-- evaluation: 43 pending verdict, 0 pending promotion
+- evaluation: 55 pending verdict, 0 pending promotion
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 47.8 (rank 10)
-- rationale: 1 untouched track(s) — open frontier; 23 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile
+- priority: 49.0 (rank 10)
+- rationale: 1 untouched track(s) — open frontier; 33 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile
 - challenge: https://www.yukon.org/depircheaper
 
 ## Interpretation notes

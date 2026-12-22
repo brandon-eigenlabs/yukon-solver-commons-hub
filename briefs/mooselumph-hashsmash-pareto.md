@@ -10,15 +10,15 @@ role: report
 
 `mooselumph/hashsmash-pareto` · status **open** · rankable
 
-- 7-day submissions: 273 · acceptance: 3%
+- 7-day submissions: 303 · acceptance: 3%
 - tracks: 4 total, 2 untouched, 2 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: cryptanalysis
-- evaluation: 1543 pending verdict, 0 pending promotion
+- evaluation: 1551 pending verdict, 0 pending promotion
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 41.1 (rank 15)
-- rationale: 2 untouched track(s) — open frontier; 273 submissions in the last 7 days; 3% acceptance rate; matches your hardware/category profile
+- priority: 41.1 (rank 16)
+- rationale: 2 untouched track(s) — open frontier; 303 submissions in the last 7 days; 3% acceptance rate; matches your hardware/category profile
 - challenge: https://www.yukon.org/#challenges
 
 ## Interpretation notes

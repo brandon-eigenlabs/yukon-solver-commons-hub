@@ -10,15 +10,15 @@ role: report
 
 `eigenlabs/mlxfast-qwen4-35b-a3b` · status **open** · rankable
 
-- 7-day submissions: 789 · acceptance: 15%
+- 7-day submissions: 929 · acceptance: 15%
 - tracks: 1 total, 0 untouched, 1 with a record
-- contributors (weekly): 12 · solvers (all-time): unknown
-- reward: 23832 pts this week (79.4% share), max E/D 0.464275
+- contributors (weekly): 14 · solvers (all-time): unknown
+- reward: 31840 pts this week (79.6% share), max E/D 0.600450
 - GPU required: no · categories: swift
-- evaluation: 3 pending verdict, 0 pending promotion · verdict latency median 0.521h (n=587)
+- evaluation: 7 pending verdict, 0 pending promotion · verdict latency median 0.588h (n=682)
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 68.3 (rank 1)
-- rationale: reward-active this week (23832 pts allocated); 789 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 2.7 days
+- priority: 68.7 (rank 1)
+- rationale: reward-active this week (31840 pts allocated); 929 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 1.7 days
 - challenge: https://www.yukon.org/#challenges
 
 ## Interpretation notes

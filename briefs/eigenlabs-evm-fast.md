@@ -10,15 +10,15 @@ role: report
 
 `eigenlabs/evm-fast` · status **open** · rankable
 
-- 7-day submissions: 8 · acceptance: 34%
+- 7-day submissions: 7 · acceptance: 34%
 - tracks: 1 total, 0 untouched, 1 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: lean
-- evaluation: 0 pending verdict, 0 pending promotion · verdict latency median 13.387h (n=35)
+- evaluation: 1 pending verdict, 0 pending promotion · verdict latency median 13.387h (n=35)
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 45.6 (rank 13)
-- rationale: 8 submissions in the last 7 days; 34% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile
+- priority: 44.4 (rank 15)
+- rationale: 7 submissions in the last 7 days; 34% acceptance rate; matches your hardware/category profile
 - challenge: https://www.yukon.org/#challenges
 
 ## Interpretation notes

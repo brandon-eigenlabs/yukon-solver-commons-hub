@@ -10,15 +10,15 @@ role: report
 
 `mooselumph/dcp` · status **open** · rankable
 
-- 7-day submissions: 508 · acceptance: 0%
+- 7-day submissions: 390 · acceptance: 0%
 - tracks: 1 total, 1 untouched, 0 with a record
 - contributors (weekly): 0 · solvers (all-time): 0
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: math
 - evaluation: 2080 pending verdict, 0 pending promotion
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 46.5 (rank 12)
-- rationale: 1 untouched track(s) — open frontier; 508 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile
+- priority: 46.5 (rank 13)
+- rationale: 1 untouched track(s) — open frontier; 390 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile
 - challenge: https://www.yukon.org/dcp
 
 ## Interpretation notes

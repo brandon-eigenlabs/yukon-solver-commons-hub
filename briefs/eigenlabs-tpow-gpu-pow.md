@@ -10,15 +10,15 @@ role: report
 
 `eigenlabs/tpow-gpu-pow` · status **open** · rankable
 
-- 7-day submissions: 653 · acceptance: 1%
+- 7-day submissions: 989 · acceptance: 1%
 - tracks: 1 total, 0 untouched, 1 with a record
-- contributors (weekly): 1 · solvers (all-time): 3
-- reward: 5403 pts this week (18.0% share), max E/D 0.097832
+- contributors (weekly): 3 · solvers (all-time): 3
+- reward: 7112 pts this week (17.8% share), max E/D 0.146813
 - GPU required: yes · categories: cuda
-- evaluation: 0 pending verdict, 0 pending promotion · verdict latency median 0.098h (n=612)
+- evaluation: 3 pending verdict, 0 pending promotion · verdict latency median 0.102h (n=932)
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 56.4 (rank 5)
-- rationale: reward-active this week (5403 pts allocated); 653 submissions in the last 7 days; 1% acceptance rate; improvement accepted within the last 3 days; closes in 10.7 days
+- priority: 56.0 (rank 6)
+- rationale: reward-active this week (7112 pts allocated); 989 submissions in the last 7 days; 1% acceptance rate; improvement accepted within the last 3 days; closes in 9.7 days
 - challenge: https://www.yukon.org/tpow-fast
 
 ## Interpretation notes

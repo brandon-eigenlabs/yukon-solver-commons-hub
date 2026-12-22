@@ -10,7 +10,7 @@ role: report
 
 `layr-labs/ec-rank` · status **closed** · closed
 
-- 7-day submissions: 9 · acceptance: 89%
+- 7-day submissions: 0 · acceptance: 89%
 - tracks: 1 total, 0 untouched, 1 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000

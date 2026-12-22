@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-21T01:00:15.365968+00:00",
+  "captured_at": "2026-12-22T01:00:14.350052+00:00",
   "reward_week": {
     "starts_on": "2026-12-18",
     "ends_on": "2026-12-24",
@@ -10,11 +10,12 @@
     "settled_days": [
       "2026-12-18",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ],
     "point_pool": "70000",
-    "allocated_points": "30000",
-    "unallocated_points": "40000"
+    "allocated_points": "40000",
+    "unallocated_points": "30000"
   },
   "method": {
     "weights": {
@@ -34,25 +35,25 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 68.31,
+      "priority": 68.74,
       "factors": {
-        "opportunity": 0.47254999999999997,
-        "momentum": 0.9971712980925099,
-        "tractability": 0.4048309178743961,
+        "opportunity": 0.475,
+        "momentum": 0.9970112804656722,
+        "tractability": 0.4059722222222222,
         "fit": 0.8,
-        "urgency": 0.9111170393395062
+        "urgency": 0.9444499807299382
       },
       "activity": {
-        "subs_7d": 789,
-        "accept_rate": 0.1497584541062802,
+        "subs_7d": 929,
+        "accept_rate": 0.15138888888888888,
         "untouched_tracks": 0,
-        "contributors": 12,
+        "contributors": 14,
         "solvers_all_time": null
       },
       "reward": {
-        "weekly_points": "23832",
-        "share": "0.794400",
-        "e_over_d": "0.464275"
+        "weekly_points": "31840",
+        "share": "0.796000",
+        "e_over_d": "0.600450"
       },
       "capability": {
         "gpu_required": false,
@@ -61,31 +62,31 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 3,
+        "pending_evaluation": 7,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 0.521,
-          "p90": 1.028,
+          "median": 0.588,
+          "p90": 1.463,
           "max": 5.778,
-          "n": 587
+          "n": 682
         },
         "promotion_lag_hours": {
           "median": 0.003,
-          "p90": 0.135,
+          "p90": 0.122,
           "max": 5.103,
-          "n": 93
+          "n": 109
         },
         "time_to_land_hours": {
-          "median": 0.443,
-          "p90": 1.092,
+          "median": 0.474,
+          "p90": 1.44,
           "max": 6.295,
-          "n": 93
+          "n": 109
         },
         "inter_promotion_interval_hours": {
-          "median": 0.692,
-          "p90": 2.373,
+          "median": 0.743,
+          "p90": 2.749,
           "max": 46.352,
-          "n": 92
+          "n": 108
         }
       },
       "signals": {
@@ -119,7 +120,7 @@
         },
         "race_ratio": 0.64
       },
-      "rationale": "reward-active this week (23832 pts allocated); 789 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 2.7 days",
+      "rationale": "reward-active this week (31840 pts allocated); 929 submissions in the last 7 days; 15% acceptance rate; improvement accepted within the last 3 days; closes in 1.7 days",
       "hub": null
     },
     {
@@ -129,17 +130,17 @@
       "status": "open",
       "tracks_open": 6,
       "tracks_paused": 0,
-      "priority": 63.17,
+      "priority": 62.74,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.9945696574590246,
-        "tractability": 0.940482233502538,
+        "momentum": 0.9757595631186299,
+        "tractability": 0.9423832923832924,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
         "subs_7d": 134,
-        "accept_rate": 0.9149746192893401,
+        "accept_rate": 0.9176904176904177,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -214,27 +215,177 @@
         },
         "race_ratio": 0.56
       },
-      "rationale": "134 submissions in the last 7 days; 91% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
+      "rationale": "134 submissions in the last 7 days; 92% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
       "hub": null
     },
     {
       "rank": 3,
+      "challenge": "eigenlabs/hermite-svp-pareto",
+      "title": "eigenlabs/hermite-svp-pareto",
+      "status": "open",
+      "tracks_open": 1023,
+      "tracks_paused": 0,
+      "priority": 58.47,
+      "factors": {
+        "opportunity": 0.25,
+        "momentum": 0.9986848264011006,
+        "tractability": 0.7,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 212,
+        "accept_rate": 1.0,
+        "untouched_tracks": 0,
+        "contributors": 0,
+        "solvers_all_time": null
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "lean"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 0,
+        "pending_promotion": 0,
+        "verdict_latency_hours": null,
+        "promotion_lag_hours": null,
+        "time_to_land_hours": null,
+        "inter_promotion_interval_hours": null
+      },
+      "signals": {
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
+        "momentum_saturated": true,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "swift",
+            "lean",
+            "math",
+            "cryptanalysis",
+            "cryptography",
+            "rust",
+            "algorithmic",
+            "rocq",
+            "optimization",
+            "distributed-systems"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": false,
+          "claimed_score_max": null
+        },
+        "race_ratio": null
+      },
+      "rationale": "212 submissions in the last 7 days; 100% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile; activity sampled from a subset of tracks",
+      "hub": null
+    },
+    {
+      "rank": 4,
+      "challenge": "eigenlabs/recursion-fast",
+      "title": "recursion.fast",
+      "status": "open",
+      "tracks_open": 2,
+      "tracks_paused": 0,
+      "priority": 56.97,
+      "factors": {
+        "opportunity": 0.25,
+        "momentum": 0.9983956243626799,
+        "tractability": 0.6255999999999999,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 556,
+        "accept_rate": 0.8937142857142857,
+        "untouched_tracks": 0,
+        "contributors": 0,
+        "solvers_all_time": null
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "cryptography"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 2,
+        "pending_promotion": 0,
+        "verdict_latency_hours": null,
+        "promotion_lag_hours": null,
+        "time_to_land_hours": null,
+        "inter_promotion_interval_hours": null
+      },
+      "signals": {
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
+        "momentum_saturated": true,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "swift",
+            "lean",
+            "math",
+            "cryptanalysis",
+            "cryptography",
+            "rust",
+            "algorithmic",
+            "rocq",
+            "optimization",
+            "distributed-systems"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": 1556449.91
+        },
+        "race_ratio": null
+      },
+      "rationale": "556 submissions in the last 7 days; 89% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
+      "hub": null
+    },
+    {
+      "rank": 5,
       "challenge": "eigenlabs/consensus-fast",
       "title": "ConsensusFast",
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 57.59,
+      "priority": 56.32,
       "factors": {
         "opportunity": 0.15,
-        "momentum": 0.8869845823221467,
-        "tractability": 0.48970189701897016,
+        "momentum": 0.8241402520379336,
+        "tractability": 0.4881720430107527,
         "fit": 0.8,
-        "urgency": 0.9118114837839506
+        "urgency": 0.9451444251743827
       },
       "activity": {
-        "subs_7d": 86,
-        "accept_rate": 0.27100271002710025,
+        "subs_7d": 66,
+        "accept_rate": 0.26881720430107525,
         "untouched_tracks": 0,
         "contributors": 1,
         "solvers_all_time": 12
@@ -257,7 +408,7 @@
           "median": 0.125,
           "p90": 0.151,
           "max": 0.433,
-          "n": 327
+          "n": 330
         },
         "promotion_lag_hours": {
           "median": 0.002,
@@ -309,110 +460,35 @@
         },
         "race_ratio": 0.24
       },
-      "rationale": "reward-active this week (0 pts allocated); 86 submissions in the last 7 days; 27% acceptance rate; improvement accepted within the last 3 days; closes in 2.6 days",
+      "rationale": "reward-active this week (0 pts allocated); 66 submissions in the last 7 days; 27% acceptance rate; closes in 1.6 days; matches your hardware/category profile",
       "hub": null
     },
     {
-      "rank": 4,
-      "challenge": "eigenlabs/recursion-fast",
-      "title": "recursion.fast",
-      "status": "open",
-      "tracks_open": 2,
-      "tracks_paused": 0,
-      "priority": 56.83,
-      "factors": {
-        "opportunity": 0.25,
-        "momentum": 0.9952311644696681,
-        "tractability": 0.6224159402241594,
-        "fit": 0.8,
-        "urgency": 0.0
-      },
-      "activity": {
-        "subs_7d": 582,
-        "accept_rate": 0.8891656288916563,
-        "untouched_tracks": 0,
-        "contributors": 0,
-        "solvers_all_time": null
-      },
-      "reward": {
-        "weekly_points": "0",
-        "share": "0.000000",
-        "e_over_d": "0.000000"
-      },
-      "capability": {
-        "gpu_required": false,
-        "categories": [
-          "cryptography"
-        ]
-      },
-      "evaluator": {
-        "pending_evaluation": 0,
-        "pending_promotion": 0,
-        "verdict_latency_hours": null,
-        "promotion_lag_hours": null,
-        "time_to_land_hours": null,
-        "inter_promotion_interval_hours": null
-      },
-      "signals": {
-        "solvers_coverage": "unknown",
-        "opportunity_floor": true,
-        "momentum_saturated": true,
-        "fit_profile": {
-          "profile": "custom",
-          "prefer_categories": [
-            "swift",
-            "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
-          ],
-          "avoid_keywords": [
-            "cuda",
-            "gpu",
-            "h100",
-            "h200"
-          ]
-        },
-        "score_encoding": {
-          "suspected": true,
-          "claimed_score_max": 1556449.91
-        },
-        "race_ratio": null
-      },
-      "rationale": "582 submissions in the last 7 days; 89% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
-      "hub": null
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "challenge": "eigenlabs/tpow-gpu-pow",
       "title": "TPoW — GPU Proof of Work",
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 56.38,
+      "priority": 55.98,
       "factors": {
         "opportunity": 0.575,
-        "momentum": 0.9996099718081655,
-        "tractability": 0.30985915492957744,
+        "momentum": 0.9721269942226307,
+        "tractability": 0.30720906282183313,
         "fit": 0.09999999999999998,
-        "urgency": 0.6444735208209877
+        "urgency": 0.6778064622114197
       },
       "activity": {
-        "subs_7d": 653,
-        "accept_rate": 0.014084507042253521,
+        "subs_7d": 989,
+        "accept_rate": 0.010298661174047374,
         "untouched_tracks": 0,
-        "contributors": 1,
+        "contributors": 3,
         "solvers_all_time": 3
       },
       "reward": {
-        "weekly_points": "5403",
-        "share": "0.180100",
-        "e_over_d": "0.097832"
+        "weekly_points": "7112",
+        "share": "0.177800",
+        "e_over_d": "0.146813"
       },
       "capability": {
         "gpu_required": true,
@@ -421,31 +497,31 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 0,
+        "pending_evaluation": 3,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 0.098,
-          "p90": 0.556,
+          "median": 0.102,
+          "p90": 0.381,
           "max": 5.193,
-          "n": 612
+          "n": 932
         },
         "promotion_lag_hours": {
           "median": 0.002,
           "p90": 0.002,
           "max": 0.002,
-          "n": 9
+          "n": 10
         },
         "time_to_land_hours": {
           "median": 0.182,
-          "p90": 0.459,
+          "p90": 0.369,
           "max": 0.459,
-          "n": 9
+          "n": 10
         },
         "inter_promotion_interval_hours": {
-          "median": 3.017,
+          "median": 3.097,
           "p90": 58.554,
           "max": 58.554,
-          "n": 8
+          "n": 9
         }
       },
       "signals": {
@@ -479,27 +555,217 @@
         },
         "race_ratio": 0.06
       },
-      "rationale": "reward-active this week (5403 pts allocated); 653 submissions in the last 7 days; 1% acceptance rate; improvement accepted within the last 3 days; closes in 10.7 days",
+      "rationale": "reward-active this week (7112 pts allocated); 989 submissions in the last 7 days; 1% acceptance rate; improvement accepted within the last 3 days; closes in 9.7 days",
       "hub": null
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "challenge": "eigenlabs/shorecdlp",
+      "title": "eigenlabs/shorecdlp",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 52.14,
+      "factors": {
+        "opportunity": 0.21666666666666667,
+        "momentum": 0.7066898077385204,
+        "tractability": 0.7986301369863014,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 10,
+        "accept_rate": 0.7123287671232876,
+        "untouched_tracks": 0,
+        "contributors": 2,
+        "solvers_all_time": 4
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "lean"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 0,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 1.117,
+          "p90": 1.827,
+          "max": 6.705,
+          "n": 239
+        },
+        "promotion_lag_hours": {
+          "median": 0.002,
+          "p90": 0.005,
+          "max": 0.159,
+          "n": 208
+        },
+        "time_to_land_hours": {
+          "median": 1.157,
+          "p90": 1.845,
+          "max": 6.746,
+          "n": 208
+        },
+        "inter_promotion_interval_hours": {
+          "median": 1.489,
+          "p90": 14.244,
+          "max": 167.964,
+          "n": 207
+        }
+      },
+      "signals": {
+        "solvers_coverage": "present",
+        "opportunity_floor": false,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "swift",
+            "lean",
+            "math",
+            "cryptanalysis",
+            "cryptography",
+            "rust",
+            "algorithmic",
+            "rocq",
+            "optimization",
+            "distributed-systems"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": "36514183076104100000"
+        },
+        "race_ratio": 0.78
+      },
+      "rationale": "reward-active this week (0 pts allocated); 10 submissions in the last 7 days; 71% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
+      "hub": null
+    },
+    {
+      "rank": 8,
+      "challenge": "eigenlabs/shrincspl-us",
+      "title": "shrincspl-us",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 51.77,
+      "factors": {
+        "opportunity": 0.04999999999999999,
+        "momentum": 0.9894099520741638,
+        "tractability": 0.676595744680851,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 156,
+        "accept_rate": 0.5379939209726444,
+        "untouched_tracks": 0,
+        "contributors": 9,
+        "solvers_all_time": 24
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "cryptography"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 4,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 1.72,
+          "p90": 6.865,
+          "max": 9.473,
+          "n": 565
+        },
+        "promotion_lag_hours": {
+          "median": 0.006,
+          "p90": 1.075,
+          "max": 5.241,
+          "n": 354
+        },
+        "time_to_land_hours": {
+          "median": 1.865,
+          "p90": 7.385,
+          "max": 11.828,
+          "n": 354
+        },
+        "inter_promotion_interval_hours": {
+          "median": 0.523,
+          "p90": 3.644,
+          "max": 9.668,
+          "n": 353
+        }
+      },
+      "signals": {
+        "solvers_coverage": "present",
+        "opportunity_floor": false,
+        "momentum_saturated": true,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "swift",
+            "lean",
+            "math",
+            "cryptanalysis",
+            "cryptography",
+            "rust",
+            "algorithmic",
+            "rocq",
+            "optimization",
+            "distributed-systems"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": 387620805688
+        },
+        "race_ratio": 3.57
+      },
+      "rationale": "reward-active this week (0 pts allocated); 156 submissions in the last 7 days; 54% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
+      "hub": null
+    },
+    {
+      "rank": 9,
       "challenge": "gpsanant/ecdsafail-challenge",
       "title": "gpsanant/ecdsafail-challenge",
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 52.01,
+      "priority": 51.69,
       "factors": {
         "opportunity": 0.125,
-        "momentum": 0.8728878693206539,
-        "tractability": 0.40428571428571425,
+        "momentum": 0.8471612887083546,
+        "tractability": 0.40426443582942256,
         "fit": 0.8,
-        "urgency": 0.6347285362530865
+        "urgency": 0.6680614776435185
       },
       "activity": {
-        "subs_7d": 195,
-        "accept_rate": 0.1489795918367347,
+        "subs_7d": 180,
+        "accept_rate": 0.14894919404203225,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -522,7 +788,7 @@
           "median": 0.105,
           "p90": 0.386,
           "max": 3.403,
-          "n": 4403
+          "n": 4404
         },
         "promotion_lag_hours": {
           "median": 0.01,
@@ -574,292 +840,7 @@
         },
         "race_ratio": 0.04
       },
-      "rationale": "reward-active this week (0 pts allocated); 195 submissions in the last 7 days; 15% acceptance rate; closes in 11.0 days; matches your hardware/category profile",
-      "hub": null
-    },
-    {
-      "rank": 7,
-      "challenge": "eigenlabs/shrincspl-us",
-      "title": "shrincspl-us",
-      "status": "open",
-      "tracks_open": 1,
-      "tracks_paused": 0,
-      "priority": 51.65,
-      "factors": {
-        "opportunity": 0.04999999999999999,
-        "momentum": 0.9856394784220487,
-        "tractability": 0.6752688172043011,
-        "fit": 0.8,
-        "urgency": 0.0
-      },
-      "activity": {
-        "subs_7d": 185,
-        "accept_rate": 0.5360983102918587,
-        "untouched_tracks": 0,
-        "contributors": 9,
-        "solvers_all_time": 24
-      },
-      "reward": {
-        "weekly_points": "0",
-        "share": "0.000000",
-        "e_over_d": "0.000000"
-      },
-      "capability": {
-        "gpu_required": false,
-        "categories": [
-          "cryptography"
-        ]
-      },
-      "evaluator": {
-        "pending_evaluation": 4,
-        "pending_promotion": 0,
-        "verdict_latency_hours": {
-          "median": 1.692,
-          "p90": 6.865,
-          "max": 9.473,
-          "n": 559
-        },
-        "promotion_lag_hours": {
-          "median": 0.006,
-          "p90": 1.075,
-          "max": 5.241,
-          "n": 349
-        },
-        "time_to_land_hours": {
-          "median": 1.811,
-          "p90": 7.385,
-          "max": 11.828,
-          "n": 349
-        },
-        "inter_promotion_interval_hours": {
-          "median": 0.493,
-          "p90": 3.389,
-          "max": 9.668,
-          "n": 348
-        }
-      },
-      "signals": {
-        "solvers_coverage": "present",
-        "opportunity_floor": false,
-        "momentum_saturated": true,
-        "fit_profile": {
-          "profile": "custom",
-          "prefer_categories": [
-            "swift",
-            "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
-          ],
-          "avoid_keywords": [
-            "cuda",
-            "gpu",
-            "h100",
-            "h200"
-          ]
-        },
-        "score_encoding": {
-          "suspected": true,
-          "claimed_score_max": 387620805688
-        },
-        "race_ratio": 3.67
-      },
-      "rationale": "reward-active this week (0 pts allocated); 185 submissions in the last 7 days; 54% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
-      "hub": null
-    },
-    {
-      "rank": 8,
-      "challenge": "eigenlabs/shorecdlp",
-      "title": "eigenlabs/shorecdlp",
-      "status": "open",
-      "tracks_open": 1,
-      "tracks_paused": 0,
-      "priority": 50.47,
-      "factors": {
-        "opportunity": 0.21666666666666667,
-        "momentum": 0.640999034388841,
-        "tractability": 0.7972413793103448,
-        "fit": 0.8,
-        "urgency": 0.0
-      },
-      "activity": {
-        "subs_7d": 8,
-        "accept_rate": 0.7103448275862069,
-        "untouched_tracks": 0,
-        "contributors": 1,
-        "solvers_all_time": 4
-      },
-      "reward": {
-        "weekly_points": "0",
-        "share": "0.000000",
-        "e_over_d": "0.000000"
-      },
-      "capability": {
-        "gpu_required": false,
-        "categories": [
-          "lean"
-        ]
-      },
-      "evaluator": {
-        "pending_evaluation": 0,
-        "pending_promotion": 0,
-        "verdict_latency_hours": {
-          "median": 1.108,
-          "p90": 1.827,
-          "max": 6.705,
-          "n": 237
-        },
-        "promotion_lag_hours": {
-          "median": 0.002,
-          "p90": 0.005,
-          "max": 0.159,
-          "n": 206
-        },
-        "time_to_land_hours": {
-          "median": 1.151,
-          "p90": 1.845,
-          "max": 6.746,
-          "n": 206
-        },
-        "inter_promotion_interval_hours": {
-          "median": 1.388,
-          "p90": 14.036,
-          "max": 167.964,
-          "n": 205
-        }
-      },
-      "signals": {
-        "solvers_coverage": "present",
-        "opportunity_floor": false,
-        "momentum_saturated": false,
-        "fit_profile": {
-          "profile": "custom",
-          "prefer_categories": [
-            "swift",
-            "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
-          ],
-          "avoid_keywords": [
-            "cuda",
-            "gpu",
-            "h100",
-            "h200"
-          ]
-        },
-        "score_encoding": {
-          "suspected": true,
-          "claimed_score_max": "36514183076104100000"
-        },
-        "race_ratio": 0.83
-      },
-      "rationale": "reward-active this week (0 pts allocated); 8 submissions in the last 7 days; 71% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
-      "hub": null
-    },
-    {
-      "rank": 9,
-      "challenge": "eigenlabs/ecdsafail-lean",
-      "title": "eigenlabs/ecdsafail-lean",
-      "status": "open",
-      "tracks_open": 1,
-      "tracks_paused": 0,
-      "priority": 47.86,
-      "factors": {
-        "opportunity": 0.004083333333333333,
-        "momentum": 0.8934828048430351,
-        "tractability": 0.6699699699699699,
-        "fit": 0.8,
-        "urgency": 0.0
-      },
-      "activity": {
-        "subs_7d": 57,
-        "accept_rate": 0.5285285285285285,
-        "untouched_tracks": 0,
-        "contributors": 3,
-        "solvers_all_time": 32
-      },
-      "reward": {
-        "weekly_points": "70",
-        "share": "0.002333",
-        "e_over_d": "0.001369"
-      },
-      "capability": {
-        "gpu_required": false,
-        "categories": [
-          "lean"
-        ]
-      },
-      "evaluator": {
-        "pending_evaluation": 1,
-        "pending_promotion": 0,
-        "verdict_latency_hours": {
-          "median": 1.267,
-          "p90": 2.455,
-          "max": 4.166,
-          "n": 704
-        },
-        "promotion_lag_hours": {
-          "median": 0.003,
-          "p90": 0.006,
-          "max": 0.581,
-          "n": 528
-        },
-        "time_to_land_hours": {
-          "median": 1.374,
-          "p90": 2.598,
-          "max": 4.168,
-          "n": 528
-        },
-        "inter_promotion_interval_hours": {
-          "median": 1.053,
-          "p90": 5.227,
-          "max": 54.114,
-          "n": 527
-        }
-      },
-      "signals": {
-        "solvers_coverage": "present",
-        "opportunity_floor": false,
-        "momentum_saturated": false,
-        "fit_profile": {
-          "profile": "custom",
-          "prefer_categories": [
-            "swift",
-            "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
-          ],
-          "avoid_keywords": [
-            "cuda",
-            "gpu",
-            "h100",
-            "h200"
-          ]
-        },
-        "score_encoding": {
-          "suspected": false,
-          "claimed_score_max": 4205965968
-        },
-        "race_ratio": 1.3
-      },
-      "rationale": "reward-active this week (70 pts allocated); 57 submissions in the last 7 days; 53% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
+      "rationale": "reward-active this week (0 pts allocated); 180 submissions in the last 7 days; 15% acceptance rate; closes in 10.0 days; matches your hardware/category profile",
       "hub": null
     },
     {
@@ -869,16 +850,16 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 47.83,
+      "priority": 48.96,
       "factors": {
         "opportunity": 0.65,
-        "momentum": 0.41317064012747945,
+        "momentum": 0.45845310150596696,
         "tractability": 0.3,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 23,
+        "subs_7d": 33,
         "accept_rate": 0.0,
         "untouched_tracks": 1,
         "contributors": 0,
@@ -896,7 +877,7 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 43,
+        "pending_evaluation": 55,
         "pending_promotion": 0,
         "verdict_latency_hours": null,
         "promotion_lag_hours": null,
@@ -934,11 +915,106 @@
         },
         "race_ratio": null
       },
-      "rationale": "1 untouched track(s) — open frontier; 23 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile",
+      "rationale": "1 untouched track(s) — open frontier; 33 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile",
       "hub": null
     },
     {
       "rank": 11,
+      "challenge": "eigenlabs/ecdsafail-lean",
+      "title": "eigenlabs/ecdsafail-lean",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 48.08,
+      "factors": {
+        "opportunity": 0.00363125,
+        "momentum": 0.9022219460941661,
+        "tractability": 0.6709163346613545,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 54,
+        "accept_rate": 0.5298804780876494,
+        "untouched_tracks": 0,
+        "contributors": 4,
+        "solvers_all_time": 32
+      },
+      "reward": {
+        "weekly_points": "83",
+        "share": "0.002075",
+        "e_over_d": "0.001760"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "lean"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 0,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 1.271,
+          "p90": 2.524,
+          "max": 4.166,
+          "n": 708
+        },
+        "promotion_lag_hours": {
+          "median": 0.003,
+          "p90": 0.006,
+          "max": 0.581,
+          "n": 532
+        },
+        "time_to_land_hours": {
+          "median": 1.39,
+          "p90": 2.614,
+          "max": 4.168,
+          "n": 532
+        },
+        "inter_promotion_interval_hours": {
+          "median": 1.056,
+          "p90": 5.365,
+          "max": 54.114,
+          "n": 531
+        }
+      },
+      "signals": {
+        "solvers_coverage": "present",
+        "opportunity_floor": false,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "swift",
+            "lean",
+            "math",
+            "cryptanalysis",
+            "cryptography",
+            "rust",
+            "algorithmic",
+            "rocq",
+            "optimization",
+            "distributed-systems"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": false,
+          "claimed_score_max": 4205965968
+        },
+        "race_ratio": 1.32
+      },
+      "rationale": "reward-active this week (83 pts allocated); 54 submissions in the last 7 days; 53% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
+      "hub": null
+    },
+    {
+      "rank": 12,
       "challenge": "mooselumph/circuitbreaker",
       "title": "CircuitBreaker",
       "status": "open",
@@ -953,7 +1029,7 @@
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 400,
+        "subs_7d": 418,
         "accept_rate": 0.0,
         "untouched_tracks": 1,
         "contributors": 0,
@@ -971,7 +1047,7 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 646,
+        "pending_evaluation": 681,
         "pending_promotion": 0,
         "verdict_latency_hours": null,
         "promotion_lag_hours": null,
@@ -1009,11 +1085,11 @@
         },
         "race_ratio": null
       },
-      "rationale": "1 untouched track(s) — open frontier; 400 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile",
+      "rationale": "1 untouched track(s) — open frontier; 418 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile",
       "hub": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "challenge": "mooselumph/dcp",
       "title": "Dihedral Coset Problem",
       "status": "open",
@@ -1028,7 +1104,7 @@
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 508,
+        "subs_7d": 390,
         "accept_rate": 0.0,
         "untouched_tracks": 1,
         "contributors": 0,
@@ -1084,26 +1160,121 @@
         },
         "race_ratio": null
       },
-      "rationale": "1 untouched track(s) — open frontier; 508 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile",
+      "rationale": "1 untouched track(s) — open frontier; 390 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile",
       "hub": null
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "challenge": "proximity-prize/proximity-prize",
+      "title": "proximity-prize/proximity-prize",
+      "status": "open",
+      "tracks_open": 4,
+      "tracks_paused": 0,
+      "priority": 45.62,
+      "factors": {
+        "opportunity": 0.033775,
+        "momentum": 0.9320871641699795,
+        "tractability": 0.46509433962264146,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 66,
+        "accept_rate": 0.2358490566037736,
+        "untouched_tracks": 0,
+        "contributors": 5,
+        "solvers_all_time": 42
+      },
+      "reward": {
+        "weekly_points": "965",
+        "share": "0.024125",
+        "e_over_d": "0.023877"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "lean"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 0,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 0.593,
+          "p90": 4.732,
+          "max": 9.752,
+          "n": 348
+        },
+        "promotion_lag_hours": {
+          "median": 0.002,
+          "p90": 0.006,
+          "max": 4.927,
+          "n": 200
+        },
+        "time_to_land_hours": {
+          "median": 1.69,
+          "p90": 5.695,
+          "max": 9.754,
+          "n": 200
+        },
+        "inter_promotion_interval_hours": {
+          "median": 2.685,
+          "p90": 23.995,
+          "max": 430.153,
+          "n": 199
+        }
+      },
+      "signals": {
+        "solvers_coverage": "present",
+        "opportunity_floor": false,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "swift",
+            "lean",
+            "math",
+            "cryptanalysis",
+            "cryptography",
+            "rust",
+            "algorithmic",
+            "rocq",
+            "optimization",
+            "distributed-systems"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": false,
+          "claimed_score_max": 11546
+        },
+        "race_ratio": 0.63
+      },
+      "rationale": "reward-active this week (965 pts allocated); 66 submissions in the last 7 days; 24% acceptance rate; improvement accepted within the last 3 days; closes in 271.7 days",
+      "hub": null
+    },
+    {
+      "rank": 15,
       "challenge": "eigenlabs/evm-fast",
       "title": "eigenlabs/evm-fast",
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 45.59,
+      "priority": 44.44,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6112897371643098,
+        "momentum": 0.5652778108772554,
         "tractability": 0.5406249999999999,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 8,
+        "subs_7d": 7,
         "accept_rate": 0.34375,
         "untouched_tracks": 0,
         "contributors": 0,
@@ -1121,7 +1292,7 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 0,
+        "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
           "median": 13.387,
@@ -1179,122 +1350,27 @@
         },
         "race_ratio": 0.77
       },
-      "rationale": "8 submissions in the last 7 days; 34% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile",
+      "rationale": "7 submissions in the last 7 days; 34% acceptance rate; matches your hardware/category profile",
       "hub": null
     },
     {
-      "rank": 14,
-      "challenge": "proximity-prize/proximity-prize",
-      "title": "proximity-prize/proximity-prize",
-      "status": "open",
-      "tracks_open": 4,
-      "tracks_paused": 0,
-      "priority": 45.53,
-      "factors": {
-        "opportunity": 0.024325,
-        "momentum": 0.9403157245883516,
-        "tractability": 0.46441281138790036,
-        "fit": 0.8,
-        "urgency": 0.0
-      },
-      "activity": {
-        "subs_7d": 77,
-        "accept_rate": 0.23487544483985764,
-        "untouched_tracks": 0,
-        "contributors": 5,
-        "solvers_all_time": 42
-      },
-      "reward": {
-        "weekly_points": "695",
-        "share": "0.023167",
-        "e_over_d": "0.015482"
-      },
-      "capability": {
-        "gpu_required": false,
-        "categories": [
-          "lean"
-        ]
-      },
-      "evaluator": {
-        "pending_evaluation": 1,
-        "pending_promotion": 0,
-        "verdict_latency_hours": {
-          "median": 0.59,
-          "p90": 4.697,
-          "max": 9.752,
-          "n": 346
-        },
-        "promotion_lag_hours": {
-          "median": 0.002,
-          "p90": 0.006,
-          "max": 4.927,
-          "n": 198
-        },
-        "time_to_land_hours": {
-          "median": 1.644,
-          "p90": 5.695,
-          "max": 9.754,
-          "n": 198
-        },
-        "inter_promotion_interval_hours": {
-          "median": 2.678,
-          "p90": 23.995,
-          "max": 430.153,
-          "n": 197
-        }
-      },
-      "signals": {
-        "solvers_coverage": "present",
-        "opportunity_floor": false,
-        "momentum_saturated": false,
-        "fit_profile": {
-          "profile": "custom",
-          "prefer_categories": [
-            "swift",
-            "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
-          ],
-          "avoid_keywords": [
-            "cuda",
-            "gpu",
-            "h100",
-            "h200"
-          ]
-        },
-        "score_encoding": {
-          "suspected": false,
-          "claimed_score_max": 11546
-        },
-        "race_ratio": 0.61
-      },
-      "rationale": "reward-active this week (695 pts allocated); 77 submissions in the last 7 days; 23% acceptance rate; improvement accepted within the last 3 days; closes in 272.7 days",
-      "hub": null
-    },
-    {
-      "rank": 15,
+      "rank": 16,
       "challenge": "mooselumph/hashsmash-pareto",
       "title": "mooselumph/hashsmash-pareto",
       "status": "open",
       "tracks_open": 4,
       "tracks_paused": 0,
-      "priority": 41.15,
+      "priority": 41.11,
       "factors": {
         "opportunity": 0.45,
-        "momentum": 0.6097262636577065,
-        "tractability": 0.020214521452145213,
+        "momentum": 0.6088093174164926,
+        "tractability": 0.01944444444444444,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 273,
-        "accept_rate": 0.028877887788778877,
+        "subs_7d": 303,
+        "accept_rate": 0.027777777777777776,
         "untouched_tracks": 2,
         "contributors": 0,
         "solvers_all_time": null
@@ -1311,7 +1387,7 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 1543,
+        "pending_evaluation": 1551,
         "pending_promotion": 0,
         "verdict_latency_hours": null,
         "promotion_lag_hours": null,
@@ -1345,31 +1421,31 @@
         },
         "score_encoding": {
           "suspected": false,
-          "claimed_score_max": 127.800774019874
+          "claimed_score_max": 219.959594550709
         },
         "race_ratio": null
       },
-      "rationale": "2 untouched track(s) — open frontier; 273 submissions in the last 7 days; 3% acceptance rate; matches your hardware/category profile",
+      "rationale": "2 untouched track(s) — open frontier; 303 submissions in the last 7 days; 3% acceptance rate; matches your hardware/category profile",
       "hub": null
     },
     {
-      "rank": 16,
+      "rank": 17,
       "challenge": "mooselumph/hashsmash",
       "title": "mooselumph/hashsmash",
       "status": "mixed",
       "tracks_open": 5,
       "tracks_paused": 0,
-      "priority": 40.4,
+      "priority": 39.83,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.5832038035030233,
-        "tractability": 0.31577464788732396,
+        "momentum": 0.560571912602754,
+        "tractability": 0.31573033707865167,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 87,
-        "accept_rate": 0.022535211267605635,
+        "subs_7d": 73,
+        "accept_rate": 0.02247191011235955,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -1392,7 +1468,7 @@
           "median": 0.116,
           "p90": 0.146,
           "max": 0.433,
-          "n": 444
+          "n": 447
         },
         "promotion_lag_hours": {
           "median": 20.07,
@@ -1444,82 +1520,7 @@
         },
         "race_ratio": 116.66
       },
-      "rationale": "87 submissions in the last 7 days; 2% acceptance rate; matches your hardware/category profile",
-      "hub": null
-    },
-    {
-      "rank": 17,
-      "challenge": "Holindauer/curvesmash",
-      "title": "Holindauer/curvesmash",
-      "status": "open",
-      "tracks_open": 8,
-      "tracks_paused": 0,
-      "priority": 37.6,
-      "factors": {
-        "opportunity": 0.35,
-        "momentum": 0.6024405397097832,
-        "tractability": 0.0017680202059452107,
-        "fit": 0.8,
-        "urgency": 0.0
-      },
-      "activity": {
-        "subs_7d": 643,
-        "accept_rate": 0.002525743151350301,
-        "untouched_tracks": 2,
-        "contributors": 0,
-        "solvers_all_time": null
-      },
-      "reward": {
-        "weekly_points": "0",
-        "share": "0.000000",
-        "e_over_d": "0.000000"
-      },
-      "capability": {
-        "gpu_required": false,
-        "categories": [
-          "cryptanalysis"
-        ]
-      },
-      "evaluator": {
-        "pending_evaluation": 1900,
-        "pending_promotion": 0,
-        "verdict_latency_hours": null,
-        "promotion_lag_hours": null,
-        "time_to_land_hours": null,
-        "inter_promotion_interval_hours": null
-      },
-      "signals": {
-        "solvers_coverage": "unknown",
-        "opportunity_floor": false,
-        "momentum_saturated": true,
-        "fit_profile": {
-          "profile": "custom",
-          "prefer_categories": [
-            "swift",
-            "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
-          ],
-          "avoid_keywords": [
-            "cuda",
-            "gpu",
-            "h100",
-            "h200"
-          ]
-        },
-        "score_encoding": {
-          "suspected": false,
-          "claimed_score_max": 253.7022
-        },
-        "race_ratio": null
-      },
-      "rationale": "2 untouched track(s) — open frontier; 643 submissions in the last 7 days; 0% acceptance rate; matches your hardware/category profile",
+      "rationale": "73 submissions in the last 7 days; 2% acceptance rate; matches your hardware/category profile",
       "hub": null
     },
     {
@@ -1605,6 +1606,26 @@
   ],
   "not_accepting": [
     {
+      "challenge": "Holindauer/curvesmash",
+      "title": "Holindauer/curvesmash",
+      "status": "paused",
+      "n_tracks": 8,
+      "tracks_open": 0,
+      "tracks_paused": 8,
+      "subs_7d": 573,
+      "last_accepted_at": "2026-10-30T13:05:09.839000Z",
+      "days_since_last_accepted": 52.49657998902778,
+      "evaluator": {
+        "pending_evaluation": 1900,
+        "pending_promotion": 0,
+        "verdict_latency_hours": null,
+        "promotion_lag_hours": null,
+        "time_to_land_hours": null,
+        "inter_promotion_interval_hours": null
+      },
+      "note": "Paused - not accepting submissions. The pause has no published end date and may lift; it is not the same as closed. Re-check live Yukon before investing compute."
+    },
+    {
       "challenge": "eigenlabs/heesch",
       "title": "eigenlabs/heesch",
       "status": "paused",
@@ -1613,7 +1634,7 @@
       "tracks_paused": 1,
       "subs_7d": 0,
       "last_accepted_at": "2026-09-03T17:44:09.307000Z",
-      "days_since_last_accepted": 108.30284790472223,
+      "days_since_last_accepted": 109.3028361464352,
       "evaluator": {
         "pending_evaluation": 0,
         "pending_promotion": 0,
@@ -1638,26 +1659,6 @@
         }
       },
       "note": "Paused - not accepting submissions. The pause has no published end date and may lift; it is not the same as closed. Re-check live Yukon before investing compute."
-    },
-    {
-      "challenge": "eigenlabs/hermite-svp-pareto",
-      "title": "eigenlabs/hermite-svp-pareto",
-      "status": "paused",
-      "n_tracks": 1023,
-      "tracks_open": 0,
-      "tracks_paused": 1023,
-      "subs_7d": 176,
-      "last_accepted_at": "2026-12-19T22:53:51.031000Z",
-      "days_since_last_accepted": 1.087781654722222,
-      "evaluator": {
-        "pending_evaluation": 0,
-        "pending_promotion": 0,
-        "verdict_latency_hours": null,
-        "promotion_lag_hours": null,
-        "time_to_land_hours": null,
-        "inter_promotion_interval_hours": null
-      },
-      "note": "Paused - not accepting submissions. The pause has no published end date and may lift; it is not the same as closed. Re-check live Yukon before investing compute."
     }
   ],
   "coordination_signals": {
@@ -1668,20 +1669,17 @@
     ],
     "under_served": [
       "eigenlabs/consensus-fast",
-      "eigenlabs/tpow-gpu-pow",
       "gpsanant/ecdsafail-challenge",
-      "eigenlabs/shorecdlp",
       "eigenlabs/doubly-efficient-pir",
       "mooselumph/circuitbreaker",
       "mooselumph/dcp",
       "mooselumph/hashsmash-pareto",
-      "Holindauer/curvesmash",
       "eigenlabs/evm-fast-rocq"
     ],
-    "untouched_total": 8
+    "untouched_total": 6
   },
   "evaluator": {
-    "pending_evaluation": 6689,
+    "pending_evaluation": 6752,
     "pending_promotion": 7,
     "note": "Pending counts aggregated over sampled tracks (see per-challenge coverage). Verdict latency = createdAt -> scorePublishedAt; promotion lag = scorePublishedAt -> promotionFinishedAt. Frontier figures are the PUBLIC frontier (currentBestScore); the official promoted frontier may differ."
   }

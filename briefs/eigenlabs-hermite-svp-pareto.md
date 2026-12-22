@@ -8,16 +8,17 @@ role: report
 
 > **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
-`eigenlabs/hermite-svp-pareto` · status **paused** · paused — not accepting submissions
+`eigenlabs/hermite-svp-pareto` · status **open** · rankable
 
-- 7-day submissions: 176 · acceptance: 100%
+- 7-day submissions: 212 · acceptance: 100%
 - tracks: 1023 total, 0 untouched, 50 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: lean
 - evaluation: 0 pending verdict, 0 pending promotion
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- **Not accepting submissions:** all tracks paused; the pause has no published end date and may lift. Re-check live Yukon before investing.
+- priority: 58.5 (rank 3)
+- rationale: 212 submissions in the last 7 days; 100% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile; activity sampled from a subset of tracks
 - challenge: https://www.yukon.org/#challenges
 
 ## Interpretation notes
