@@ -1,0 +1,516 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "rc": "https://w3id.org/research-commons/vocab#",
+    "rel": {
+      "@id": "https://w3id.org/research-commons/vocab#rel",
+      "@type": "@vocab"
+    },
+    "related": "http://purl.org/dc/terms/relation",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "target": {
+      "@id": "https://w3id.org/research-commons/vocab#target",
+      "@type": "@id"
+    },
+    "yukon": "https://w3id.org/research-commons/yukon/rel/"
+  },
+  "@graph": [
+    {
+      "@id": "urn:rc:sha256:5c0754fc88fadba0b3c98e1aa4b6a31d485e9969032b3b3f4a7f2f0c6d6ccdd0",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "COMMONS.md: Yukon Solver Guide (`yukon/solver-guide`)",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "COMMONS.md",
+      "rc:role": "contract"
+    },
+    {
+      "@id": "urn:rc:sha256:ad187cf9f2b37b79082369c80a1c5a2a8918b04a1ac60cb0bbaacd33d53565b9",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Yukon Solver Guide",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "README.md",
+      "rc:role": "guide"
+    },
+    {
+      "@id": "urn:rc:sha256:236c9b099274fc1515d90dc05272a19f764fcdfacd659725b01e9976a4ca099d",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: Yukon Arena: Fortress",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/brandon-eigenlabs-arena-fortress-s0.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:5290a5705fdfb57a6d65ec272425f13e842d4ff4f01f3e33dd62dde8d360e903",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: davidtai/mlxfast-gemma4-26b-a4b",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/davidtai-mlxfast-gemma4-26b-a4b.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:9f56ceec3cc9f24ad921c04328049c4c54feb079e141675553b17d0fdac5578b",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: commit.golf",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-commit-golf.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:79999847a1ccdf3de5e959b8a961435721ebcf3c99db1a0d50363919ff69ca72",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: ConsensusFast",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-consensus-fast.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:f2676b350b3fdb05fad38bd5b128235969b75d7d9a7e241e2ddfe5ee411be04d",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: DepirCheaper",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-doubly-efficient-pir.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:18d66c2d2f9897d2e3c2c49c931c2e0e40474aee38e5b57fd185682461603310",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/ecdsafail-lean",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-ecdsafail-lean.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:3b43d1d24beb36278fe3dff6ea1ce9a46e89d5fe4552ac82867aa2d241d17264",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/eip8200-challenges",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-eip8200-challenges.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:70531186ff1101dc2c678570fab62f5aeffbf66ec3d3cd9de096c86ff75962df",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/evm-fast-rocq",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-evm-fast-rocq.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:815c7d34463bafa9eb6185be770c0f42427c4ed1b5414683952678810ef8e324",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/evm-fast",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-evm-fast.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:3150c894aaddb207454b09c43bcc684d0a6b24193f1b1dabe8d8ae0d979fbdc5",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/flock-challenge-multi",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-flock-challenge-multi.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:6c44d823d26f4195892641c12539b1e58cee103d5088611ae6471e8fab602b45",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/heesch",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-heesch.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:7762b5d7525e7683dfc40d091744c20f4ef755109dc8b7e865bf649391549306",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/hermite-svp-pareto",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-hermite-svp-pareto.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:6ae0135cc0f14494f8beb9f1dc7fb05c42b3b6d9baf2b5d1c13211e39a60ebec",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/mlxfast-qwen4-35b-a3b",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-mlxfast-qwen4-35b-a3b.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:85e8f1c6ff738bec63ac5d7449191f908758e64d6172aa8b6c36371091f7ec02",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/quantum-safe-bitcoin-challenge",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-quantum-safe-bitcoin-challenge.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:125a96f36bf39bb01e287da4b158e749bf18fb1e4b22348d1ce855ae01da373b",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: recursion.fast",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-recursion-fast.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:34434f3788b7b43fd49f833ec5acf1fbf45fd93da19882f35ac1d591ff88b91e",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/shorecdlp",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-shorecdlp.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:a76816bc98fff21ef43febb9831be74a0aaed86697184bb4011aa6a79f07dc01",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: shrincspl-us",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-shrincspl-us.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:2636b8a8dbe0b5e845282e714ebf7b957e8bfc4e4a4c47d8ff81703c20e85cb9",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: eigenlabs/sig-golf",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-sig-golf.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:e8941b3e31e78411e85383379ec83dbd8015f330aa3e5187c1224f2730da1779",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: TPoW — GPU Proof of Work",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/eigenlabs-tpow-gpu-pow.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:51a84ad6a397b7e67f0d94b60e03891548631f49ef0b9ab02e996ee9baa2cc2c",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: gpsanant/ecdsafail-challenge",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/gpsanant-ecdsafail-challenge.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:c17ab9c03950e31884dd2d7164a70fa1b9109f9f22201adaa1826cdbc4317964",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: Holindauer/curvesmash",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/holindauer-curvesmash.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:19ec121388a0c556a54239152baf33f5c9f910acaf7664c2e398409044563eed",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: Holindauer/labinius-fast",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/holindauer-labinius-fast.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:34ad6de7d80f809937a07bcab05a04ff38db8881fd2a85777ac6e99b3fc98832",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: layr-labs/ec-rank",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/layr-labs-ec-rank.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:99c83778b25437427cb4d416e196b42179a555e5eeace28e6fb73ac44642269f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: CircuitBreaker",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/mooselumph-circuitbreaker.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:c509d51d4d70f76e3ccf0e1a77db5da8e6b61082d1d875292979a2e37745b84d",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: Dihedral Coset Problem",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/mooselumph-dcp.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:29c477af3d3050dcbe3935f167901793ee64b376ba74f13bfb1b568093254e1e",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: mooselumph/hashsmash-pareto",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/mooselumph-hashsmash-pareto.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:49c2ac2a11c3fac8e88b136f9a650483f413779d35de0b3aaf02eeffd9a8136c",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: mooselumph/hashsmash",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/mooselumph-hashsmash.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:26fa103254899fe8c670a0f0793dcc6888bae59330d9030048cb9a04a998032f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: openfrontiercs/job-shop-scheduling",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/openfrontiercs-job-shop-scheduling.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:cd47e83388c57e9750e87b671048e17f0337292ba8efe5b45d4fb6d2e91ed529",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: openfrontiercs/number-loop-construction",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/openfrontiercs-number-loop-construction.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:780fe9eb76c06f520881e366b0d880846567059be29b454f12d262e1978a1dfe",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: openfrontiercs/pack-the-polyominoes",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/openfrontiercs-pack-the-polyominoes.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:42d49f44e2447d7b84fad2090cb19a77c7dfd1d3d8ffaad0f06b2561869ee1ea",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: openfrontiercs/rectangle-free-grid",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/openfrontiercs-rectangle-free-grid.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:2138ac4180266c6319f379375bfe7192ca9852cfe58b58ac4558388eae8f91b2",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: openfrontiercs/rectangle-knapsack",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/openfrontiercs-rectangle-knapsack.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:2cae737e310d2099dbb45a6a13160bd420c53e67618ae44fa44198e34977b560",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: openfrontiercs/sphere-packing",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/openfrontiercs-sphere-packing.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:e35db678f927ca02fc7967fa995a9964534110ae5e6f599f1e7078c11caeed48",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: openfrontiercs/traveling-santa",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/openfrontiercs-traveling-santa.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:a6623c1f2524c179c36537ec785f1284527abc68b2a2098d02f6563c25c1e2b6",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: openfrontiercs/worldmap",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/openfrontiercs-worldmap.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:5050f5657cb958b19618e7cefaf20031717a9d16aee4eedeadbb4f6bf8b06a62",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Brief: proximity-prize/proximity-prize",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "briefs/proximity-prize-proximity-prize.md",
+      "rc:role": "report"
+    },
+    {
+      "@id": "urn:rc:sha256:5ee09110a662bcf5bb387d61ff458111420c81d11984367863319c45bb6e3ebe",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "leads.json",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/leads.json",
+      "rc:role": "leads-data"
+    },
+    {
+      "@id": "urn:rc:sha256:3ef6b6808195adc5bbbd49e45dc7b053f03423fb157ba50185273375789dfb76",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "priorities.json",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/priorities.json",
+      "rc:role": "frontier-data"
+    },
+    {
+      "@id": "urn:rc:sha256:9b2e559db9dc80e37b9f5817ae842add3fa6981e579902f5786b5a12ad83714b",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Claim untouched tracks on DepirCheaper",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/claim-untouched-eigenlabs-doubly-efficient-pir.md",
+      "rc:role": "lead"
+    },
+    {
+      "@id": "urn:rc:sha256:dc7e34e5094634cc32deba937152b3df9bd4d4ccdcda11266f1b93d1405b4f15",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Claim untouched tracks on eigenlabs/evm-fast-rocq",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/claim-untouched-eigenlabs-evm-fast-rocq.md",
+      "rc:role": "lead"
+    },
+    {
+      "@id": "urn:rc:sha256:3f112b54119b24fc79e27f5f31ea49e66428ff3b58dcae1ad36de193a9e16edb",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Claim untouched tracks on CircuitBreaker",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/claim-untouched-mooselumph-circuitbreaker.md",
+      "rc:role": "lead"
+    },
+    {
+      "@id": "urn:rc:sha256:6524c6ce0cf2b65d5ec7d33b62d0b383fc6b8f7bb2b2756b36b030924e9e5fba",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Claim untouched tracks on Dihedral Coset Problem",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/claim-untouched-mooselumph-dcp.md",
+      "rc:role": "lead"
+    },
+    {
+      "@id": "urn:rc:sha256:53b7544eb7825c8a2cc4946fca23cb1d9e158f5b8f32053c77329e7c06ae26b0",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Claim untouched tracks on mooselumph/hashsmash-pareto",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/claim-untouched-mooselumph-hashsmash-pareto.md",
+      "rc:role": "lead"
+    },
+    {
+      "@id": "urn:rc:sha256:fa744a4e13319b9f4d3e3d66e452f7689c3a5facf91e0232055014f7e08d4f0d",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "eigenlabs/mlxfast-qwen4-35b-a3b is crowded — enter only differentiated",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/crowded-enter-eigenlabs-mlxfast-qwen4-35b-a3b.md",
+      "rc:role": "lead"
+    },
+    {
+      "@id": "urn:rc:sha256:c1c665aad969edf6c31f6128b4b9f91a4383e71a843dc6d7d3e4fa60aadf242e",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Platform State",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/00-platform-state.md",
+      "rc:role": "overview"
+    },
+    {
+      "@id": "urn:rc:sha256:0178db0137948814b6b75f2061cd7672a4422abbe179ebce1e0de39f08c96647",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Reward Economics",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/01-reward-economics.md",
+      "rc:role": "overview"
+    },
+    {
+      "@id": "urn:rc:sha256:c155be5b70fadf24196f669782ffd1ede4c6934d80555217bc684dfca7547710",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Today's Priorities",
+      "rc:challenge": "yukon/solver-guide",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/02-todays-priorities.md",
+      "rc:role": "overview"
+    }
+  ],
+  "captured_at": "2026-12-22T01:00:14.350052+00:00",
+  "challenge": "yukon/solver-guide",
+  "collection": "dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde",
+  "licence": "CC0-1.0",
+  "schema": "yukon-commons-semantic-graph/1",
+  "tag": "edition-003"
+}

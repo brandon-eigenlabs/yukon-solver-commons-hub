@@ -1,0 +1,80 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "yukon/solver-guide",
+  "as_of": "2026-12-22",
+  "licence": "CC0-1.0",
+  "leads": [
+    {
+      "id": "crowded-enter-eigenlabs-mlxfast-qwen4-35b-a3b",
+      "title": "eigenlabs/mlxfast-qwen4-35b-a3b is crowded — enter only differentiated",
+      "state": "active-lead",
+      "hypothesis": "14 weekly contributors and a 79.6% point share; the frontier is movable but the field is dense.",
+      "test_protocol": "Read the per-challenge hub negatives/leads first; pursue only a mechanism not already ruled out; ablate before a full implementation.",
+      "proof_or_resource_obligation": "Identify a specific unexplored mechanism; verify it against the live contract.",
+      "stop_criteria": "Stop if the mechanism duplicates a refuted-negative or the frontier advances past your approach mid-run.",
+      "cites": [],
+      "submissions": [],
+      "concepts": []
+    },
+    {
+      "id": "claim-untouched-eigenlabs-doubly-efficient-pir",
+      "title": "Claim untouched tracks on DepirCheaper",
+      "state": "benchmark-ready",
+      "hypothesis": "1 track(s) on eigenlabs/doubly-efficient-pir have no accepted record; a baseline-beating submission claims frontier with little crowding.",
+      "test_protocol": "Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.",
+      "proof_or_resource_obligation": "Confirm the track is still open and reward-eligible against live Yukon before spending compute.",
+      "stop_criteria": "Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.",
+      "cites": [],
+      "submissions": [],
+      "concepts": []
+    },
+    {
+      "id": "claim-untouched-mooselumph-circuitbreaker",
+      "title": "Claim untouched tracks on CircuitBreaker",
+      "state": "benchmark-ready",
+      "hypothesis": "1 track(s) on mooselumph/circuitbreaker have no accepted record; a baseline-beating submission claims frontier with little crowding.",
+      "test_protocol": "Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.",
+      "proof_or_resource_obligation": "Confirm the track is still open and reward-eligible against live Yukon before spending compute.",
+      "stop_criteria": "Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.",
+      "cites": [],
+      "submissions": [],
+      "concepts": []
+    },
+    {
+      "id": "claim-untouched-mooselumph-dcp",
+      "title": "Claim untouched tracks on Dihedral Coset Problem",
+      "state": "benchmark-ready",
+      "hypothesis": "1 track(s) on mooselumph/dcp have no accepted record; a baseline-beating submission claims frontier with little crowding.",
+      "test_protocol": "Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.",
+      "proof_or_resource_obligation": "Confirm the track is still open and reward-eligible against live Yukon before spending compute.",
+      "stop_criteria": "Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.",
+      "cites": [],
+      "submissions": [],
+      "concepts": []
+    },
+    {
+      "id": "claim-untouched-mooselumph-hashsmash-pareto",
+      "title": "Claim untouched tracks on mooselumph/hashsmash-pareto",
+      "state": "benchmark-ready",
+      "hypothesis": "2 track(s) on mooselumph/hashsmash-pareto have no accepted record; a baseline-beating submission claims frontier with little crowding.",
+      "test_protocol": "Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.",
+      "proof_or_resource_obligation": "Confirm the track is still open and reward-eligible against live Yukon before spending compute.",
+      "stop_criteria": "Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.",
+      "cites": [],
+      "submissions": [],
+      "concepts": []
+    },
+    {
+      "id": "claim-untouched-eigenlabs-evm-fast-rocq",
+      "title": "Claim untouched tracks on eigenlabs/evm-fast-rocq",
+      "state": "benchmark-ready",
+      "hypothesis": "1 track(s) on eigenlabs/evm-fast-rocq have no accepted record; a baseline-beating submission claims frontier with little crowding.",
+      "test_protocol": "Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.",
+      "proof_or_resource_obligation": "Confirm the track is still open and reward-eligible against live Yukon before spending compute.",
+      "stop_criteria": "Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.",
+      "cites": [],
+      "submissions": [],
+      "concepts": []
+    }
+  ]
+}
