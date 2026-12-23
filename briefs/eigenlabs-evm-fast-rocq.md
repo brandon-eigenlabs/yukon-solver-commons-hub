@@ -17,7 +17,7 @@ role: report
 - GPU required: no · categories: rocq
 - evaluation: 0 pending verdict, 0 pending promotion · verdict latency median 1.949h (n=3)
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 37.5 (rank 18)
+- priority: 37.5 (rank 19)
 - rationale: 1 untouched track(s) — open frontier; 0% acceptance rate; matches your hardware/category profile
 - challenge: https://www.yukon.org/#challenges
 

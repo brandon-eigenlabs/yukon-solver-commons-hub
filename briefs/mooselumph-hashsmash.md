@@ -10,15 +10,15 @@ role: report
 
 `mooselumph/hashsmash` · status **mixed** · rankable
 
-- 7-day submissions: 73 · acceptance: 2%
+- 7-day submissions: 68 · acceptance: 2%
 - tracks: 8 total, 0 untouched, 8 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: cryptanalysis
-- evaluation: 467 pending verdict, 0 pending promotion · verdict latency median 0.116h (n=447)
+- evaluation: 467 pending verdict, 0 pending promotion · verdict latency median 0.116h (n=448)
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 39.8 (rank 17)
-- rationale: 73 submissions in the last 7 days; 2% acceptance rate; matches your hardware/category profile
+- priority: 39.6 (rank 17)
+- rationale: 68 submissions in the last 7 days; 2% acceptance rate; matches your hardware/category profile
 - challenge: https://www.yukon.org/#challenges
 
 ## Interpretation notes

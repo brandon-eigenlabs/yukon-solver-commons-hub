@@ -12,7 +12,7 @@ role: lead
 
 ## Hypothesis
 
-14 weekly contributors and a 79.6% point share; the frontier is movable but the field is dense.
+14 weekly contributors and a 81.3% point share; the frontier is movable but the field is dense.
 
 ## Test protocol
 

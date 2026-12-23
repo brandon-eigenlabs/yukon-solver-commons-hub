@@ -10,15 +10,15 @@ role: report
 
 `eigenlabs/recursion-fast` · status **open** · rankable
 
-- 7-day submissions: 556 · acceptance: 89%
+- 7-day submissions: 471 · acceptance: 89%
 - tracks: 2 total, 0 untouched, 2 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: cryptography
 - evaluation: 2 pending verdict, 0 pending promotion
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 57.0 (rank 4)
-- rationale: 556 submissions in the last 7 days; 89% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile
+- priority: 56.9 (rank 4)
+- rationale: 471 submissions in the last 7 days; 89% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile
 - challenge: https://www.yukon.org/recursion.fast
 
 ## Interpretation notes

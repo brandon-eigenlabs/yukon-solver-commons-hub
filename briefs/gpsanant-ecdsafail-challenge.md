@@ -10,15 +10,15 @@ role: report
 
 `gpsanant/ecdsafail-challenge` · status **open** · rankable
 
-- 7-day submissions: 180 · acceptance: 15%
+- 7-day submissions: 134 · acceptance: 15%
 - tracks: 1 total, 0 untouched, 1 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
 - GPU required: no · categories: rust
-- evaluation: 0 pending verdict, 0 pending promotion · verdict latency median 0.105h (n=4404)
+- evaluation: 0 pending verdict, 0 pending promotion · verdict latency median 0.105h (n=4410)
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 51.7 (rank 9)
-- rationale: reward-active this week (0 pts allocated); 180 submissions in the last 7 days; 15% acceptance rate; closes in 10.0 days; matches your hardware/category profile
+- priority: 51.4 (rank 9)
+- rationale: reward-active this week (0 pts allocated); 134 submissions in the last 7 days; 15% acceptance rate; closes in 9.0 days; matches your hardware/category profile
 - challenge: https://www.yukon.org/#challenges
 
 ## Interpretation notes

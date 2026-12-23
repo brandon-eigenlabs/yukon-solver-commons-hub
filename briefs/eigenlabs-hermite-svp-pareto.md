@@ -10,7 +10,7 @@ role: report
 
 `eigenlabs/hermite-svp-pareto` · status **open** · rankable
 
-- 7-day submissions: 212 · acceptance: 100%
+- 7-day submissions: 188 · acceptance: 100%
 - tracks: 1023 total, 0 untouched, 50 with a record
 - contributors (weekly): 0 · solvers (all-time): unknown
 - reward: 0 pts this week (0.0% share), max E/D 0.000000
@@ -18,7 +18,7 @@ role: report
 - evaluation: 0 pending verdict, 0 pending promotion
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
 - priority: 58.5 (rank 3)
-- rationale: 212 submissions in the last 7 days; 100% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile; activity sampled from a subset of tracks
+- rationale: 188 submissions in the last 7 days; 100% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile; activity sampled from a subset of tracks
 - challenge: https://www.yukon.org/#challenges
 
 ## Interpretation notes

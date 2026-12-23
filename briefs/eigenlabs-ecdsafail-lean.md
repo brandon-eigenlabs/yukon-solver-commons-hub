@@ -10,15 +10,15 @@ role: report
 
 `eigenlabs/ecdsafail-lean` · status **open** · rankable
 
-- 7-day submissions: 54 · acceptance: 53%
+- 7-day submissions: 35 · acceptance: 53%
 - tracks: 1 total, 0 untouched, 1 with a record
 - contributors (weekly): 4 · solvers (all-time): 32
-- reward: 83 pts this week (0.2% share), max E/D 0.001760
+- reward: 82 pts this week (0.2% share), max E/D 0.001760
 - GPU required: no · categories: lean
 - evaluation: 0 pending verdict, 0 pending promotion · verdict latency median 1.271h (n=708)
 - frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 48.1 (rank 11)
-- rationale: reward-active this week (83 pts allocated); 54 submissions in the last 7 days; 53% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile
+- priority: 45.8 (rank 13)
+- rationale: reward-active this week (82 pts allocated); 35 submissions in the last 7 days; 53% acceptance rate; improvement accepted within the last 3 days; matches your hardware/category profile
 - challenge: https://www.yukon.org/#challenges
 
 ## Interpretation notes
