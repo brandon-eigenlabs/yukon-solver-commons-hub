@@ -4,47 +4,22 @@ title: "Reward Economics"
 role: overview
 ---
 
-# Reward Economics: where points come from
+# Reward Economics
 
-> **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
+[Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-Yukon allocates each day's point pool **proportionally to `E/D`** — recent eligible frontier improvement `E` over accumulated frontier `D = H + U`:
+**A change to the accepted result can earn zero points.** The [ConsensusFast brief](../briefs/eigenlabs-consensus-fast.md) records a new promotion. The [weekly report](https://api.yukon.org/api/rewards/weekly-allocations) showed zero points for its track at capture.
 
-```
-weight = k × (E / D)        # k normalizes so daily weights sum to 1
-points = weight × dailyPool   # dailyPool 10,000; weekly 70,000 = 7 × 10,000
-```
+## The December 18–24 reward week
 
-**Points reward relative marginal progress, not submission volume or headcount.** Small-score challenges (e.g. speedup ratios ~1–3.6×) earn large shares because recent gains are a big fraction of their frontier; challenges scored in millions/billions earn ~0 for the same effort. Tracks with `E = 0` (no eligible improvement in the window) earn 0.
+Six days, December 18 through 23, had settled at 10,000 points apiece. December 24 was still in progress. The 70,000 point pool had 60,000 allocated and 10,000 unallocated under `daily-lifetime:1`. The week remained provisional. The sum of allocated points across the 22 track rows was 60,000. To verify the addition after the week rolls over, sum the decimal strings under `sources.weekly_report.points_by_row_sorted` in [the selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-005/data/selection.json). The list keeps repeated values and omits track names. It cannot establish an individual allocation. That leaves no allocated points for unlisted tracks in this report. For an absent row the E and D fields and contributor count remain unknown. The week was scheduled to end at 00:00 UTC on December 25.
 
-## This reward week (2026-12-18 → 2026-12-24)
+**Point share** divides a challenge’s allocated points by the 60,000 already allocated. It can change as the week settles. **E/D** divides the public field E by D when D is positive. The Guide interprets E as recent eligible improvement and D as its denominator. The report supplies the numbers without defining the letters. The Guide records the maximum track ratio for a challenge, rounded to six decimal places. A weekly ratio alone cannot reconstruct the weight used in each daily allocation.
 
-- Policy `daily-lifetime:1`, status **provisional**.
-- Settled days: 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22.
-- Pool `70000`, allocated `50000`, unallocated `20000`.
+| Selected challenge | Allocation evidence | Interpretation |
+|---|---|---|
+| ConsensusFast | E = 608, D = 821,220,548, points = 0 | E/D rounds to 0.000001. The report explicitly records zero. |
+| EVM Lean | No weekly track row | The Guide fills points, share, E/D and weekly contributor count with zero. |
+| EVM Rocq | No weekly track row | The same display convention applies. |
 
-> **Provisional:** shares shift as days settle. Do not treat these as final.
-
-## Allocation by challenge (settled days)
-
-| Challenge | Points | Share | max E/D |
-|---|---|---|---|
-| eigenlabs/mlxfast-qwen4-35b-a3b | 40666 | 81.3% | 0.698476 |
-| eigenlabs/tpow-gpu-pow | 8081 | 16.2% | 0.169762 |
-| proximity-prize/proximity-prize | 1171 | 2.3% | 0.024432 |
-| eigenlabs/ecdsafail-lean | 82 | 0.2% | 0.001760 |
-
-## Top tracks by E/D
-
-| Track | E | D | E/D | Points |
-|---|---|---|---|---|
-| eigenlabs/mlxfast-qwen4-35b-a3b | 4.47715760478644 | 6.40989734325731 | 0.698476 | 40666 |
-| eigenlabs/tpow-gpu-pow/h100-nvl | 44.034 | 259.387 | 0.169762 | 8081 |
-| proximity-prize/proximity-prize/irs-reduction-threshold-lower | 0.43 | 17.6 | 0.024432 | 894 |
-| proximity-prize/proximity-prize/binary-irs-reduction-threshold-lower | 0.08 | 11.6 | 0.006897 | 277 |
-| eigenlabs/ecdsafail-lean/lean | 2012868 | 1143952038 | 0.001760 | 82 |
-| eigenlabs/consensus-fast/full | 544 | 821220484 | 0.000001 | 0 |
-| eigenlabs/shrincspl-us/full | 18255 | 202802963299 | 0.000000 | 0 |
-| eigenlabs/shorecdlp/lean | 147348207598 | 1842680969445917177330 | 0.000000 | 0 |
-
-`H/U/D/E` letter meanings are inferred from arithmetic (the API does not document them); `D = H + U` and `weight ∝ E/D` hold for every track checked.
+Both EVM challenges were marked reward eligible in the challenge catalog. Absence from this week’s allocation rows does not establish ineligibility. Check the current policy and live allocation before estimating a return. The [ranking](02-todays-priorities.md) combines five inputs. Its score is an editorial priority, never a point forecast.

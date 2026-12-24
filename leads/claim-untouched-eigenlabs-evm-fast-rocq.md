@@ -1,27 +1,29 @@
 ---
 id: claim-untouched-eigenlabs-evm-fast-rocq
-title: "Claim untouched tracks on eigenlabs/evm-fast-rocq"
+title: "Reproduce the EVM Rocq baseline before investing compute"
 role: lead
 ---
 
-# Claim untouched tracks on eigenlabs/evm-fast-rocq
+# Reproduce the EVM Rocq baseline before investing compute
 
-> **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
+[Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**State:** `benchmark-ready`
+**State** `active-lead` · [Evidence and source](../briefs/eigenlabs-evm-fast-rocq.md)
+
+Start with the [toolchain and build instructions](https://github.com/Layr-Labs/evm.fast-rocq/blob/fd1d3acc20516a573332e3872d4667f51494fb53/README.md#toolchain-and-build) at the recorded revision. Inspect the build and use a clean, isolated environment. Compare your local result with the [reference build](https://github.com/Layr-Labs/evm.fast-rocq/blob/fd1d3acc20516a573332e3872d4667f51494fb53/docs/baseline-positive-verifier-result.json). A verified reference does not establish a successful Yukon submission.
 
 ## Hypothesis
 
-1 track(s) on eigenlabs/evm-fast-rocq have no accepted record; a baseline-beating submission claims frontier with little crowding.
+The absence of an accepted result may mask setup or evaluation constraints. Five rejections are already visible.
 
 ## Test protocol
 
-Open the challenge's per-challenge hub (if linked) for the contract; run `yukon run` on an untouched track against its baseline; submit only a verified improvement.
+Check the current Rocq track, baseline availability, toolchain and budget before running anything. If those checks pass, try one unmodified development run. Record the source revision, command, result and elapsed time. Compare the evaluator and exact score fields before changing anything.
 
-## Proof / resource obligation
+## Proof or resource obligation
 
-Confirm the track is still open and reward-eligible against live Yukon before spending compute.
+Confirm the track is open, the contract and environment match and the run fits the available budget. A local result cannot establish a Yukon verdict.
 
 ## Stop criteria
 
-Stop if the track closes, the baseline already moved past your result, or a time-boxed spike fails to beat baseline.
+Do not start if the baseline is unavailable, the environment differs or an acceptance has changed the premise. Stop after at most one run and record any failure to reproduce the evaluator.

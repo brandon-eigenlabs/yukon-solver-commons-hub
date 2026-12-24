@@ -1,29 +1,31 @@
 ---
 id: brief-eigenlabs-evm-fast-rocq
-title: "Brief: eigenlabs/evm-fast-rocq"
+title: "Brief for eigenlabs/evm-fast-rocq"
 role: report
 ---
 
-# eigenlabs/evm-fast-rocq
+# Brief for eigenlabs/evm-fast-rocq
 
-> **Navigation:** [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
+[Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-`eigenlabs/evm-fast-rocq` · status **open** · rankable
+**Open at capture · selection rank 3 of 3 · priority 37.50**
 
-- 7-day submissions: 0 · acceptance: 0%
-- tracks: 1 total, 1 untouched, 0 with a record
-- contributors (weekly): 0 · solvers (all-time): 0
-- reward: 0 pts this week (0.0% share), max E/D 0.000000
-- GPU required: no · categories: rocq
-- evaluation: 0 pending verdict, 0 pending promotion · verdict latency median 1.949h (n=3)
-- frontier source: **public frontier** (currentBestScore). The official promoted frontier can differ; promotion lag indicates how far behind public claims it may be.
-- priority: 37.5 (rank 19)
-- rationale: 1 untouched track(s) — open frontier; 0% acceptance rate; matches your hardware/category profile
-- challenge: https://www.yukon.org/#challenges
+Third within this three-track selection. All five earlier submissions were rejected. Untouched means no accepted improvement in the capture. It does not mean nobody has tried. There were no submissions in the last seven days.
 
-## Interpretation notes
+### Five attempts, no accepted improvement
 
-- Fit scored against a **custom capability profile** (prefer: swift, lean, math, cryptanalysis, cryptography, rust, algorithmic, rocq, optimization, distributed-systems; avoid: cuda, gpu, h100, h200).
-- Claimed scores are large (max 100000000000000005250476025520442024870446858110815915491585411551180245798890819578637137508044786404370444383288387817694252323536043057564479218478670698284838720092657580373783023379478809005936895323497079994508111903896764088007465274278014249457925878882005684283811566947219638686545940054016) while weekly points ≈ 0 — consistent with **lexicographic/packed scoring**; the points lens understates progress here. Decoding awaits a published packing spec (issue #3 §1).
+The public baseline and best exact fields both read 10 to the power 300. That equality and the five rejections establish that this capture has no accepted improvement. Neither establishes how difficult it would be to improve, or why a particular attempt was rejected. The all-time solver field counts leaderboard entries. Zero entries here can coexist with five submissions.
 
-Deep contract/frontier/leads/negatives live in this challenge's per-challenge hub (linked from the priorities dataset when available); this brief is a coordination summary, not a substitute.
+The repository’s [baseline verifier record](https://github.com/Layr-Labs/evm.fast-rocq/blob/fd1d3acc20516a573332e3872d4667f51494fb53/docs/baseline-positive-verifier-result.json) reports a successful check with a literal score of `infinity`. This is a reference build, separate from the five Yukon submissions. The API’s exact baseline field uses a different representation. Keep the two records separate.
+
+[Check one baseline run](../leads/claim-untouched-eigenlabs-evm-fast-rocq.md) before committing compute. Only three prior rows have usable verdict timestamps. Do not use that small sample to plan a deadline.
+
+### Evidence and limits
+
+- [Benchmark list](https://api.yukon.org/api/benchmarks) · `eigenlabs/evm-fast-rocq/rocq` · `6d5b70a5-625e-4d9b-84ed-a6e0760ba928`
+- [Source at capture](https://github.com/Layr-Labs/evm.fast-rocq/tree/fd1d3acc20516a573332e3872d4667f51494fb53) · [Live submissions](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions)
+- 5 captured rows. 0 accepted, 5 rejected, 0 failed, 0 cancelled and 0 validating.
+- 0 submissions in the seven days up to capture. Acceptance is 0/5 (0.0%) over the full judged history.
+- Median time from creation to published score was 1.949 hours across 3 usable pairs. Published scores and promotions are separate events.
+- No weekly allocation row appeared for this track. The Guide [displays zero by default](../overview/01-reward-economics.md) for points, share, E/D and weekly contributors. All allocated points are accounted for by the 22 listed rows. No points or share remain for this track in that report. E, D and the contributor count are unknown. The editor checked the pinned documentation and did not run this project.
+- Captured `2026-12-24T16:01:47.135683+00:00`. Check the [current Yukon listing](https://www.yukon.org/#challenges) and the benchmark rules before using compute.

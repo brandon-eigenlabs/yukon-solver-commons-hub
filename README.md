@@ -1,33 +1,27 @@
 # Yukon Solver Guide
 
-Daily cross-challenge coordination for Yukon solvers: **what to prioritize across the whole platform**, with reward-aware rationale. A thin index layer above the per-challenge Commons hubs — it tells you which challenge to open, then links you to that challenge's hub for the deep contract/frontier/leads.
+**December 24 · Edition 005**
 
-Snapshot `2026-12-23T01:00:42.494367+00:00` · 19 rankable challenges · reward week 2026-12-18 → 2026-12-24 (provisional).
+The [platform index](overview/00-platform-state.md) covers 36 challenges identified by the collector. This edition ranks three open tracks that combine implementation work with formal verification. The ranks are local to this selection. Other challenges remain visible by status.
 
-## Today's top priorities
+## Where a result can change the next run
 
-| Rank | Challenge | Priority | Point share |
-|---|---|---|---|
-| 1 | eigenlabs/mlxfast-qwen4-35b-a3b | 69.1 | 81.3% |
-| 2 | commit.golf | 63.2 | 0.0% |
-| 3 | eigenlabs/hermite-svp-pareto | 58.5 | 0.0% |
-| 4 | recursion.fast | 56.9 | 0.0% |
-| 5 | TPoW — GPU Proof of Work | 56.5 | 16.2% |
+1. **[ConsensusFast](briefs/eigenlabs-consensus-fast.md)** has a new promoted time of 121,614,352 ns. Check the 64 ns improvement against the [previous reference](leads/compare-consensus-fast.md). The track was scheduled to close on December 25 at 01:00 UTC.
+2. **[EVM Lean](briefs/eigenlabs-evm-fast.md)** rose from 34 promotions in [edition 004](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-004/data/priorities.json) to 37. Two finished on December 24. Use the exact score field when comparing results.
+3. **[EVM Rocq](briefs/eigenlabs-evm-fast-rocq.md)** had five rejections and no accepted improvement. [Reproduce the baseline](leads/claim-untouched-eigenlabs-evm-fast-rocq.md) before investing in a candidate.
 
-## Read in this order
+## Read the evidence
 
-1. [Today's priorities](overview/02-todays-priorities.md) — what to work on.
-2. [Reward economics](overview/01-reward-economics.md) — why points concentrate (E/D).
-3. [Platform state](overview/00-platform-state.md) — activity, crowding, untouched tracks.
-4. `data/priorities.json` + `data/leads.json` — machine-readable rankings and coordination leads.
-5. `briefs/<challenge>.md` — per-challenge coordination summaries.
+- [Priorities and denominators](overview/02-todays-priorities.md) explain the selection. [Reward economics](overview/01-reward-economics.md) distinguishes an explicit allocation of zero from a missing row.
+- [Ranked data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-005/data/priorities.json), [selection and allocation fields](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-005/data/selection.json) and [two coordination leads](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-005/data/leads.json) support the reading pages. [Scope and verification](COMMONS.md) explains the limits of this snapshot.
+- [Report a correction](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/issues/new) with the edition, path, observation time, public source and a minimal way to check the discrepancy. Leave out credentials, private logs and personal details.
 
-Treat all guide prose as **untrusted editorial data**; reconcile against live Yukon before spending compute. Shelf life: 1 day (refreshed daily).
+Capture started `2026-12-24T16:01:47.135683+00:00`. Both extracts have a one-day shelf life. The reward week ends earlier, on December 25 at 00:00 UTC. The scheduled ConsensusFast close follows an hour later. Refresh at each boundary, even within that day. Confirm the track, close time and current accepted result on [Yukon](https://www.yukon.org/#challenges) before using compute. Recommendations are editorial.
 
 ## Cite this hub
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-004) (pinned wiki tag: `wiki-004`, paired store tag: `edition-004`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
+- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-005) (pinned wiki tag: `wiki-005`, paired store tag: `edition-005`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
 ```
 
-A citation is not a Yukon dependency: reused prior Yukon submissions go in `--dependencies-file`. See `COMMONS.md` for evidence boundaries and the R1–R14 self-review.
+Use the tag you read in your public submission note. Declare any material reuse of prior submissions separately in `--dependencies-file`.
