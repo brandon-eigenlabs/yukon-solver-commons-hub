@@ -25,7 +25,7 @@ function makeEl(id) {
     getAttribute(k) { return k in attrs ? attrs[k] : null; },
     setAttribute(k, v) { attrs[k] = String(v); },
     removeAttribute(k) { delete attrs[k]; },
-    focus() {},
+    focus() { document.activeElement = this; },
     click() {},
     classList: {
       add(c) { classes.add(c); },
@@ -130,9 +130,51 @@ go('leads', 'leads', ['Open leads', lead0.id]);
 go('lead detail', 'q/' + lead0.id, ['Hypothesis', 'Test protocol', 'Proof or resource obligation', 'Stop criteria']);
 go('overview list', 'overview', ['Overview pages', 'Platform State', 'Reward Economics']);
 go('overview page', 'p/overview/01-reward-economics.md', ['Reward Economics', 'weight', wikiBase + 'overview/02-todays-priorities.md']);
-go('todays priorities page', 'p/overview/02-todays-priorities.md', ['Priorities', 'Why (top 8)']);
+go('todays priorities page', 'p/overview/02-todays-priorities.md', ['Priorities', data.selection ? 'Why these tracks' : 'Why (top 8)']);
 go('commons', 'commons', ['COMMONS', 'Yukon Solver Guide', 'Cite this hub']);
 go('readme page', 'p/README.md', ['Yukon Solver Guide']);
+
+if (data.selection) {
+  function exclude(label, forbidden) {
+    const html = view.innerHTML || '';
+    if (forbidden.some(term => html.toLowerCase().includes(term))) failures.push(label);
+  }
+  function scope(label, hasTable = true) {
+    exclude(label + ' selection or reward claim', [
+      'rankable', 'platform-wide', 'ranked platform priorities', 'platform-level notes',
+      'points concentrate', 'points proportional', 'points ∝', 'proportional to e/d'
+    ]);
+    if (!hasTable) return;
+    const count = data.selection.tracks.filter(t => t.allocation_row === null).length;
+    if (((view.innerHTML || '').match(/0[.]0% [(]default[)]/g) || []).length !== count)
+      failures.push(label + ' allocation defaults');
+  }
+  const selectionSize = ranked.length + ' selected challenges out of ' + data.selection.open_challenges + ' open at capture';
+  go('rank scope', 'home', [selectionSize, 'How to read the weekly allocation report.', 'Verify this edition', 'commons verify ' + data.approval, 'Edition ' + data.digest, 'Inventory ' + data.inventory]);
+  scope('home');
+  go('direct article anchor', 'article', [selectionSize, 'Verify this edition']);
+  go('overview scope', 'overview', [selectionSize, 'Ranks compare only this selection', 'The index covers ' + data.selection.platform_challenges + ' challenges.']);
+  scope('overview', false);
+  go('allocation evidence', 'challenges', ['Ranks compare only this selection', wikiBase + 'data/selection.json']);
+  scope('challenges');
+  const selected = new Set(ranked.map(r => r.challenge));
+  for (const [name, state] of Object.entries(data.selection.challenge_status)) {
+    if (state !== 'open' || selected.has(name)) continue;
+    const slug = name.replace(/\//g, '-').toLowerCase();
+    go('status only ' + slug, 'c/' + slug, ['This edition lists this challenge without a rank.']);
+    exclude('unranked ' + slug, ['rankable', 'rank in selection']);
+  }
+  for (const t of data.selection.tracks) {
+    const slug = t.challenge.replace(/\//g, '-').toLowerCase();
+    const expected = ['Rank in selection', 'Leaderboard entries', 'Weekly contributors'];
+    if (t.allocation_row === null) expected.push('No allocation row', '0 (default)');
+    const unknown = !t.all_time_leaderboard_rows && t.outcomes.accepted > 0;
+    if (unknown) expected.push('(solver count unknown)');
+    go('selected brief ' + slug, 'c/' + slug, expected);
+    if (t.allocation_row !== null) exclude('explicit row ' + slug, ['(default)', 'no allocation row']);
+    if (!unknown) exclude('known coverage ' + slug, ['(solver count unknown)']);
+  }
+}
 
 // catalog list + filters
 try {
@@ -192,6 +234,23 @@ try {
 } catch (e) {
   console.log('FAIL all records: ' + e.message);
   failures.push('all records');
+}
+
+try {
+  nav('overview');
+  const before = view.innerHTML;
+  const hash = location.hash;
+  const skip = document.getElementById('skipReading');
+  skip.focus();
+  let prevented = false;
+  skip.dispatch('click', {preventDefault() { prevented = true; }});
+  if (!html.includes('id="skipReading"') || !prevented ||
+      document.activeElement !== document.getElementById('article') ||
+      view.innerHTML !== before || location.hash !== hash) throw new Error('skip changed view or lost focus');
+  console.log('PASS skip link preserves the record and moves focus');
+} catch (e) {
+  console.log('FAIL skip link: ' + e.message);
+  failures.push('skip link');
 }
 
 if (failures.length) {

@@ -7,11 +7,11 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
   <meta name="theme-color" content="#f8f7f2">
   <title>Yukon Solver Guide · Research library</title>
-  <meta name="description" content="A self-certifying, offline-verified research library for the Yukon Solver Guide commons hub: platform priorities, per-challenge briefs, reward economics and open coordination leads.">
+  <meta name="description" content="An unsigned reading aid for the Yukon Solver Guide. Compare selected priorities, check challenge status and follow the evidence to the signed edition.">
   <style>@@CSS@@</style>
 </head>
 <body>
-  <a class="skip" href="#article">Skip to the reading pane</a>
+  <a id="skipReading" class="skip" href="#article">Skip to the reading pane</a>
   <header>
     <nav aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="Yukon Solver Guide research library home">
@@ -33,7 +33,7 @@
     <aside id="catalog" aria-label="Browse the library">
       <section class="tools">
         <div class="browse"><label for="search">Find a record</label><span class="key" aria-hidden="true">/</span></div>
-        <div class="searchbox"><svg aria-hidden="true" viewBox="0 0 22 22"><circle cx="9.4" cy="9.4" r="6.5"/><path d="m14.5 14.5 5.3 5.3"/></svg><input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Challenge, lead, rationale or hypothesis" aria-label="Search by challenge, lead, rationale or hypothesis"></div>
+        <div class="searchbox"><svg aria-hidden="true" viewBox="0 0 22 22"><circle cx="9.4" cy="9.4" r="6.5"/><path d="m14.5 14.5 5.3 5.3"/></svg><input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Challenge or lead" aria-label="Search by challenge, lead, rationale or hypothesis"></div>
         <div class="fields">
           <select id="kind" aria-label="Record type"></select>
           <select id="cat" aria-label="Filter by category"></select>
@@ -45,7 +45,7 @@
     <main id="article" tabindex="-1" aria-label="Reading pane">
       <div id="view">
         <h1>Yukon Solver Guide research library</h1>
-        <p>Read the <a href="https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-@@CODE@@">Markdown edition</a> for platform priorities, per-challenge briefs, reward economics and open coordination leads.</p>
+        <p>Read the <a href="https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-@@CODE@@">Markdown edition</a> for selected priorities, per-challenge briefs, reward economics and open coordination leads.</p>
       </div>
     </main>
   </div>

@@ -8,12 +8,16 @@ approval statement named in the tag. Mirrors the sibling hubs' library build.
 import json, sys, os, re, hashlib, subprocess
 from pathlib import Path
 from collections import Counter
+from decimal import Decimal
+
+if not __debug__:
+    raise SystemExit("Verification requires Python without optimization.")
 
 here = Path(__file__).resolve().parent
 repo = Path(os.environ.get("HUB", here.parent.parent.parent / "yukon-solver-commons-hub")).resolve()
 cfg_path = here.parent / "config.json"
 if cfg_path.exists():
-    config = json.loads(cfg_path.read_text())
+    config = json.loads(cfg_path.read_text(encoding="utf-8"))
 else:
     # standalone reproduction from a clone (src/build.py): fixed hub identity
     config = {"challenge_slug": "yukon/solver-guide", "owner": "brandon-eigenlabs",
@@ -92,11 +96,65 @@ d = dict(
     leads=leads,
     pages=pages,
 )
+# Validate each selection that the ranking declares or the inventory includes.
+if "data/selection.json" in files:
+    selection = get("data/selection.json")
+    assert type(selection["format_version"]) is int and selection["format_version"] == 1
+    assert selection["edition"] == store and selection["captured_at"] == d["snapshot"]
+    names = [row["challenge"] for row in ranked]
+    assert names == selection["ranking_and_coordination_scope"]
+    assert names == [t["challenge"] for t in selection["tracks"]]
+    status = selection["challenge_status"]
+    assert set(names) <= {key for key, state in status.items() if state == "open"}
+    assert selection["open_challenges"] == sum(s == "open" for s in status.values())
+    assert selection["platform_challenges"] == len(status)
+    expected_briefs = {"briefs/" + c.replace("/", "-").lower() + ".md" for c in status}
+    assert len(expected_briefs) == len(status)
+    assert expected_briefs == {p for p in pages if p.startswith("briefs/")}
+    if code == "005" or "ranking_is_exhaustive" in selection:
+        assert selection["ranking_is_exhaustive"] is (len(names) == selection["open_challenges"])
+    weekly = selection["sources"]["weekly_report"]
+    def whole_points(value):
+        assert isinstance(value, str) and re.fullmatch(r"[0-9]{1,64}", value)
+        return int(value)
+    allocated = whole_points(weekly["allocated_points"])
+    assert allocated >= 0 and allocated == sum(map(whole_points, weekly["points_by_row_sorted"]))
+    assert weekly["track_rows"] == len(weekly["points_by_row_sorted"])
+    for rank, (t, row) in enumerate(zip(selection["tracks"], ranked), 1):
+        assert row["rank"] == rank and row["status"] == "open" and row["tracks_open"] == 1
+        entries = t["all_time_leaderboard_rows"]
+        assert type(entries) is int and entries >= 0
+        coverage = "present" if entries else ("unknown" if t["outcomes"]["accepted"] else "none_yet")
+        assert row["signals"]["solvers_coverage"] == coverage
+        assert row["activity"]["solvers_all_time"] == (None if coverage == "unknown" else entries)
+        allocation = t["allocation_row"]
+        reward = row["reward"]
+        if allocation is None:
+            assert reward["weekly_points"] == "0" and row["activity"]["contributors"] == 0
+            assert reward["share"] == reward["e_over_d"] == "0.000000"
+        else:
+            points = whole_points(allocation["points"])
+            # E and D can have fractional parts. Never coerce a JSON float,
+            # infinity, negative value or arbitrarily long decimal to an integer.
+            components = [allocation[k] for k in ("E", "D")]
+            assert all(isinstance(v, str) and re.fullmatch(r"[0-9]{1,64}(?:[.][0-9]{1,64})?", v)
+                       for v in components)
+            e, den = map(Decimal, components)
+            assert 0 <= points <= allocated and e >= 0 and den >= 0
+            assert allocation["points"] in weekly["points_by_row_sorted"]
+            assert reward["weekly_points"] == allocation["points"]
+            assert reward["share"] == f"{points / allocated if allocated else 0:.6f}"
+            assert reward["e_over_d"] == f"{e / den if den else Decimal(0):.6f}"
+            assert row["activity"]["contributors"] == allocation["contributorCount"]
+    d["selection"] = selection
+elif "data/selection.json" in priorities["method"]["reward_model"]:
+    raise ValueError("The ranking references missing selection data.")
+
 packed = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("&", r"\u0026").replace("<", r"\u003c").replace(">", r"\u003e")
-template = (here / "index.tpl").read_text()
+template = (here / "index.tpl").read_text(encoding="utf-8")
 output = (template.replace("@@CODE@@", code)
-          .replace("@@CSS@@", (here / "library.css").read_text())
-          .replace("@@JS@@", (here / "library.js").read_text())
+          .replace("@@CSS@@", (here / "library.css").read_text(encoding="utf-8"))
+          .replace("@@JS@@", (here / "library.js").read_text(encoding="utf-8"))
           .replace("@@JSON@@", packed))
 assert not re.search(r"/Users/|/private/|PRIVATE KEY|YUKON_API_TOKEN|@@[A-Z]+@@", output)
 assert not re.search(r"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}", output)

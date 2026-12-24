@@ -2,49 +2,43 @@
 
 [Search the collection](https://brandon-eigenlabs.github.io/yukon-solver-commons-hub/) · [Text edition (`wiki`)](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki) · [Signed data (`next`)](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/next)
 
-This standalone static library is the cross-challenge coordination index for
-Yukon.org: a daily platform-wide prioritization of the open challenges, a brief
-for each, the reward economics, open coordination leads, and the evidence
-boundaries. It is a thin index above the per-challenge hubs — it says which
-challenge to open, then links to that challenge's own hub for depth.
+Use this reader to find the status of a challenge, compare the edition’s
+ranked choices and check the evidence for a proposed next step. A challenge
+outside the ranking can still be open. Consult the edition for its selection
+and available competition Hub links.
 
-Every record and table embedded in the HTML is cryptographically tied offline to
-the paired `edition-NNN` and `wiki-NNN` Git tags in this repository:
-`src/build.py` re-hashes each file against both the reading tree and the store
-blobs, and checks the member list against the signed approval statement named in
-the tag. Each file (`editions/NNN/index.html` and root `index.html`) inlines its
-verified JSON snapshot, CSS and JavaScript under a strict Content Security Policy
-(`default-src 'none'; connect-src 'none'`), so it works 100% offline when saved
-locally.
-
-**Nothing here is signed content.** This site is a generated reading aid; the
-signed edition in the store is the evidence. Rankings are provisional and change
-daily — check [Yukon](https://yukon.org) for current results.
+The reader is an unsigned aid. Each snapshot includes its data, styles and
+scripts and works offline. Links to external material require a connection.
+The builder compares the embedded source files to the paired wiki and store
+and checks membership against the approval named in the tag. Verify the
+approval independently with Commons before relying on the evidence.
 
 ## What is inside
 
-- **Today's priorities** — the ranked challenges with their opportunity,
-  momentum, tractability, fit and urgency factors, activity metrics, reward
-  economics (points proportional to E/D), capability fit and rationale.
-- **Challenge briefs** — one coordination summary per challenge: status,
-  activity, reward, capability and where to read the deep contract.
-- **Open leads** — crowding and untouched-track signals rendered as pages (not
-  raw JSON): hypothesis, test protocol, obligation and stop criteria.
-- **Overview** — platform state, reward economics and the prioritization method.
-- **Evidence boundaries** — `COMMONS.md`: what is signed, what is captured, and
-  what is not claimed.
+- **Priorities** compare the challenges selected by the editor. The ranking
+  combines opportunity, momentum, tractability, fit and urgency. A weekly
+  progress ratio alone cannot reproduce the daily reward allocations.
+- **Challenge briefs** give status at capture. Selected entries add activity,
+  evidence and limits. A default zero for a missing weekly row differs from a
+  reported zero.
+- **Open leads** give the hypothesis, test, obligations and stop conditions.
+- **Overview** records the scope, reward figures and priority method.
+- **Evidence boundaries** and the tag-specific citation are in the wiki.
 
-## Reproduce any edition offline
+## Reproduce the reader
 
-With Git and Python 3.9+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
+Use a trusted checkout of the corresponding `reader-NNN` tag, which includes the source under `src/`.
+In a clean reader checkout with its paired `edition-NNN` and `wiki-NNN` tags,
+replace `NNN` with the three digits for the edition. Run from the repository
+root with Git and Python 3.9 or newer, with optimization disabled.
 
 ```sh
-HUB=. DEST=/tmp/solver-guide-library python3 src/build.py NNN
-open /tmp/solver-guide-library/index.html
+out=$(mktemp -d) || exit 1
+HUB=. DEST="$out" python3 src/build.py NNN && cmp "$out/index.html" editions/NNN/index.html
 ```
 
-The build makes no network requests and refuses any byte that does not match the
-signed inventory.
+The comparison checks reproduction of the reading aid. Use the verification
+instructions on the tagged store for the signed edition.
 
 ## Edition history
 

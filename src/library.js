@@ -49,11 +49,13 @@ function resolvePath(base, rel) {
   return parts.join('/');
 }
 function resolveUrl(url, base) {
-  if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(url)) return url;
+  if (/^https:\/\/[^\s\\]+$/i.test(url)) return url;
+  if (/^[a-z][a-z0-9+.-]*:|^[\/\\]|[\x00-\x20\\]/i.test(url)) return '';
+  if (url.startsWith('#')) return base ? wiki + base + url : url;
   const hashAt = url.indexOf('#');
   const frag = hashAt >= 0 ? url.slice(hashAt) : '';
   const path = hashAt >= 0 ? url.slice(0, hashAt) : url;
-  if (!/\.md$/i.test(path)) return url;
+  if (!/^[A-Za-z0-9_./-]+\.(?:md|json|jsonld|bib)$/i.test(path)) return '';
   return wiki + resolvePath(base, path) + frag;
 }
 
@@ -63,7 +65,7 @@ function inlineText(s, base) {
   t = t.replace(/`([^`]+)`/g, (m, c) => { codes.push(c); return '\u0000' + (codes.length - 1) + '\u0000'; });
   t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, url) => {
     const u = resolveUrl(url.replace(/&amp;/g, '&'), base);
-    return '<a href="' + esc(u) + '">' + label + '</a>';
+    return u ? '<a href="' + esc(u) + '">' + label + '</a>' : label;
   });
   t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   t = t.replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
@@ -169,6 +171,16 @@ const record = (kind, id, fields, sub) => {
   index.set(r.key, r);
   return r;
 };
+// An editorial selection has narrower scope than the platform index.
+const selection = data.selection;
+const selected = new Map((selection?.tracks || []).map(t => [t.challenge, t]));
+const fallback = row => selected.get(row.challenge)?.allocation_row === null;
+const rewardValue = (row, value) => value + (fallback(row) ? ' (default)' : '');
+const scopeLine = selection
+  ? fmt(ranked.length) + ' selected challenges out of ' + fmt(selection.open_challenges) +
+    ' open at capture. Ranks compare only this selection. The index covers ' +
+    fmt(selection.platform_challenges) + ' challenges. A default means the weekly report omitted the row.'
+  : 'Check the briefs and reward data before using these priorities.';
 const rankedSlugs = new Set();
 for (const row of ranked) {
   const slug = slugOf(row.challenge);
@@ -177,7 +189,7 @@ for (const row of ranked) {
     title: row.title || row.challenge, challenge: row.challenge, slug,
     rank: row.rank, priority: row.priority, rationale: row.rationale || '',
     categories: catsOf(row), row, brief: pages[briefPath(row.challenge)] || ''
-  }, 'Rank ' + (row.rank != null ? row.rank : '—') + ' · priority ' + num(row.priority, 1));
+  }, (selection ? 'Selection rank ' : 'Rank ') + (row.rank != null ? row.rank : '—') + ' · priority ' + num(row.priority, 2));
 }
 for (const p of pagePaths) {
   if (!p.startsWith('briefs/') || !p.endsWith('.md')) continue;
@@ -225,7 +237,15 @@ const section = (title, list) => {
 const actions = arr => '<div class="actions">' + arr.filter(Boolean).join('') + '</div>';
 const stat = (field, value) => '<div><span>' + esc(field) + '</span><b>' + esc(value) + '</b></div>';
 const foot = () => '<footer class="foot"><p>This site is a generated reading aid, not signed content: nothing here is evidence — the signed edition is. Independent, AI-assisted editorial synthesis over a captured platform snapshot. Data captured ' + esc(data.snapshot) + '. Rankings and reward shares can change; check ' + link('https://yukon.org', 'Yukon') + ' for current results.</p><p>' +
-  'Edition ' + esc(code) + ' · approval ' + esc(short(data.approval)) + ' · inventory ' + esc(short(String(data.inventory || '').slice(7))) + ' — every record was hash-checked against the paired tags at build time. ' +
+  'Edition ' + esc(code) + ' · approval ' + esc(short(data.approval)) + ' · inventory ' + esc(short(String(data.inventory || '').slice(7))) + '</p>' +
+  '<details class="release"><summary>Verify this edition</summary><p>Start with the ' +
+  link(gh + '/tree/edition-' + code, 'store at edition-' + code) + ' and compare ' +
+  link(gh + '/tree/wiki-' + code, 'wiki-' + code) + ' against the authorized inventory. ' +
+  'In a trusted store checkout, compare the verified edition and inventory with the identifiers below.</p>' +
+  '<p class="ident">commons verify ' + esc(data.approval) + '</p>' +
+  '<p class="ident">Edition ' + esc(data.digest) + '</p><p class="ident">Inventory ' + esc(data.inventory) + '</p>' +
+  '<p>' + link('#commons', 'Verification and citation') + link(gh + '/issues/new', 'Report a correction ↗') +
+  '</p></details><p>' +
   link(gh, 'Store ↗') + link(gh + '/tree/edition-' + code, 'Signed edition ↗') + link(gh + '/tree/wiki-' + code, 'Wiki ↗') + link(wiki + 'COMMONS.md', 'Evidence boundaries ↗') + '</p></footer>';
 
 const option = ([value, name]) => '<option value="' + esc(value) + '">' + esc(name) + '</option>';
@@ -234,7 +254,7 @@ el('kind').innerHTML = [['', 'All records'], ['c', 'Challenges'], ['q', 'Leads']
 el('cat').innerHTML = [['', 'All categories']].concat(catsList.map(c => [c, c])).map(option).join('');
 
 /* ---------- search / filter ---------- */
-const active = () => location.hash.slice(1) || 'home';
+const active = () => location.hash === '#article' ? 'home' : location.hash.slice(1) || 'home';
 const matches = (r, k, c, terms) =>
   (!k || r.kind === k) &&
   (!c || (r.categories || []).includes(c)) &&
@@ -273,13 +293,18 @@ function reset(kind = '') {
 }
 
 /* ---------- views ---------- */
+function challengeLink(row, slug) {
+  const title = row.title || row.challenge;
+  return link('#c/' + slug, title) + (title === row.challenge ? '' :
+    '<div class="muted">' + esc(row.challenge) + '</div>');
+}
 function topTable() {
   if (!ranked.length) return '<p class="sidenote">No ranked challenges in this edition.</p>';
   const rows = ranked.slice(0, 10).map(row => {
     const slug = slugOf(row.challenge), act = row.activity || {}, rew = row.reward || {};
-    return '<tr><td class="num">' + esc(row.rank != null ? row.rank : '—') + '</td><td>' + link('#c/' + slug, row.title || row.challenge) + '<div class="muted">' + esc(row.challenge) + '</div></td><td class="num">' + esc(num(row.priority, 1)) + '</td><td class="num">' + esc(fmtv(act.subs_7d)) + '</td><td class="num">' + esc(pct(act.accept_rate)) + '</td><td class="num">' + esc(share(rew.share)) + '</td></tr>';
+    return '<tr><td class="num">' + esc(row.rank != null ? row.rank : '—') + '</td><td>' + challengeLink(row, slug) + '</td><td class="num">' + esc(num(row.priority, 2)) + '</td><td class="num">' + esc(fmtv(act.subs_7d)) + '</td><td class="num">' + esc(pct(act.accept_rate)) + '</td><td class="num">' + esc(rewardValue(row, share(rew.share))) + '</td></tr>';
   }).join('');
-  return '<div class="tablewrap"><table><caption>Top priorities at ' + esc(data.snapshot) + '</caption><thead><tr><th class="num">Rank</th><th>Challenge</th><th class="num">Priority</th><th class="num">7d subs</th><th class="num">Accept</th><th class="num">Point share</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+  return '<div class="tablewrap"><table><caption>Top priorities at ' + esc(data.snapshot) + '</caption><thead><tr><th class="num">Rank</th><th>Challenge</th><th class="num">Priority</th><th class="num">7d subs</th><th class="num">Accepted / judged</th><th class="num">Point share</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
 }
 
 function home() {
@@ -289,11 +314,11 @@ function home() {
     route('#challenges', 'Browse the ranked challenges', 'Priority, activity, categories and per-challenge briefs.'),
     route('#leads', 'Read the coordination leads', 'What to test next, proof obligations and stop criteria.'),
     route('#p/overview/02-todays-priorities.md', "Today's priorities", 'Ranked recommendations with reward-aware rationale.'),
-    route('#p/overview/01-reward-economics.md', 'Reward economics', 'Why points concentrate where E/D is high.'),
+    route('#p/overview/01-reward-economics.md', 'Reward economics', 'How to read the weekly allocation report.'),
     route('#commons', 'Commons & README', 'Evidence boundaries, datasets and citation.')
   ]);
   return '<div class="welcome"><div class="eyebrow">Cross-challenge guide · Edition ' + esc(code) + '</div><h1>What should a solver work on today?</h1>' +
-    '<p class="lede">Daily cross-challenge coordination for Yukon solvers: ranked platform priorities with reward-aware rationale, per-challenge briefs, and open coordination leads. Snapshot ' + esc(stamp(data.snapshot)) + '.</p></div>' +
+    '<p class="lede">' + esc(scopeLine) + ' Capture started ' + esc(stamp(data.snapshot)) + ' UTC. Recheck closing times and weekly allocations on Yukon.</p></div>' +
     '<div class="navlinks">' + nav.map(([view, label]) => '<button data-view="' + esc(view) + '">' + esc(label) + '</button>').join('') + '</div>' +
     '<h2>Top priorities</h2>' + topTable() +
     '<h2>Where to start</h2>' + start +
@@ -305,19 +330,19 @@ function challenges() {
   const rows = ranked.map(row => {
     const slug = slugOf(row.challenge), act = row.activity || {}, rew = row.reward || {};
     const status = row.status != null ? fmtAny(row.status) : (row.tracks_open != null ? fmtAny(row.tracks_open) + ' tracks open' : '');
-    return '<tr><td class="num">' + esc(row.rank != null ? row.rank : '—') + '</td><td>' + link('#c/' + slug, row.title || row.challenge) + '<div class="muted">' + esc(row.challenge) + '</div></td><td class="num">' + esc(num(row.priority, 1)) + '</td>' +
+    return '<tr><td class="num">' + esc(row.rank != null ? row.rank : '—') + '</td><td>' + challengeLink(row, slug) + '</td><td class="num">' + esc(num(row.priority, 2)) + '</td>' +
       (anyStatus ? '<td>' + (status ? '<span class="badge">' + esc(status) + '</span>' : '—') + '</td>' : '') +
-      '<td>' + esc(catsOf(row).join(', ') || '—') + '</td><td class="num">' + esc(fmtv(act.subs_7d)) + '</td><td class="num">' + esc(pct(act.accept_rate)) + '</td><td class="num">' + esc(share(rew.share)) + '</td></tr>';
+      '<td>' + esc(catsOf(row).join(', ') || '—') + '</td><td class="num">' + esc(fmtv(act.subs_7d)) + '</td><td class="num">' + esc(pct(act.accept_rate)) + '</td><td class="num">' + esc(rewardValue(row, share(rew.share))) + '</td></tr>';
   }).join('');
   const head = '<thead><tr><th class="num">Rank</th><th>Challenge</th><th class="num">Priority</th>' +
     (anyStatus ? '<th>Status</th>' : '') +
-    '<th>Categories</th><th class="num">7d subs</th><th class="num">Accept</th><th class="num">Point share</th></tr></thead>';
+    '<th>Categories</th><th class="num">7d subs</th><th class="num">Accepted / judged</th><th class="num">Point share</th></tr></thead>';
   const table = ranked.length
-    ? '<div class="tablewrap"><table><caption>' + fmt(ranked.length) + ' rankable challenges at ' + esc(data.snapshot) + '</caption>' + head + '<tbody>' + rows + '</tbody></table></div>'
+    ? '<div class="tablewrap"><table><caption>' + fmt(ranked.length) + ' ranked challenges at ' + esc(data.snapshot) + '</caption>' + head + '<tbody>' + rows + '</tbody></table></div>'
     : '<p class="sidenote">No ranked challenges in this edition.</p>';
   const others = records.filter(r => r.kind === 'c' && r.rank == null);
-  return '<p class="lede">Priority = 100 × weighted sum of opportunity, momentum, tractability, fit and urgency. Reward shares are provisional until days settle.</p>' +
-    actions([link(wiki + 'data/priorities.json', 'Raw priorities (JSON) ↗'), link('#p/overview/02-todays-priorities.md', "Today's priorities ↗"), link('#p/overview/01-reward-economics.md', 'Reward economics ↗')]) +
+  return '<p class="lede">' + esc(scopeLine) + '</p><p>Priority = 100 × weighted sum of opportunity, momentum, tractability, fit and urgency. Reward shares are provisional until days settle.</p>' +
+    actions([...(selection ? [link(wiki + 'data/selection.json', 'Selection and allocations ↗')] : []), link(wiki + 'data/priorities.json', 'Raw priorities (JSON) ↗'), link('#p/overview/02-todays-priorities.md', "Today's priorities ↗"), link('#p/overview/01-reward-economics.md', 'Reward economics ↗')]) +
     table +
     (others.length ? section('Other tracked challenges (' + others.length + ' briefs)', others) : '');
 }
@@ -341,22 +366,30 @@ function challenge(r) {
   if (!row) {
     const md = r.brief || '';
     return actions([link(wiki + base, 'Wiki brief ↗'), link('#challenges', 'All challenges →')]) +
-      '<p class="sidenote">This challenge was tracked at capture but not rankable in this edition.</p>' +
+      '<p class="sidenote">This edition lists this challenge without a rank.</p>' +
       (md ? renderMd(md, base) : '<p class="sidenote">No brief page in this edition.</p>');
   }
   const f = row.factors || {}, act = row.activity || {}, rew = row.reward || {}, cap = row.capability || {};
+  const board = selected.get(row.challenge);
+  const coverage = row.signals?.solvers_coverage;
+  const boardValue = board ? fmtv(board.all_time_leaderboard_rows) +
+    (coverage === 'unknown' ? ' (solver count unknown)' : '') : '';
   const panel = '<div class="stats">' +
-      stat('Rank', row.rank != null ? '#' + row.rank : '—') +
-      stat('Priority', num(row.priority, 1)) +
+      stat(selection ? 'Rank in selection' : 'Rank', row.rank != null ? '#' + row.rank : '—') +
+      stat('Priority', num(row.priority, 2)) +
       stat('7d submissions', fmtv(act.subs_7d)) +
-      stat('Acceptance', pct(act.accept_rate)) +
+      stat('Accepted / judged', pct(act.accept_rate)) +
       stat('Untouched tracks', fmtv(act.untouched_tracks)) +
-      stat('Contributors', fmtv(act.contributors)) +
-      stat('Solvers all-time', fmtv(act.solvers_all_time)) +
+      stat('Weekly contributors', rewardValue(row, fmtv(act.contributors))) +
+      (selection ? stat('Leaderboard entries', boardValue) : stat('Solvers all-time', fmtv(act.solvers_all_time))) +
       (row.status != null ? stat('Status', fmtAny(row.status)) : '') +
     '</div>' +
     '<h3>Factors</h3><div class="stats">' + factorStats(f) + '</div>' +
-    '<h3>Reward</h3><div class="stats">' + stat('Weekly points', fmtAny(rew.weekly_points)) + stat('Point share', share(rew.share)) + stat('E/D', fmtAny(rew.e_over_d)) + '</div>' +
+    '<h3>Reward</h3>' +
+    (fallback(row) ? '<p>No allocation row appeared in the weekly report. Zero is a display default for this track. The report gives no contributor count or E/D for it.</p>' : '') +
+    '<div class="stats">' + stat('Weekly points', rewardValue(row, fmtAny(rew.weekly_points))) +
+    stat('Point share', rewardValue(row, share(rew.share))) +
+    stat('E/D', rewardValue(row, fmtAny(rew.e_over_d))) + '</div>' +
     '<h3>Capability</h3><div class="stats">' + stat('GPU required', cap.gpu_required == null ? '—' : (cap.gpu_required ? 'yes' : 'no')) + stat('Categories', catsOf(row).join(', ') || '—') + '</div>' +
     para('Rationale', row.rationale || '') +
     (row.signals != null ? '<h3>Signals</h3>' + signalsBlock(row.signals) : '') +
@@ -395,7 +428,8 @@ function lead(r) {
 function overviewView() {
   const list = records.filter(r => r.kind === 'p' && r.path.startsWith('overview/'));
   if (!list.length) return '<p class="sidenote">No overview pages in this edition.</p>';
-  return '<p class="lede">Platform-level notes: snapshot state, reward economics and the day’s ranked priorities.</p>' +
+  const intro = selection ? scopeLine : 'Read the platform snapshot, weekly rewards and priority method.';
+  return '<p class="lede">' + esc(intro) + '</p>' +
     menu(list.map(r => route('#' + r.key, r.title, r.sub + ' · ' + r.path)));
 }
 
@@ -415,7 +449,7 @@ function commons() {
 }
 
 /* ---------- router ---------- */
-function show() {
+function show(moveFocus = true) {
   const key = active();
   browse(false);
   const r = index.get(key);
@@ -446,8 +480,15 @@ function show() {
   }
   highlight();
   el('article').scrollTop = 0;
-  el('article').focus({preventScroll: true});
+  if (moveFocus) el('article').focus({preventScroll: true});
 }
+
+// This hash router owns the current record. Skip navigation moves focus only.
+el('skipReading').addEventListener('click', event => {
+  event.preventDefault();
+  browse(false);
+  el('article').focus();
+});
 
 el('search').addEventListener('input', filter);
 el('kind').addEventListener('change', filter);
@@ -463,5 +504,5 @@ window.addEventListener('keydown', e => {
 });
 window.addEventListener('hashchange', show);
 filter();
-show();
+show(false);
 })();
