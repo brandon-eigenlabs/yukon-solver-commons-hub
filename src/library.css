@@ -28,6 +28,9 @@ nav{display:flex;align-items:center;justify-content:space-between;height:calc(va
 #catalog{border-right:1px solid var(--line);display:flex;flex-direction:column}
 #list,#article{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#adbdb5 transparent}
 #article{background:#fffefa;scroll-behavior:auto;overflow-x:hidden}
+/* Wrap long decimal strings and citations without changing the copied text. */
+#article li,#article p,#article pre{overflow-wrap:anywhere}
+#article pre{white-space:pre-wrap}
 .tools{padding:27px 24px 13px;border-bottom:1px solid var(--line)}
 .browse,.curveHeader{justify-content:space-between}
 .browse{font-size:14px;font-weight:600}
