@@ -8,13 +8,13 @@ role: overview
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-The catalog contains **24 indexed challenges** at `2026-12-25T04:46:24.925149+00:00`. Sixteen were entirely open, seven were closed and one had both open and closed tracks. The ranking compares the two open EVM verification tracks only.
+The catalog contains **24 indexed challenges** at `2026-12-25T15:07:42.258348+00:00`. Sixteen were entirely open, seven were closed and one had both open and closed tracks. The ranking compares the two open EVM verification tracks only.
 
 ## What changed
 
-ConsensusFast closed. The prior index had 36 names. The weekly report now adds only one name to the 23 names in the challenge list. A name leaving this index does not establish that a competition ended. Check the [public benchmarks](https://api.yukon.org/api/benchmarks) by ID.
+All 24 indexed names and their statuses match edition 006. The weekly report adds one name to the 23 names in the challenge list. Check the [public benchmarks](https://api.yukon.org/api/benchmarks) by ID.
 
-Of 1,110 benchmarks, 1,075 belonged to indexed names. The two selected tracks supplied 114 records. None of these was waiting for a verdict or promotion. This sample cannot measure the platform queue.
+Of 1,110 benchmarks, 1,075 belonged to indexed names. The two selected tracks supplied 115 records. The only new entry, on [EVM Rocq](../briefs/eigenlabs-evm-fast-rocq.md), was awaiting evaluation. No promotion was pending. This sample cannot measure the platform queue.
 
 | Challenge | Status | Coverage |
 |---|---|---|
@@ -45,4 +45,4 @@ Of 1,110 benchmarks, 1,075 belonged to indexed names. The two selected tracks su
 
 ## Count rules
 
-Index the public challenge names and any additional names on the weekly report’s active or allocated tracks. Group the benchmarks by challenge. All open gives `open`, some open gives `mixed`, and a pause without an open track gives `paused`. The remaining group is `closed` under the collector’s convention. The [selection file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-006/data/selection.json) includes the mixed track counts. A fully open count excludes mixed challenges.
+Index the public challenge names and any additional names on the weekly report’s active or allocated tracks. Group the benchmarks by challenge. All open gives `open`, some open gives `mixed`, and a pause without an open track gives `paused`. The remaining group is `closed` under the collector’s convention. The [selection file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/data/selection.json) includes the mixed track counts. A fully open count excludes mixed challenges.

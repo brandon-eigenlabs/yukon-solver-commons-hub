@@ -17,7 +17,7 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:52089e985ad4e20fa31e6d3d6d4c663ccf35be9c23e082cde4707d9e7dfec539",
+      "@id": "urn:rc:sha256:59d24c6e26b29fba06111df14d43d19c244da004954af107ad6307b4ef32c3cc",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: Yukon Solver Guide (`yukon/solver-guide`)",
@@ -27,7 +27,7 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:6e4180e70bc81f09c47468fa2111614754cd2e76e54dc45563512bb080c00e09",
+      "@id": "urn:rc:sha256:24e11d2b185bc2fd8eb95aeb17624d668e02a74e027ccc62ba42ded21af38657",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Yukon Solver Guide",
@@ -97,7 +97,7 @@
       "rc:role": "report"
     },
     {
-      "@id": "urn:rc:sha256:4c4af44a9357f16e731887d7ad5c43d471ce4da2483868ac1867b291943a02ae",
+      "@id": "urn:rc:sha256:75fda77432d5b183241b3652ee998783fc1bd00b4103d579f8f7e3d2ef13ae8e",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Brief for eigenlabs/evm-fast-rocq",
@@ -107,7 +107,7 @@
       "rc:role": "report"
     },
     {
-      "@id": "urn:rc:sha256:e9f389f5d09ef16c3999d117d1da236110e30912120911e416034fcf9d3a9a3d",
+      "@id": "urn:rc:sha256:fe0f69b792433b6a4f523028d817ead931660f1702cfb5b0af31bc9dd259ee4d",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Brief for eigenlabs/evm-fast",
@@ -277,7 +277,7 @@
       "rc:role": "report"
     },
     {
-      "@id": "urn:rc:sha256:183ff51670630cb5526fb4ae3df4d81adea67129fa66bb838afa4a31979eac03",
+      "@id": "urn:rc:sha256:fa3732a34508ed63a6b41fc8f3601978e80587b48126eb3d7f3bd4f7420d793c",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -287,7 +287,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:be14b44a8c32e276a0a6fb9c4b1411a115784a2f4426fde2703cc52ad69c3846",
+      "@id": "urn:rc:sha256:0cf84f19ef3d6003cf75363380a709d07aa7652e531437f9cd2ae7be087bc679",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "priorities.json",
@@ -297,7 +297,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:d4fc9f7fd8cd7725839214e550266e1e062f7e53eeb4bd4264cdebfe36f00fa9",
+      "@id": "urn:rc:sha256:4aa60f5ee295392954c345040900c04697c75c1416d86eb848ea80ffffd5bad7",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "selection.json",
@@ -307,7 +307,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:9ce001479d3fc4eee4a99a0c02f31a248b76c4a49c52c4a232fb83f088a62721",
+      "@id": "urn:rc:sha256:45bea4244477ba6dcc64792b8aa5f8f61281862341b4123d02feabf83046833e",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Reproduce the EVM Rocq baseline before investing compute",
@@ -317,7 +317,7 @@
       "rc:role": "lead"
     },
     {
-      "@id": "urn:rc:sha256:63217186b9189a55bf98103cb39e144b9ae559014ee12faa3ecbe5413a9ded79",
+      "@id": "urn:rc:sha256:c57025f28bb308aec6736d90ba15f3f0633429add36a1fc0f4b39f33861c75ab",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Platform State",
@@ -327,7 +327,7 @@
       "rc:role": "overview"
     },
     {
-      "@id": "urn:rc:sha256:683127c3ada20e6322bad089a83e94aa58861adf56dde3af573fb611fa22aa2d",
+      "@id": "urn:rc:sha256:c78775610ee6e75cf52fd1f89da361e0509ccc9ed673c6e3a399c1c84fcfe2bb",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Reward Economics",
@@ -337,7 +337,7 @@
       "rc:role": "overview"
     },
     {
-      "@id": "urn:rc:sha256:bd6848d2972e251bb47078c1c495a631c68ef9bee4b7bf2989fa20f2d22ea13b",
+      "@id": "urn:rc:sha256:431358456ed378aadc9ad860ffd4a240bfe27b586862ebcc373a7f55d005e440",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Today's Priorities",
@@ -347,10 +347,10 @@
       "rc:role": "overview"
     }
   ],
-  "captured_at": "2026-12-25T04:46:24.925149+00:00",
+  "captured_at": "2026-12-25T15:07:42.258348+00:00",
   "challenge": "yukon/solver-guide",
   "collection": "dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-006"
+  "tag": "edition-007"
 }

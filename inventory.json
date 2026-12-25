@@ -1,27 +1,27 @@
 {
-  "captured_at": "2026-12-25T04:46:24.925149+00:00",
+  "captured_at": "2026-12-25T15:07:42.258348+00:00",
   "challenge": "yukon/solver-guide",
   "collection": "dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde",
   "files": [
     {
-      "content": "sha256:52089e985ad4e20fa31e6d3d6d4c663ccf35be9c23e082cde4707d9e7dfec539",
+      "content": "sha256:59d24c6e26b29fba06111df14d43d19c244da004954af107ad6307b4ef32c3cc",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 8489,
-      "supersedes": "sha256:a80be829d13e7fb5431009084c549e9d385e103992938da364e4a81d05136b39",
+      "size": 8866,
+      "supersedes": "sha256:52089e985ad4e20fa31e6d3d6d4c663ccf35be9c23e082cde4707d9e7dfec539",
       "title": "COMMONS.md: Yukon Solver Guide (`yukon/solver-guide`)",
       "type": "report"
     },
     {
-      "content": "sha256:6e4180e70bc81f09c47468fa2111614754cd2e76e54dc45563512bb080c00e09",
+      "content": "sha256:24e11d2b185bc2fd8eb95aeb17624d668e02a74e027ccc62ba42ded21af38657",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 1694,
-      "supersedes": "sha256:17565de4316df0a6b070dfa3b377a3dca0972ae175704700e806004ebf7617bb",
+      "size": 1924,
+      "supersedes": "sha256:6e4180e70bc81f09c47468fa2111614754cd2e76e54dc45563512bb080c00e09",
       "title": "Yukon Solver Guide",
       "type": "synthesis"
     },
@@ -32,7 +32,6 @@
       "path": "briefs/brandon-eigenlabs-arena-fortress-s0.md",
       "role": "report",
       "size": 471,
-      "supersedes": "sha256:c517438d324690aa5a545c9c22b394df41c29ef64c68ec3756c4b115ee998813",
       "title": "Brief for brandon-eigenlabs/arena-fortress-s0",
       "type": "synthesis"
     },
@@ -43,7 +42,6 @@
       "path": "briefs/eigenlabs-commit-golf.md",
       "role": "report",
       "size": 427,
-      "supersedes": "sha256:9fd34c1d332408f38a5b881432323f2e1afeaa2b2af49c0a5cd131dc1850ee03",
       "title": "Brief for eigenlabs/commit-golf",
       "type": "synthesis"
     },
@@ -54,7 +52,6 @@
       "path": "briefs/eigenlabs-consensus-fast.md",
       "role": "report",
       "size": 975,
-      "supersedes": "sha256:b8638ddfddfcc3137793ed7d4137dbc0f1ec9b3859529317ed9992383801e0a7",
       "title": "Brief for eigenlabs/consensus-fast",
       "type": "synthesis"
     },
@@ -65,7 +62,6 @@
       "path": "briefs/eigenlabs-doubly-efficient-pir.md",
       "role": "report",
       "size": 454,
-      "supersedes": "sha256:1c2667114dbc54b52dc05721a2aee5c11996af1f5999018b4269c256da4d1c2c",
       "title": "Brief for eigenlabs/doubly-efficient-pir",
       "type": "synthesis"
     },
@@ -76,7 +72,6 @@
       "path": "briefs/eigenlabs-ecdsafail-lean.md",
       "role": "report",
       "size": 436,
-      "supersedes": "sha256:95d52e1ce22ef8c585bdd31e823cfa968ed7c2adf39495c2803b129acb4636ad",
       "title": "Brief for eigenlabs/ecdsafail-lean",
       "type": "synthesis"
     },
@@ -87,29 +82,28 @@
       "path": "briefs/eigenlabs-eip8200-challenges.md",
       "role": "report",
       "size": 450,
-      "supersedes": "sha256:c87736da342d6966f673947c082bc95842b4e7d48d7ac983823b229e41bedda8",
       "title": "Brief for eigenlabs/eip8200-challenges",
       "type": "synthesis"
     },
     {
-      "content": "sha256:4c4af44a9357f16e731887d7ad5c43d471ce4da2483868ac1867b291943a02ae",
+      "content": "sha256:75fda77432d5b183241b3652ee998783fc1bd00b4103d579f8f7e3d2ef13ae8e",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "briefs/eigenlabs-evm-fast-rocq.md",
       "role": "report",
-      "size": 1841,
-      "supersedes": "sha256:a19ee3bbcbbfc4e44181712225b0bc8b5d905eeec75f9bdbe5ffc0aa0584fcf3",
+      "size": 2587,
+      "supersedes": "sha256:4c4af44a9357f16e731887d7ad5c43d471ce4da2483868ac1867b291943a02ae",
       "title": "Brief for eigenlabs/evm-fast-rocq",
       "type": "synthesis"
     },
     {
-      "content": "sha256:e9f389f5d09ef16c3999d117d1da236110e30912120911e416034fcf9d3a9a3d",
+      "content": "sha256:fe0f69b792433b6a4f523028d817ead931660f1702cfb5b0af31bc9dd259ee4d",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "briefs/eigenlabs-evm-fast.md",
       "role": "report",
-      "size": 2677,
-      "supersedes": "sha256:36d588e3bdf03743779c708463748106575a5f03975eabc25803b785d415eb06",
+      "size": 4073,
+      "supersedes": "sha256:e9f389f5d09ef16c3999d117d1da236110e30912120911e416034fcf9d3a9a3d",
       "title": "Brief for eigenlabs/evm-fast",
       "type": "synthesis"
     },
@@ -120,7 +114,6 @@
       "path": "briefs/eigenlabs-flock-challenge-multi.md",
       "role": "report",
       "size": 459,
-      "supersedes": "sha256:6708a513a1ba1662cc843fe97170a4b962dcb6fa8740c04e76cd3641194db6b2",
       "title": "Brief for eigenlabs/flock-challenge-multi",
       "type": "synthesis"
     },
@@ -131,7 +124,6 @@
       "path": "briefs/eigenlabs-hermite-svp-pareto.md",
       "role": "report",
       "size": 448,
-      "supersedes": "sha256:6ac2ee1cd61440f57d627c737d587d6c9415c48ac4f3a53239f0abf6ff3efd97",
       "title": "Brief for eigenlabs/hermite-svp-pareto",
       "type": "synthesis"
     },
@@ -142,7 +134,6 @@
       "path": "briefs/eigenlabs-quantum-safe-bitcoin-challenge.md",
       "role": "report",
       "size": 486,
-      "supersedes": "sha256:6f80c895db2f0a3f5d951243963397c442880ae2652994dfcdb0c72109134f93",
       "title": "Brief for eigenlabs/quantum-safe-bitcoin-challenge",
       "type": "synthesis"
     },
@@ -153,7 +144,6 @@
       "path": "briefs/eigenlabs-recursion-fast.md",
       "role": "report",
       "size": 436,
-      "supersedes": "sha256:04d576455896209186f210b2954300b6c8b06e6fcb241dd6487c1d199d2452cd",
       "title": "Brief for eigenlabs/recursion-fast",
       "type": "synthesis"
     },
@@ -164,7 +154,6 @@
       "path": "briefs/eigenlabs-shorecdlp.md",
       "role": "report",
       "size": 421,
-      "supersedes": "sha256:060abbc812b87d09ecabd56ecf455e72abc54e1fbe494d88c8f39f83e07cb876",
       "title": "Brief for eigenlabs/shorecdlp",
       "type": "synthesis"
     },
@@ -175,7 +164,6 @@
       "path": "briefs/eigenlabs-shrincspl-us.md",
       "role": "report",
       "size": 430,
-      "supersedes": "sha256:bb785de24225b5549b870666d8ef9422550189c11a716faf15ac398eedd2b452",
       "title": "Brief for eigenlabs/shrincspl-us",
       "type": "synthesis"
     },
@@ -186,7 +174,6 @@
       "path": "briefs/eigenlabs-sig-golf.md",
       "role": "report",
       "size": 420,
-      "supersedes": "sha256:9a0971d9e00c475f9fe22add854e4840cb64daf150dfab50e5c98fb30e2c7589",
       "title": "Brief for eigenlabs/sig-golf",
       "type": "synthesis"
     },
@@ -197,7 +184,6 @@
       "path": "briefs/eigenlabs-tpow-gpu-pow.md",
       "role": "report",
       "size": 430,
-      "supersedes": "sha256:a881afe98a9a6990a7bfc9dfd66cbe11f110764151ad5f3b0f6af228802879b2",
       "title": "Brief for eigenlabs/tpow-gpu-pow",
       "type": "synthesis"
     },
@@ -208,7 +194,6 @@
       "path": "briefs/gpsanant-ecdsafail-challenge.md",
       "role": "report",
       "size": 448,
-      "supersedes": "sha256:5519ce37719112dd5320083a23f0a7812aea08eeb92ad86189b70eb603cacf7f",
       "title": "Brief for gpsanant/ecdsafail-challenge",
       "type": "synthesis"
     },
@@ -219,7 +204,6 @@
       "path": "briefs/holindauer-curvesmash.md",
       "role": "report",
       "size": 427,
-      "supersedes": "sha256:675aef66f651f73ccf5113df577494fdb8659cae629c1fb3fdd4a6df22c8970e",
       "title": "Brief for Holindauer/curvesmash",
       "type": "synthesis"
     },
@@ -230,7 +214,6 @@
       "path": "briefs/holindauer-labinius-fast.md",
       "role": "report",
       "size": 438,
-      "supersedes": "sha256:660ea29e2e7b45adfbd93087971da937a0ea060e2dff377fd59889a1dc9b1c4a",
       "title": "Brief for Holindauer/labinius-fast",
       "type": "synthesis"
     },
@@ -241,7 +224,6 @@
       "path": "briefs/mooselumph-circuitbreaker.md",
       "role": "report",
       "size": 439,
-      "supersedes": "sha256:8664f95745e9568fbc0b335135cd58672fe4a4553d311fae8ab84d1b7956bd4b",
       "title": "Brief for mooselumph/circuitbreaker",
       "type": "synthesis"
     },
@@ -252,7 +234,6 @@
       "path": "briefs/mooselumph-dcp.md",
       "role": "report",
       "size": 406,
-      "supersedes": "sha256:d7cd66635fb37a6bb3eafa7241f507d5efb3fe599694d9d68b9eea9daff4646c",
       "title": "Brief for mooselumph/dcp",
       "type": "synthesis"
     },
@@ -263,7 +244,6 @@
       "path": "briefs/mooselumph-hashsmash-pareto.md",
       "role": "report",
       "size": 445,
-      "supersedes": "sha256:88310ee1416d9597d76046647273ecd55b1b87745fd7d2027d72cf040c49483b",
       "title": "Brief for mooselumph/hashsmash-pareto",
       "type": "synthesis"
     },
@@ -274,7 +254,6 @@
       "path": "briefs/mooselumph-hashsmash.md",
       "role": "report",
       "size": 425,
-      "supersedes": "sha256:3d1879e60b371010c18e45c9a0c3415696da39d1b2e30a4a2ba6c391ebc5a7be",
       "title": "Brief for mooselumph/hashsmash",
       "type": "synthesis"
     },
@@ -285,100 +264,100 @@
       "path": "briefs/proximity-prize-proximity-prize.md",
       "role": "report",
       "size": 457,
-      "supersedes": "sha256:97a1300aca67c844ecf164f52eb9c4929d249db99db301617b03017d9ca6a8ba",
       "title": "Brief for proximity-prize/proximity-prize",
       "type": "synthesis"
     },
     {
-      "content": "sha256:183ff51670630cb5526fb4ae3df4d81adea67129fa66bb838afa4a31979eac03",
+      "content": "sha256:fa3732a34508ed63a6b41fc8f3601978e80587b48126eb3d7f3bd4f7420d793c",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 1249,
-      "supersedes": "sha256:9b9097db37f640af3f4574b7fed16ba170410e953923dbdcb164629688399f5d",
+      "size": 1749,
+      "supersedes": "sha256:183ff51670630cb5526fb4ae3df4d81adea67129fa66bb838afa4a31979eac03",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:be14b44a8c32e276a0a6fb9c4b1411a115784a2f4426fde2703cc52ad69c3846",
+      "content": "sha256:0cf84f19ef3d6003cf75363380a709d07aa7652e531437f9cd2ae7be087bc679",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/priorities.json",
       "role": "frontier-data",
-      "size": 5650,
-      "supersedes": "sha256:ad3a253bec96c2c122a7f82feacc52c296a984c7add7685b1157a6a10a68c6b8",
+      "size": 6570,
+      "supersedes": "sha256:be14b44a8c32e276a0a6fb9c4b1411a115784a2f4426fde2703cc52ad69c3846",
       "title": "priorities.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:d4fc9f7fd8cd7725839214e550266e1e062f7e53eeb4bd4264cdebfe36f00fa9",
+      "content": "sha256:4aa60f5ee295392954c345040900c04697c75c1416d86eb848ea80ffffd5bad7",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/selection.json",
       "role": "frontier-data",
       "size": 9719,
-      "supersedes": "sha256:1019eb63bd2377559159eb40ebce48335ebbc74414536bdb7bef0cdb334ee01c",
+      "supersedes": "sha256:d4fc9f7fd8cd7725839214e550266e1e062f7e53eeb4bd4264cdebfe36f00fa9",
       "title": "selection.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:1dfc325bbeef9fb54c93ddf64558f26c4706c215fbffb4f5355f5b04ec24e96b",
+      "content": "sha256:9b8a959dfaa7ebe50fa0bf7478c54ebedb8d0735a091d919a7c6eb7d90de5531",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
       "size": 14432,
-      "supersedes": "sha256:03a0e21fd7fe7fb1f32c7aecd45540431a50acde54f97f623b2349449ba4a802",
-      "title": "yukon/solver-guide Semantic Graph (edition-006)",
+      "supersedes": "sha256:1dfc325bbeef9fb54c93ddf64558f26c4706c215fbffb4f5355f5b04ec24e96b",
+      "title": "yukon/solver-guide Semantic Graph (edition-007)",
       "type": "dataset"
     },
     {
-      "content": "sha256:9ce001479d3fc4eee4a99a0c02f31a248b76c4a49c52c4a232fb83f088a62721",
+      "content": "sha256:45bea4244477ba6dcc64792b8aa5f8f61281862341b4123d02feabf83046833e",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/claim-untouched-eigenlabs-evm-fast-rocq.md",
       "role": "lead",
-      "size": 1738,
+      "size": 2799,
+      "supersedes": "sha256:9ce001479d3fc4eee4a99a0c02f31a248b76c4a49c52c4a232fb83f088a62721",
       "title": "Reproduce the EVM Rocq baseline before investing compute",
       "type": "synthesis"
     },
     {
-      "content": "sha256:63217186b9189a55bf98103cb39e144b9ae559014ee12faa3ecbe5413a9ded79",
+      "content": "sha256:c57025f28bb308aec6736d90ba15f3f0633429add36a1fc0f4b39f33861c75ab",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/00-platform-state.md",
       "role": "overview",
-      "size": 3748,
-      "supersedes": "sha256:dc2c14aecfc1cdd654087cd9a948061be6a92c3579727bdd1590f08429be4335",
+      "size": 3745,
+      "supersedes": "sha256:63217186b9189a55bf98103cb39e144b9ae559014ee12faa3ecbe5413a9ded79",
       "title": "Platform State",
       "type": "synthesis"
     },
     {
-      "content": "sha256:683127c3ada20e6322bad089a83e94aa58861adf56dde3af573fb611fa22aa2d",
+      "content": "sha256:c78775610ee6e75cf52fd1f89da361e0509ccc9ed673c6e3a399c1c84fcfe2bb",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-reward-economics.md",
       "role": "overview",
       "size": 2064,
-      "supersedes": "sha256:23529777ce33ffa2c478391db0e9ca24d567c371f94a12352a725034491ad36b",
+      "supersedes": "sha256:683127c3ada20e6322bad089a83e94aa58861adf56dde3af573fb611fa22aa2d",
       "title": "Reward Economics",
       "type": "synthesis"
     },
     {
-      "content": "sha256:bd6848d2972e251bb47078c1c495a631c68ef9bee4b7bf2989fa20f2d22ea13b",
+      "content": "sha256:431358456ed378aadc9ad860ffd4a240bfe27b586862ebcc373a7f55d005e440",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/02-todays-priorities.md",
       "role": "overview",
-      "size": 3524,
-      "supersedes": "sha256:bf29e2dadd276c09f61ec85e2617a70d6ecd120522b3bf893fe2e1204e21c4b8",
+      "size": 5610,
+      "supersedes": "sha256:bd6848d2972e251bb47078c1c495a631c68ef9bee4b7bf2989fa20f2d22ea13b",
       "title": "Today's Priorities",
       "type": "synthesis"
     }
   ],
-  "prev_edition": "09687abe4ec08c870e7f6cd194ea9017b46cabb2b5813a297bb462eb6e52008f",
+  "prev_edition": "91cf0d2fbbcd5bf9ae4c20ebbfb31219804c0697e661cf0c28d654adf4aa8ce0",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-006"
+  "tag": "edition-007"
 }

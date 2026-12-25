@@ -1,8 +1,8 @@
 {
   "format_version": 1,
   "scope": "selected open challenges",
-  "edition": "edition-006",
-  "captured_at": "2026-12-25T04:46:24.925149+00:00",
+  "edition": "edition-007",
+  "captured_at": "2026-12-25T15:07:42.258348+00:00",
   "licence": "CC0-1.0",
   "shelf_life_days": 1,
   "challenge_status": {
@@ -58,9 +58,9 @@
       "all_time_leaderboard_rows": 0,
       "outcomes": {
         "accepted": 37,
-        "rejected": 4,
         "failed": 61,
         "cancelled": 7,
+        "rejected": 4,
         "validating": 0
       },
       "time_to_published_score_ms": [
@@ -110,10 +110,10 @@
       },
       "submissions_by_age_day": [
         1,
-        3,
-        1,
-        1,
+        2,
+        2,
         0,
+        1,
         1,
         1
       ],
@@ -254,10 +254,10 @@
       "all_time_leaderboard_rows": 0,
       "outcomes": {
         "accepted": 0,
-        "rejected": 5,
         "failed": 0,
         "cancelled": 0,
-        "validating": 0
+        "rejected": 5,
+        "validating": 1
       },
       "time_to_published_score_ms": [
         6881066,
@@ -266,10 +266,10 @@
       ],
       "created_dates_utc": {
         "first": "2026-11-02",
-        "last": "2026-12-03"
+        "last": "2026-12-25"
       },
       "submissions_by_age_day": [
-        0,
+        1,
         0,
         0,
         0,
@@ -299,7 +299,7 @@
     "catalog_tracks": 1110,
     "tracks_in_index": 1075,
     "sampled_tracks": 2,
-    "submission_rows": 114
+    "submission_rows": 115
   },
   "sources": {
     "weekly_report": {

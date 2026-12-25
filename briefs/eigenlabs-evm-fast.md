@@ -8,9 +8,9 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 1 of 2 · priority 46.37**
+**Open · selection rank 1 of 2 · priority 46.01**
 
-Start from [the latest promoted source](https://github.com/Layr-Labs/evm.fast/tree/e7a11378b835e5461dd345a9a9bf4fe5e60333bc). One failed submission arrived after edition 005. It supplied no official score. The best exact value is still `23058541629733668017965702805121118`. Copy the decimal string when comparing results. Lower is better.
+Start from [the latest promoted source](https://github.com/Layr-Labs/evm.fast/tree/e7a11378b835e5461dd345a9a9bf4fe5e60333bc). All 109 outcomes match the previous edition. The [priority order](../overview/02-todays-priorities.md) now depends on the assumed competition level. The best exact value is still `23058541629733668017965702805121118`. Copy the decimal string when comparing results. Lower is better.
 
 ### Check the last three promotions
 
@@ -25,7 +25,15 @@ The last row is the later failure. The table gives promotion times, which can be
 
 The 109 historical outcomes comprise 37 accepted, 4 rejected, 61 failed and 7 cancelled. Eight entries were created in the last seven days. Acceptance among judged runs was 37/102, or 36.3%. For the 39 runs with both creation and published score times the median interval was 13.486 hours. The other 70 supply no such interval. The median cannot predict a particular job’s wait.
 
+### Claim precision in edition 006
+
+The [006 priority data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-006/data/priorities.json) report Lean’s largest historical claim from the rounded number `6.04497385965135e117`. On the same 109 submission IDs, the latest listing also supplies more precise text for that claim by fkiene, [7a75b0ec](https://api.yukon.org/api/submissions/7a75b0ec-d324-4d4f-8c9e-55a923693dbe). Its first 14 digits agree with the earlier expansion. Compare `ranked[0].signals.score_encoding.claimed_score_max` in the [007 data](../data/priorities.json) with the 118-digit `claimedScoreExact` on that submission.
+
+The earlier capture did not retain the exact companion field, so it cannot establish when the extra digits became available. The claim correction changes neither the official best nor the ranking. To compare official results use `officialScoreExact`.
+
+Across every outcome, 24 Lean records contain a historical claim. All 21 with companion text agree with the number when the text is converted to binary64 and formatted to 15 significant digits. Compare those claims as decimal strings by integer value, retaining the reported precision of the three numeric-only entries. None of the latter is close to the maximum. Both tracks had new claims disabled at capture.
+
 ### Evidence and limits
 
 - `eigenlabs/evm-fast/lean` · `6233fccb-45f5-4d4f-a089-fa870a631b7e` · [Public submissions](https://api.yukon.org/api/benchmarks/6233fccb-45f5-4d4f-a089-fa870a631b7e/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast/tree/e7a11378b835e5461dd345a9a9bf4fe5e60333bc)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-25T04:46:24.925149+00:00`. Zero is a display default. Check the latest listing before using compute.
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-25T15:07:42.258348+00:00`. Zero is a display default. Check the latest listing before using compute.

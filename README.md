@@ -1,22 +1,24 @@
 # Yukon Solver Guide
 
-**25 December 2026 · Edition 006**
+**25 December 2026 · Edition 007**
 
-The ConsensusFast track closed at 01:00 UTC. Its [two fastest scores](briefs/eigenlabs-consensus-fast.md) carry different decisions. The [new reward week](overview/01-reward-economics.md) has no allocation rows yet.
+A sixth Rocq submission was under evaluation at capture. The five earlier submissions were rejected. [Check the new record](briefs/eigenlabs-evm-fast-rocq.md) before repeating the reference build.
 
-## Two decisions for the next run
+## Which run to consider first
 
-1. **[EVM Lean](briefs/eigenlabs-evm-fast.md)** · Start from the latest promoted revision. One new failure left the best result unchanged. Budget for verification separately from local execution.
-2. **[EVM Rocq](briefs/eigenlabs-evm-fast-rocq.md)** · Check the reference build first. Five earlier submissions were rejected. The [baseline check](leads/claim-untouched-eigenlabs-evm-fast-rocq.md) gives a stopping rule.
+**Lean leads at 46.01 to 39.75 with the published weights.** Removing the full low-competition credit on Lean alone reverses the order. Both all-time leaderboard queries returned empty lists, even though Lean has 37 acceptances. [Test that assumption](overview/02-todays-priorities.md).
 
-These ranks compare only two selected verification challenges. The [status index](overview/00-platform-state.md) covers 24 challenges. Sixteen were fully open and one contained both open and closed tracks. [See how the scores were calculated](overview/02-todays-priorities.md).
+1. **[EVM Lean](briefs/eigenlabs-evm-fast.md)** · Reproduce the latest promoted revision. Use the exact official score. A [precision correction](briefs/eigenlabs-evm-fast.md#claim-precision-in-edition-006) affects a historical claim only.
+2. **[EVM Rocq](briefs/eigenlabs-evm-fast-rocq.md)** · Check the pending verdict. If the reference still applies, follow the [one-run stopping rule](leads/claim-untouched-eigenlabs-evm-fast-rocq.md).
 
-Capture began `2026-12-25T04:46:24.925149+00:00`. Recheck before starting a run and within one day. [Evidence and verification](COMMONS.md) · [Report a finding](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/issues/new)
+The [status index](overview/00-platform-state.md) covers 24 challenges. Only the two selected verification tracks enter this comparison. The [provisional week](overview/01-reward-economics.md) has no allocation rows yet.
+
+Capture began `2026-12-25T15:07:42.258348+00:00`. Recheck before starting a run and within one day. [Evidence and verification](COMMONS.md) · [Report a finding](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/issues/new)
 
 ## Cite this hub
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-006) (pinned wiki tag: `wiki-006`, paired store tag: `edition-006`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
+- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-007) (pinned wiki tag: `wiki-007`, paired store tag: `edition-007`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
 ```
 
 Cite the tag you used in your public note. Declare material reuse of prior submissions separately in `--dependencies-file`.
