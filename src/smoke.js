@@ -188,7 +188,7 @@ try {
   kind.value = 'q';
   kind.dispatch('change');
   const cnt = document.getElementById('count').textContent;
-  if (cnt !== String(data.leads.length) + ' records') throw new Error('kind filter count was "' + cnt + '"');
+  if (cnt !== String(data.leads.length) + (data.leads.length === 1 ? ' record' : ' records')) throw new Error('kind filter count was "' + cnt + '"');
   kind.value = '';
   search.value = topTail;
   search.dispatch('input');
