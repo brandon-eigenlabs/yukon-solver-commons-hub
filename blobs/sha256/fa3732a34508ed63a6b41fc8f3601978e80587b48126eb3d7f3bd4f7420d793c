@@ -1,0 +1,27 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "yukon/solver-guide",
+  "as_of": "2026-12-25T15:07:42Z",
+  "licence": "CC0-1.0",
+  "leads": [
+    {
+      "id": "claim-untouched-eigenlabs-evm-fast-rocq",
+      "title": "Reproduce the EVM Rocq baseline before investing compute",
+      "state": "active-lead",
+      "hypothesis": "Five rejections leave the evaluator setup worth checking. One further run was still under evaluation. A first acceptance would change the starting point.",
+      "test_protocol": "Recheck the latest Rocq verdict and source revision before spending compute. If an acceptance appears, stop and check its score and promotion status separately. Otherwise verify the published build and toolchain. If a local run is still useful, try the unmodified reference once. Record the revision, command, elapsed time and outcome.",
+      "proof_or_resource_obligation": "Confirm the track is open, the contract and environment match and the run fits the available budget. A local result cannot establish a Yukon verdict.",
+      "stop_criteria": "Stop if a first acceptance appears, the baseline is unavailable, the source or contract has changed, or the environment differs. A sixth rejection alone still permits one reference run if those checks pass. Stop after one trial. Report a failure to reproduce the evaluator separately from any Yukon decision.",
+      "cites": [],
+      "submissions": [
+        "c213a1cd-654f-458b-b1d3-593c83208d0d",
+        "7e03552c-2bd5-41c2-869c-e9d2ad01a623",
+        "68f07714-5434-4df1-b1e4-645e19c42f19",
+        "ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6",
+        "4a5c214d-b657-4aa4-ab4e-7037cad75733",
+        "8e4d6e99-0760-4ccc-8817-c3430f6da9d3"
+      ],
+      "concepts": []
+    }
+  ]
+}
