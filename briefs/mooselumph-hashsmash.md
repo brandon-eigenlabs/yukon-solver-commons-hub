@@ -1,13 +1,11 @@
 ---
 id: brief-mooselumph-hashsmash
-title: "mooselumph/hashsmash"
+title: "Brief for mooselumph/hashsmash"
 role: report
 ---
 
-# mooselumph/hashsmash
+# Brief for mooselumph/hashsmash
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-Open at capture. Five tracks were open and three were closed. This entry records status only.
-
-`2026-12-24T16:01:47.135683+00:00` · [Platform status index](../overview/00-platform-state.md)
+**Mixed at capture · status only.** See the [index and coverage rules](../overview/00-platform-state.md). The Guide collected no submission sample or priority for this challenge.

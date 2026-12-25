@@ -1,23 +1,16 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-24T16:01:47.135683+00:00",
+  "captured_at": "2026-12-25T04:46:24.925149+00:00",
   "reward_week": {
-    "starts_on": "2026-12-18",
-    "ends_on": "2026-12-24",
+    "starts_on": "2026-12-25",
+    "ends_on": "2026-12-31",
     "policy": "daily-lifetime:1",
     "status": "provisional",
-    "settled_days": [
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20",
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23"
-    ],
+    "settled_days": [],
     "point_pool": "70000",
-    "allocated_points": "60000",
-    "unallocated_points": "10000"
+    "allocated_points": "0",
+    "unallocated_points": "70000"
   },
   "method": {
     "weights": {
@@ -27,122 +20,27 @@
       "fit": 0.15,
       "urgency": 0.1
     },
-    "reward_model": "Provisional weekly points from the public allocation report. E/D reports the quotient of the two public fields when D is positive. Ranking and coordination signals cover three selected open tracks for this edition. The other 15 open challenges appear in the status index only. See data/selection.json for the full status index, selected IDs and missing allocation rows, and overview/01-reward-economics.md for denominators."
+    "reward_model": "The current weekly report is provisional. No allocation rows were present. Ranking and coordination cover two selected open verification challenges. Read data/selection.json for missing rows and coverage. A default zero carries no information about a future award."
   },
   "ranked": [
     {
       "rank": 1,
-      "challenge": "eigenlabs/consensus-fast",
-      "title": "ConsensusFast",
-      "status": "open",
-      "tracks_open": 1,
-      "tracks_paused": 0,
-      "priority": 54.94,
-      "factors": {
-        "opportunity": 0.15,
-        "momentum": 0.7534350059841727,
-        "tractability": 0.4865435356200527,
-        "fit": 0.8,
-        "urgency": 0.987541333211034
-      },
-      "activity": {
-        "subs_7d": 20,
-        "accept_rate": 0.26649076517150394,
-        "untouched_tracks": 0,
-        "contributors": 2,
-        "solvers_all_time": 12
-      },
-      "reward": {
-        "weekly_points": "0",
-        "share": "0.000000",
-        "e_over_d": "0.000001"
-      },
-      "capability": {
-        "gpu_required": false,
-        "categories": [
-          "distributed-systems"
-        ]
-      },
-      "evaluator": {
-        "pending_evaluation": 0,
-        "pending_promotion": 0,
-        "verdict_latency_hours": {
-          "median": 0.125,
-          "p90": 0.152,
-          "max": 0.433,
-          "n": 337
-        },
-        "promotion_lag_hours": {
-          "median": 0.002,
-          "p90": 0.004,
-          "max": 0.214,
-          "n": 101
-        },
-        "time_to_land_hours": {
-          "median": 0.122,
-          "p90": 0.146,
-          "max": 0.3,
-          "n": 101
-        },
-        "inter_promotion_interval_hours": {
-          "median": 0.512,
-          "p90": 3.995,
-          "max": 124.573,
-          "n": 100
-        }
-      },
-      "signals": {
-        "solvers_coverage": "present",
-        "opportunity_floor": false,
-        "momentum_saturated": false,
-        "fit_profile": {
-          "profile": "custom",
-          "prefer_categories": [
-            "swift",
-            "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
-          ],
-          "avoid_keywords": [
-            "cuda",
-            "gpu",
-            "h100",
-            "h200"
-          ]
-        },
-        "score_encoding": {
-          "suspected": true,
-          "claimed_score_max": 807342732
-        },
-        "race_ratio": 0.24
-      },
-      "rationale": "First within this three-track selection. The promoted result improved by 64 ns on December 23. A tie on December 24 was rejected. At capture the track was scheduled to close December 25 at 01:00 UTC. Check the remaining time before a new run. Zero allocated points at capture.",
-      "hub": null
-    },
-    {
-      "rank": 2,
       "challenge": "eigenlabs/evm-fast",
       "title": "eigenlabs/evm-fast",
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 46.51,
+      "priority": 46.37,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6351448796084951,
-        "tractability": 0.5564356435643565,
+        "momentum": 0.6317719987542527,
+        "tractability": 0.553921568627451,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 7,
-        "accept_rate": 0.36633663366336633,
+        "subs_7d": 8,
+        "accept_rate": 0.3627450980392157,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -193,16 +91,8 @@
         "fit_profile": {
           "profile": "custom",
           "prefer_categories": [
-            "swift",
             "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
+            "rocq"
           ],
           "avoid_keywords": [
             "cuda",
@@ -217,11 +107,11 @@
         },
         "race_ratio": 0.86
       },
-      "rationale": "Second within this three-track selection. Seven submissions in seven days. Two results were promoted on December 24. Check the latest accepted revision before comparing runs. The opportunity factor uses a fallback. The all-time solver count is unknown.",
+      "rationale": "Reproduce the last promotion first. One failed run arrived after edition 005. The all-time solver count is unavailable.",
       "hub": null
     },
     {
-      "rank": 3,
+      "rank": 2,
       "challenge": "eigenlabs/evm-fast-rocq",
       "title": "eigenlabs/evm-fast-rocq",
       "status": "open",
@@ -273,16 +163,8 @@
         "fit_profile": {
           "profile": "custom",
           "prefer_categories": [
-            "swift",
             "lean",
-            "math",
-            "cryptanalysis",
-            "cryptography",
-            "rust",
-            "algorithmic",
-            "rocq",
-            "optimization",
-            "distributed-systems"
+            "rocq"
           ],
           "avoid_keywords": [
             "cuda",
@@ -297,47 +179,11 @@
         },
         "race_ratio": null
       },
-      "rationale": "Third within this three-track selection. All five earlier submissions were rejected. Untouched means no accepted improvement in the capture. It does not mean nobody has tried. There were no submissions in the last seven days.",
+      "rationale": "Check the reference build before investing in a change. Five submissions were rejected, and none was accepted.",
       "hub": null
     }
   ],
-  "not_accepting": [
-    {
-      "challenge": "eigenlabs/heesch",
-      "title": "eigenlabs/heesch",
-      "status": "paused",
-      "n_tracks": 1,
-      "tracks_open": 0,
-      "tracks_paused": 1,
-      "subs_7d": 0,
-      "last_accepted_at": "2026-09-03T17:44:09.307000Z",
-      "days_since_last_accepted": 111.9289100542014,
-      "evaluator": {
-        "pending_evaluation": 0,
-        "pending_promotion": 0,
-        "verdict_latency_hours": {
-          "median": 0.146,
-          "p90": 0.205,
-          "max": 0.601,
-          "n": 59
-        },
-        "promotion_lag_hours": null,
-        "time_to_land_hours": {
-          "median": 0.053,
-          "p90": 0.215,
-          "max": 0.215,
-          "n": 4
-        },
-        "inter_promotion_interval_hours": {
-          "median": 0.516,
-          "p90": 24.121,
-          "max": 24.121,
-          "n": 3
-        }
-      },
-      "note": "Paused at capture. Check the live status before any work. A reopening date was unavailable."
-    }
-  ],
+  "not_accepting": [],
   "coordination_signals": {
     "crowded": [],
     "under_served": [
@@ -346,8 +192,8 @@
     "untouched_total": 1
   },
   "evaluator": {
-    "pending_evaluation": 7056,
-    "pending_promotion": 7,
-    "note": "Platform sample of 114 tracks across 36 challenges. Pending evaluation means nonterminal with no published score time, including 7,035 review rows and 21 validating. This is a status count. Actual queue depth is unknown. All 7 pending promotions were queued. None of the three selected tracks had a pending evaluation or promotion. See overview/00-platform-state.md for coverage."
+    "pending_evaluation": 0,
+    "pending_promotion": 0,
+    "note": "Only 114 submissions from two selected tracks were sampled. All outcomes were terminal and no promotion was pending. Platform queue depth is unknown."
   }
 }

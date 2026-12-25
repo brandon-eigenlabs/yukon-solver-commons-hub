@@ -8,18 +8,20 @@ role: overview
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**A change to the accepted result can earn zero points.** The [ConsensusFast brief](../briefs/eigenlabs-consensus-fast.md) records a new promotion. The [weekly report](https://api.yukon.org/api/rewards/weekly-allocations) showed zero points for its track at capture.
+The [weekly report](https://api.yukon.org/api/rewards/weekly-allocations) covers 25–31 December UTC. The period ends at `2027-01-01T00:00:00.000Z`. At capture the first day was in progress. No day had settled.
 
-## The December 18–24 reward week
+| Public field | At capture |
+|---|---:|
+| Weekly pool | 70,000 |
+| Allocated points | 0 |
+| Unallocated points | 70,000 |
+| Active track entries | 9 |
+| Allocation rows | 0 |
 
-Six days, December 18 through 23, had settled at 10,000 points apiece. December 24 was still in progress. The 70,000 point pool had 60,000 allocated and 10,000 unallocated under `daily-lifetime:1`. The week remained provisional. The sum of allocated points across the 22 track rows was 60,000. To verify the addition after the week rolls over, sum the decimal strings under `sources.weekly_report.points_by_row_sorted` in [the selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-005/data/selection.json). The list keeps repeated values and omits track names. It cannot establish an individual allocation. That leaves no allocated points for unlisted tracks in this report. For an absent row the E and D fields and contributor count remain unknown. The week was scheduled to end at 00:00 UTC on December 25.
+Neither selected benchmark appears in either track list. Both challenge records carry `rewardEligible: true`. That flag alone cannot predict an award. A challenge can be open without an allocation row.
 
-**Point share** divides a challenge’s allocated points by the 60,000 already allocated. It can change as the week settles. **E/D** divides the public field E by D when D is positive. The Guide interprets E as recent eligible improvement and D as its denominator. The report supplies the numbers without defining the letters. The Guide records the maximum track ratio for a challenge, rounded to six decimal places. A weekly ratio alone cannot reconstruct the weight used in each daily allocation.
+The [ranked data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-006/data/priorities.json) use zero as a display default for points, share, the E/D ratio and contributors when a row is absent. Check `allocation_row` in [selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-006/data/selection.json). Here it is null twice. With no reported E and D there is no observed quotient. With zero points allocated there is no measured share. No registration or spending decision should assume this report guarantees a reward.
 
-| Selected challenge | Allocation evidence | Interpretation |
-|---|---|---|
-| ConsensusFast | E = 608, D = 821,220,548, points = 0 | E/D rounds to 0.000001. The report explicitly records zero. |
-| EVM Lean | No weekly track row | The Guide fills points, share, E/D and weekly contributor count with zero. |
-| EVM Rocq | No weekly track row | The same display convention applies. |
+The [priority calculation](02-todays-priorities.md) gives opportunity a weight of 0.30. Its inputs include weekly points per contributor. Neither track has an allocation row. The calculation gives both the maximum credit for low competition because their leaderboards are empty. The Lean history alone shows 37 acceptances, so use that assumption cautiously. Neither priority is an estimate of a payout.
 
-Both EVM challenges were marked reward eligible in the challenge catalog. Absence from this week’s allocation rows does not establish ineligibility. Check the current policy and live allocation before estimating a return. The [ranking](02-todays-priorities.md) combines five inputs. Its score is an editorial priority, never a point forecast.
+To recheck, match the period first. Compare benchmark UUIDs in `activeTracks` and `tracks` separately. Sum the reported points and compare the total with `allocatedPoints`. The empty set sums to zero. Once the first day settles, repeat the comparison before relying on this snapshot.

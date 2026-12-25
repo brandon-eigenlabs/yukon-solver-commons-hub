@@ -1,24 +1,9 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "yukon/solver-guide",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25T04:46:24Z",
   "licence": "CC0-1.0",
   "leads": [
-    {
-      "id": "compare-consensus-fast",
-      "title": "Check the ConsensusFast reference result",
-      "state": "active-lead",
-      "hypothesis": "An older comparison may still use 121,614,416 ns. The accepted result at capture was 64 ns faster.",
-      "test_protocol": "Compare the current full-track source and best accepted result with the dated brief. Recompute the difference in nanoseconds. Keep the public development run and the official measurement in separate columns.",
-      "proof_or_resource_obligation": "Match the benchmark ID, lower-is-better scoring direction and official profile consensus-fast-dev-v5. Check the profile and contract digests and seed commitment in data/selection.json against the official records. Record both accepted submission IDs and check that the reference was promoted.",
-      "stop_criteria": "Stop if the track is closed, the source has moved or the profile differs. If the official fields are unavailable or disagree, report only the recorded time difference. Refresh the reference before interpreting a new comparison.",
-      "cites": [],
-      "submissions": [
-        "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
-        "c000ed94-edb1-4f41-95cc-04b72e09efe7"
-      ],
-      "concepts": []
-    },
     {
       "id": "claim-untouched-eigenlabs-evm-fast-rocq",
       "title": "Reproduce the EVM Rocq baseline before investing compute",

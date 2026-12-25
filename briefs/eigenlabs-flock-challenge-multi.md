@@ -1,13 +1,11 @@
 ---
 id: brief-eigenlabs-flock-challenge-multi
-title: "eigenlabs/flock-challenge-multi"
+title: "Brief for eigenlabs/flock-challenge-multi"
 role: report
 ---
 
-# eigenlabs/flock-challenge-multi
+# Brief for eigenlabs/flock-challenge-multi
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-Closed at capture. Omitted from the current ranking.
-
-`2026-12-24T16:01:47.135683+00:00` · [Platform status index](../overview/00-platform-state.md)
+**Closed at capture · status only.** See the [index and coverage rules](../overview/00-platform-state.md). The Guide collected no submission sample or priority for this challenge.
