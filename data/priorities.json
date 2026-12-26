@@ -1,16 +1,18 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-25T15:07:42.258348+00:00",
+  "captured_at": "2026-12-26T01:59:53.169777+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
     "policy": "daily-lifetime:1",
     "status": "provisional",
-    "settled_days": [],
+    "settled_days": [
+      "2026-12-25"
+    ],
     "point_pool": "70000",
-    "allocated_points": "0",
-    "unallocated_points": "70000"
+    "allocated_points": "10000",
+    "unallocated_points": "60000"
   },
   "method": {
     "weights": {
@@ -20,8 +22,8 @@
       "fit": 0.15,
       "urgency": 0.1
     },
-    "reward_model": "The current weekly report is provisional. No allocation rows were present. Ranking and coordination cover two selected open verification challenges. Read data/selection.json for missing rows and coverage. A default zero carries no information about a future award.",
-    "competition_input": "Coverage is limited to the two ranked tracks in data/selection.json. Compute 0.25 × (1 − min(leaderboard rows / 30, 1)) from the returned row count. Both lists were empty. The all-time solver count on Lean is unknown despite this input. In the published activity field null marks unknown. Zero on Rocq means no leaderboard entries and no acceptance, even though people submitted.",
+    "reward_model": "The provisional weekly report includes one settled day and 21 rows. Neither selected track appears in those rows or in the nine active tracks. Use the selection data to distinguish absent rows from the 18 reported zeros. Ranking and coordination cover two open verification challenges.",
+    "competition_input": "Compute 0.25 × (1 − min(leaderboard rows / 30, 1)) using the all-time rewards leaderboard size. Both lists returned zero rows despite accepted results on both tracks. The activity field records the number of solvers as unknown. Test the assumption in the priorities overview.",
     "claim_precision": "For each track compare historical claims over all outcomes. For this sample use the decimal text in claimedScoreExact when its binary64 value rounded to 15 significant digits matches claimedScore. Otherwise a number without companion text supplies only its reported precision. Claims have no weight in priority."
   },
   "ranked": [
@@ -32,16 +34,16 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 46.01,
+      "priority": 45.26,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6172963952028798,
+        "momentum": 0.587439195618906,
         "tractability": 0.553921568627451,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 8,
+        "subs_7d": 7,
         "accept_rate": 0.3627450980392157,
         "untouched_tracks": 0,
         "contributors": 0,
@@ -109,7 +111,7 @@
         },
         "race_ratio": 0.86
       },
-      "rationale": "Reproduce the latest Lean promotion. An empty leaderboard makes the ranking sensitive to missing competition data. With no low-competition credit on Lean alone its priority falls to 38.51.",
+      "rationale": "Lean has 37 acceptances. Recheck the latest promotion. Holding Rocq at zero leaderboard rows, 23 Lean rows would reverse the order at capture.",
       "hub": null
     },
     {
@@ -119,20 +121,20 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 39.75,
+      "priority": 39.55,
       "factors": {
-        "opportunity": 0.65,
-        "momentum": 0.09011428993421278,
-        "tractability": 0.3,
+        "opportunity": 0.25,
+        "momentum": 0.4687188153371074,
+        "tractability": 0.41666666666666663,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
         "subs_7d": 1,
-        "accept_rate": 0.0,
-        "untouched_tracks": 1,
+        "accept_rate": 0.16666666666666666,
+        "untouched_tracks": 0,
         "contributors": 0,
-        "solvers_all_time": 0
+        "solvers_all_time": null
       },
       "reward": {
         "weekly_points": "0",
@@ -146,21 +148,31 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 1,
+        "pending_evaluation": 0,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 1.949,
-          "p90": 2.119,
-          "max": 2.119,
-          "n": 3
+          "median": 2.034,
+          "p90": 10.278,
+          "max": 10.278,
+          "n": 4
         },
-        "promotion_lag_hours": null,
-        "time_to_land_hours": null,
+        "promotion_lag_hours": {
+          "median": 0.003,
+          "p90": 0.003,
+          "max": 0.003,
+          "n": 1
+        },
+        "time_to_land_hours": {
+          "median": 10.281,
+          "p90": 10.281,
+          "max": 10.281,
+          "n": 1
+        },
         "inter_promotion_interval_hours": null
       },
       "signals": {
-        "solvers_coverage": "none_yet",
-        "opportunity_floor": false,
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
         "momentum_saturated": false,
         "fit_profile": {
           "profile": "custom",
@@ -181,21 +193,19 @@
         },
         "race_ratio": null
       },
-      "rationale": "Check the new pending record before repeating the reference build. All five earlier submissions were rejected. No public acceptance was recorded.",
+      "rationale": "The first accepted Rocq result retired the untouched baseline exercise. Compare the reported score and promoted source before scheduling a local reproduction. A single completed promotion gives no estimate of repeatability.",
       "hub": null
     }
   ],
   "not_accepting": [],
   "coordination_signals": {
     "crowded": [],
-    "under_served": [
-      "eigenlabs/evm-fast-rocq"
-    ],
-    "untouched_total": 1
+    "under_served": [],
+    "untouched_total": 0
   },
   "evaluator": {
-    "pending_evaluation": 1,
+    "pending_evaluation": 0,
     "pending_promotion": 0,
-    "note": "115 records on two selected tracks. One Rocq evaluation was pending and no promotion was pending. Verdict timing uses only published score timestamps. This sample cannot establish the platform queue."
+    "note": "115 records on two selected tracks. No evaluations or promotions were pending. Verdict timing uses only published score timestamps. This sample cannot establish the platform queue."
   }
 }

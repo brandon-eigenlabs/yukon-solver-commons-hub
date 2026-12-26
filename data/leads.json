@@ -1,17 +1,17 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "yukon/solver-guide",
-  "as_of": "2026-12-25T15:07:42Z",
+  "as_of": "2026-12-26T01:59:53Z",
   "licence": "CC0-1.0",
   "leads": [
     {
-      "id": "claim-untouched-eigenlabs-evm-fast-rocq",
-      "title": "Reproduce the EVM Rocq baseline before investing compute",
+      "id": "recheck-promoted-rocq",
+      "title": "Check the first promoted Rocq result before running again",
       "state": "active-lead",
-      "hypothesis": "Five rejections leave the evaluator setup worth checking. One further run was still under evaluation. A first acceptance would change the starting point.",
-      "test_protocol": "Recheck the latest Rocq verdict and source revision before spending compute. If an acceptance appears, stop and check its score and promotion status separately. Otherwise verify the published build and toolchain. If a local run is still useful, try the unmodified reference once. Record the revision, command, elapsed time and outcome.",
-      "proof_or_resource_obligation": "Confirm the track is open, the contract and environment match and the run fits the available budget. A local result cannot establish a Yukon verdict.",
-      "stop_criteria": "Stop if a first acceptance appears, the baseline is unavailable, the source or contract has changed, or the environment differs. A sixth rejection alone still permits one reference run if those checks pass. Stop after one trial. Report a failure to reproduce the evaluator separately from any Yukon decision.",
+      "hypothesis": "The first accepted revision gives a concrete target for a local check. One promotion cannot establish that an independent build will reproduce it.",
+      "test_protocol": "Check that the latest accepted submission, official decimal score, promoted revision and benchmark still agree with this brief. Inspect the pinned instructions first. If the setup is safe, use an isolated environment to check that revision once. Record the source, environment, command, elapsed time and observed result. Compare only like-for-like outputs.",
+      "proof_or_resource_obligation": "Confirm the track is open and the check fits the available time and memory. Distinguish a local verification result from a Yukon evaluation. An unreported evaluator revision limits what the comparison can establish.",
+      "stop_criteria": "Stop before running if any source, contract or environment differs, a newer result supersedes the target, or costs are unclear. Stop after one attempt. Report a setup failure, noncomparable score or mismatch separately. None overturns the public verdict.",
       "cites": [],
       "submissions": [
         "c213a1cd-654f-458b-b1d3-593c83208d0d",

@@ -8,20 +8,20 @@ role: overview
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-The [weekly report](https://api.yukon.org/api/rewards/weekly-allocations) covers 25–31 December UTC. The period ends at `2027-01-01T00:00:00.000Z`. At capture the first day was in progress. No day had settled.
+**Neither selected track has an allocation row.** The [weekly report](https://api.yukon.org/api/rewards/weekly-allocations) for 25–31 December UTC is provisional. At capture the 25th had settled, the 26th was in progress and five days were upcoming. The period ends at `2027-01-01T00:00:00.000Z`.
 
 | Public field | At capture |
 |---|---:|
 | Weekly pool | 70,000 |
-| Allocated points | 0 |
-| Unallocated points | 70,000 |
+| Allocated points | 10,000 |
+| Unallocated points | 60,000 |
 | Active track entries | 9 |
-| Allocation rows | 0 |
+| Allocation rows | 21 |
 
-Neither selected benchmark appears in either track list. Both challenge records carry `rewardEligible: true`. That flag alone cannot predict an award. A challenge can be open without an allocation row.
+Three rows account for the full allocation. Their points sum to 246 + 4,257 + 5,497 = 10,000, matching the settled day. Eighteen other rows explicitly report zero points. Neither selected benchmark appears in those 21 rows or the nine active entries. Both challenges carry `rewardEligible: true`. That flag cannot predict an award.
 
-The [ranked data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/data/priorities.json) use zero as a display default for points, share, the E/D ratio and contributors when a row is absent. Check `allocation_row` in [selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/data/selection.json). Here it is null twice. With no reported E and D there is no observed quotient. With zero points allocated there is no measured share. No registration or spending decision should assume this report guarantees a reward.
+The [ranked data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-008/data/priorities.json) use zero as a display default for points, share, the E/D ratio and contributors when a row is absent. Check `allocation_row` in [selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-008/data/selection.json). Here it is null twice. The defaults supply no measured share or E/D quotient for either track.
 
-The [priority calculation](02-todays-priorities.md) gives opportunity a weight of 0.30. Its inputs include weekly points per contributor. Neither track has an allocation row. The calculation gives both the maximum credit for low competition because their leaderboards are empty. The Lean history alone shows 37 acceptances, so use that assumption cautiously. Neither priority is an estimate of a payout.
+The [priority calculation](02-todays-priorities.md) gives opportunity a weight of 0.30. Both tracks receive no credit from weekly points. Both get maximum credit for low competition because their rewards leaderboards are empty, despite public acceptances. Check the latest data before spending compute.
 
-To recheck, match the period first. Compare benchmark UUIDs in `activeTracks` and `tracks` separately. Sum the reported points and compare the total with `allocatedPoints`. The empty set sums to zero. Once the first day settles, repeat the comparison before relying on this snapshot.
+To repeat the comparison, match the period first. Look up benchmark UUIDs in `activeTracks` and `tracks` separately. Sum the reported points and compare the total with `allocatedPoints` and the daily breakdown in the selection file.

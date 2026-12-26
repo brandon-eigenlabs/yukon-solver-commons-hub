@@ -1,14 +1,15 @@
 {
   "format_version": 1,
   "scope": "selected open challenges",
-  "edition": "edition-007",
-  "captured_at": "2026-12-25T15:07:42.258348+00:00",
+  "edition": "edition-008",
+  "captured_at": "2026-12-26T01:59:53.169777+00:00",
   "licence": "CC0-1.0",
   "shelf_life_days": 1,
   "challenge_status": {
     "Holindauer/curvesmash": "open",
     "Holindauer/labinius-fast": "closed",
     "brandon-eigenlabs/arena-fortress-s0": "closed",
+    "davidtai/mlxfast-gemma4-26b-a4b": "closed",
     "eigenlabs/commit-golf": "open",
     "eigenlabs/consensus-fast": "closed",
     "eigenlabs/doubly-efficient-pir": "open",
@@ -17,6 +18,7 @@
     "eigenlabs/evm-fast": "open",
     "eigenlabs/evm-fast-rocq": "open",
     "eigenlabs/flock-challenge-multi": "closed",
+    "eigenlabs/heesch": "paused",
     "eigenlabs/hermite-svp-pareto": "open",
     "eigenlabs/quantum-safe-bitcoin-challenge": "closed",
     "eigenlabs/recursion-fast": "open",
@@ -25,13 +27,22 @@
     "eigenlabs/sig-golf": "closed",
     "eigenlabs/tpow-gpu-pow": "open",
     "gpsanant/ecdsafail-challenge": "open",
+    "layr-labs/ec-rank": "closed",
     "mooselumph/circuitbreaker": "open",
     "mooselumph/dcp": "open",
     "mooselumph/hashsmash": "mixed",
     "mooselumph/hashsmash-pareto": "open",
+    "openfrontiercs/job-shop-scheduling": "closed",
+    "openfrontiercs/number-loop-construction": "closed",
+    "openfrontiercs/pack-the-polyominoes": "closed",
+    "openfrontiercs/rectangle-free-grid": "closed",
+    "openfrontiercs/rectangle-knapsack": "closed",
+    "openfrontiercs/sphere-packing": "closed",
+    "openfrontiercs/traveling-santa": "closed",
+    "openfrontiercs/worldmap": "closed",
     "proximity-prize/proximity-prize": "open"
   },
-  "platform_challenges": 24,
+  "platform_challenges": 35,
   "open_challenges": 16,
   "ranking_is_exhaustive": false,
   "ranking_and_coordination_scope": [
@@ -109,12 +120,12 @@
         "last": "2026-12-24"
       },
       "submissions_by_age_day": [
-        1,
-        2,
-        2,
         0,
         1,
+        3,
         1,
+        1,
+        0,
         1
       ],
       "promotion_lag_ms": [
@@ -238,31 +249,32 @@
       "challenge": "eigenlabs/evm-fast-rocq",
       "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928",
       "benchmark_name": "eigenlabs/evm-fast-rocq/rocq",
-      "source_ref": "fd1d3acc20516a573332e3872d4667f51494fb53",
+      "source_ref": "1d677fd189b2f0b9b5c2902911e75b2b5b218b0e",
       "claimed_score_enabled": false,
       "in_active_tracks": false,
       "allocation_row": null,
-      "lead_id": "claim-untouched-eigenlabs-evm-fast-rocq",
-      "verification_guide": "https://github.com/Layr-Labs/evm.fast-rocq/blob/fd1d3acc20516a573332e3872d4667f51494fb53/README.md#toolchain-and-build",
-      "reference_result": "https://github.com/Layr-Labs/evm.fast-rocq/blob/fd1d3acc20516a573332e3872d4667f51494fb53/docs/baseline-positive-verifier-result.json",
+      "lead_id": "recheck-promoted-rocq",
+      "verification_guide": "https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/README.md#toolchain-and-build",
+      "reference_result": "https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/docs/baseline-positive-verifier-result.json",
       "reward_eligible": true,
       "closes_at": null,
       "direction": "-",
       "baseline_score_exact": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-      "current_best_score_exact": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-      "last_accepted_created_at": null,
+      "current_best_score_exact": "29452289451911936176157109524656740437058129264775975004885093844249350141489168438119716145732925663356926662686732110681035368685096421232470143838580463424110357",
+      "last_accepted_created_at": "2026-12-25T12:40:27.483Z",
       "all_time_leaderboard_rows": 0,
       "outcomes": {
-        "accepted": 0,
+        "accepted": 1,
         "failed": 0,
         "cancelled": 0,
         "rejected": 5,
-        "validating": 1
+        "validating": 0
       },
       "time_to_published_score_ms": [
         6881066,
         7015754,
-        7627662
+        7627662,
+        37002318
       ],
       "created_dates_utc": {
         "first": "2026-11-02",
@@ -277,8 +289,12 @@
         0,
         0
       ],
-      "promotion_lag_ms": [],
-      "time_to_land_ms": [],
+      "promotion_lag_ms": [
+        9536
+      ],
+      "time_to_land_ms": [
+        37011854
+      ],
       "inter_promotion_interval_ms": []
     }
   ],
@@ -297,7 +313,7 @@
   "weekly_source": "https://api.yukon.org/api/rewards/weekly-allocations",
   "evaluator_coverage": {
     "catalog_tracks": 1110,
-    "tracks_in_index": 1075,
+    "tracks_in_index": 1086,
     "sampled_tracks": 2,
     "submission_rows": 115
   },
@@ -306,22 +322,22 @@
       "start": "2026-12-25",
       "end": "2026-12-31",
       "status": "provisional",
-      "track_rows": 0,
-      "allocated_points": "0",
+      "track_rows": 21,
+      "allocated_points": "10000",
       "pool": "70000",
       "active_tracks": 9,
       "ends_at": "2027-01-01T00:00:00.000Z",
-      "unallocated_points": "70000",
-      "row_point_sum": "0",
+      "unallocated_points": "60000",
+      "row_point_sum": "10000",
       "days": [
         {
           "date": "2026-12-25",
-          "status": "in_progress",
-          "allocated_points": "0"
+          "status": "settled",
+          "allocated_points": "10000"
         },
         {
           "date": "2026-12-26",
-          "status": "upcoming",
+          "status": "in_progress",
           "allocated_points": "0"
         },
         {
@@ -350,15 +366,48 @@
           "allocated_points": "0"
         }
       ],
-      "points_by_row_sorted": []
+      "points_by_row_sorted": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "246",
+        "4257",
+        "5497"
+      ]
     },
     "catalog": {
       "challenge_rows": 23,
-      "derived_rows": 1,
+      "derived_rows": 12,
       "derived_challenges": [
-        "gpsanant/ecdsafail-challenge"
+        "davidtai/mlxfast-gemma4-26b-a4b",
+        "eigenlabs/heesch",
+        "gpsanant/ecdsafail-challenge",
+        "layr-labs/ec-rank",
+        "openfrontiercs/job-shop-scheduling",
+        "openfrontiercs/number-loop-construction",
+        "openfrontiercs/pack-the-polyominoes",
+        "openfrontiercs/rectangle-free-grid",
+        "openfrontiercs/rectangle-knapsack",
+        "openfrontiercs/sphere-packing",
+        "openfrontiercs/traveling-santa",
+        "openfrontiercs/worldmap"
       ],
-      "unindexed_tracks": 35
+      "unindexed_tracks": 24
     }
   }
 }
