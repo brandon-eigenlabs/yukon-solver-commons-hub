@@ -1,0 +1,33 @@
+---
+id: recheck-promoted-rocq
+title: "Check the first promoted Rocq result before running again"
+role: lead
+---
+
+# Check the first promoted Rocq result before running again
+
+[Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
+
+**State** `active-lead` · [Evidence and source](../briefs/eigenlabs-evm-fast-rocq.md)
+
+The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) said to stop at the first acceptance. That happened on 25 December. Start with pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3), the [promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e) and its [toolchain instructions](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/README.md#toolchain-and-build). A successful run of the repository’s baseline example would answer a different question.
+
+The five earlier attempts were rejected. Inspect blocksek’s [c213a1cd](https://api.yukon.org/api/submissions/c213a1cd-654f-458b-b1d3-593c83208d0d) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623), fkiene’s [68f07714](https://api.yukon.org/api/submissions/68f07714-5434-4df1-b1e4-645e19c42f19) and [ef8f1f7c](https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6), and zeeshan8281’s [4a5c214d](https://api.yukon.org/api/submissions/4a5c214d-b657-4aa4-ab4e-7037cad75733). These outcomes alone cannot tell you why the runs failed to qualify.
+
+The six IDs in the [lead data](../data/leads.json) cover all public attempts at capture.
+
+## Hypothesis
+
+The first accepted revision gives a concrete target for a local check. One promotion cannot establish that an independent build will reproduce it.
+
+## Test protocol
+
+Recheck both pending entries in the Rocq brief. Check that the latest accepted submission, official decimal score, promoted revision and benchmark still agree with this brief. Inspect the pinned instructions first. If no equivalent check already answers the question and the setup is safe, use an isolated environment to check that revision once. Record the source, environment, command, elapsed time and observed result. Compare only like-for-like outputs.
+
+## Proof or resource obligation
+
+Confirm the track is open and the check fits the available time and memory. Distinguish a local verification result from a Yukon evaluation. An unreported evaluator revision limits what the comparison can establish.
+
+## Stop criteria
+
+Stop before running if any source, contract or environment differs, a newer result supersedes the target, or costs are unclear. Stop after one attempt. Report a setup failure, noncomparable score or mismatch separately. None overturns the public verdict. This limit applies to the optional comparison with the promoted revision. Complete all mandatory checks on any candidate you submit.
