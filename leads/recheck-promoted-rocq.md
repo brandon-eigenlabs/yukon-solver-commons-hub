@@ -1,24 +1,26 @@
 ---
 id: recheck-promoted-rocq
-title: "Check the first promoted Rocq result before running again"
+title: "Check the new Rocq reference before running again"
 role: lead
 ---
 
-# Check the first promoted Rocq result before running again
+# Check the new Rocq reference before running again
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
 **State** `active-lead` · [Evidence and source](../briefs/eigenlabs-evm-fast-rocq.md)
 
-The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) said to stop at the first acceptance. That happened on 25 December. Start with pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3), the [promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e) and its [toolchain instructions](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/README.md#toolchain-and-build). A successful run of the repository’s baseline example would answer a different question.
+The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). Now start from pirapira’s [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6), its [promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e) and the [toolchain instructions](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/README.md#toolchain-and-build). The newer submission [declared the earlier result](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6/attribution). Check the public graph again before assigning credit for reuse.
 
-The five earlier attempts were rejected. Inspect blocksek’s [c213a1cd](https://api.yukon.org/api/submissions/c213a1cd-654f-458b-b1d3-593c83208d0d) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623), fkiene’s [68f07714](https://api.yukon.org/api/submissions/68f07714-5434-4df1-b1e4-645e19c42f19) and [ef8f1f7c](https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6), and zeeshan8281’s [4a5c214d](https://api.yukon.org/api/submissions/4a5c214d-b657-4aa4-ab4e-7037cad75733). These outcomes alone cannot tell you why the runs failed to qualify.
+**Correction to edition 010.** Its lead called a six-ID list complete. That snapshot contained ten attempts. The list below covers all eleven at this capture, including the new filing.
 
-The six IDs in the [lead data](../data/leads.json) cover all public attempts at capture.
+The first five attempts were rejected. Inspect blocksek’s [c213a1cd](https://api.yukon.org/api/submissions/c213a1cd-654f-458b-b1d3-593c83208d0d) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623), fkiene’s [68f07714](https://api.yukon.org/api/submissions/68f07714-5434-4df1-b1e4-645e19c42f19) and [ef8f1f7c](https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6), and zeeshan8281’s [4a5c214d](https://api.yukon.org/api/submissions/4a5c214d-b657-4aa4-ab4e-7037cad75733). These outcomes alone cannot tell you why the runs failed to qualify.
+
+pirapira’s [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) was cancelled. hashsmasher420’s [ff10009f](https://api.yukon.org/api/submissions/ff10009f-0658-4c2d-a825-ec6138908455) failed without a score. hashsmasher420’s [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) and pirapira’s [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) were validating. The eleven IDs in the [lead data](../data/leads.json) cover every public Rocq attempt in this capture.
 
 ## Hypothesis
 
-The first accepted revision gives a concrete target for a local check. One promotion cannot establish that an independent build will reproduce it.
+The second accepted revision gives a new target for comparison. Both promotions came from the same submitter. A follow-on result cannot establish independent reproduction.
 
 ## Test protocol
 
