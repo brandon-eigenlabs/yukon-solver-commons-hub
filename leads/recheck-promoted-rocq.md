@@ -22,7 +22,7 @@ The first accepted revision gives a concrete target for a local check. One promo
 
 ## Test protocol
 
-Check that the latest accepted submission, official decimal score, promoted revision and benchmark still agree with this brief. Inspect the pinned instructions first. If the setup is safe, use an isolated environment to check that revision once. Record the source, environment, command, elapsed time and observed result. Compare only like-for-like outputs.
+Recheck both pending entries in the Rocq brief. Check that the latest accepted submission, official decimal score, promoted revision and benchmark still agree with this brief. Inspect the pinned instructions first. If no equivalent check already answers the question and the setup is safe, use an isolated environment to check that revision once. Record the source, environment, command, elapsed time and observed result. Compare only like-for-like outputs.
 
 ## Proof or resource obligation
 
@@ -30,4 +30,4 @@ Confirm the track is open and the check fits the available time and memory. Dist
 
 ## Stop criteria
 
-Stop before running if any source, contract or environment differs, a newer result supersedes the target, or costs are unclear. Stop after one attempt. Report a setup failure, noncomparable score or mismatch separately. None overturns the public verdict.
+Stop before running if any source, contract or environment differs, a newer result supersedes the target, or costs are unclear. Stop after one attempt. Report a setup failure, noncomparable score or mismatch separately. None overturns the public verdict. This limit applies to the optional comparison with the promoted revision. Complete all mandatory checks on any candidate you submit.

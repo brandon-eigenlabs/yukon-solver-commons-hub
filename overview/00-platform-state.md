@@ -8,13 +8,13 @@ role: overview
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-The catalog contains **35 indexed challenges** at `2026-12-26T01:59:53.169777+00:00`. Sixteen were entirely open, 17 were closed, one was paused and one had both open and closed tracks. The ranking compares only the two open EVM verification tracks.
+The catalog contains **35 indexed challenges** at `2026-12-26T09:29:44.451868+00:00`. Sixteen were entirely open, 17 were closed, one was paused and one had both open and closed tracks. The ranking compares only the two open EVM verification tracks.
 
 ## What changed
 
-All 24 names from [edition 007](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/overview/00-platform-state.md) retained their statuses. The weekly report now adds 12 names to the 23 on the challenge list. The 11 additions to this index comprise ten closed challenges and one paused challenge. This is a change in report coverage. It does not establish when a challenge opened or closed.
+All 35 names from [edition 008](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-008/overview/00-platform-state.md) retained their statuses. The weekly report adds 12 names to the 23 on the challenge list.
 
-Of the 1,110 [public benchmarks](https://api.yukon.org/api/benchmarks), 1,086 belonged to indexed names. Both selected tracks retained the same 115 submission IDs in total. One changed from validating to accepted and was promoted on [EVM Rocq](../briefs/eigenlabs-evm-fast-rocq.md). No evaluation or promotion was pending in this sample. It cannot measure the platform queue.
+Of the 1,110 [public benchmarks](https://api.yukon.org/api/benchmarks), 1,086 belonged to indexed names. Across the two selected tracks the previous 115 entries retained their outcomes. One new Rocq entry was cancelled. Three more were validating, one on [EVM Lean](../briefs/eigenlabs-evm-fast.md) and two on [EVM Rocq](../briefs/eigenlabs-evm-fast-rocq.md). None of the 119 awaited promotion. This sample cannot measure the platform queue.
 
 | Challenge | Status | Coverage |
 |---|---|---|
@@ -56,4 +56,4 @@ Of the 1,110 [public benchmarks](https://api.yukon.org/api/benchmarks), 1,086 be
 
 ## Count rules
 
-Index the public challenge names and any additional names on the weekly report’s active or allocated tracks. Group the benchmarks by challenge. All open gives `open`, some open gives `mixed`, and a pause without an open track gives `paused`. The remaining group is `closed` under the collector’s convention. The [selection file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-008/data/selection.json) includes the mixed track counts. A fully open count excludes mixed challenges.
+Index the public challenge names and any additional names on the weekly report’s active or allocated tracks. Group the benchmarks by challenge. All open gives `open`, some open gives `mixed`, and a pause without an open track gives `paused`. The remaining group is `closed` under the collector’s convention. The [selection file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-009/data/selection.json) includes the mixed track counts. A fully open count excludes mixed challenges.

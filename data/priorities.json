@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-26T01:59:53.169777+00:00",
+  "captured_at": "2026-12-26T09:29:44.451868+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
@@ -34,16 +34,16 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 45.26,
+      "priority": 45.41,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.587439195618906,
+        "momentum": 0.5930929487023225,
         "tractability": 0.553921568627451,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 7,
+        "subs_7d": 8,
         "accept_rate": 0.3627450980392157,
         "untouched_tracks": 0,
         "contributors": 0,
@@ -61,7 +61,7 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 0,
+        "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
           "median": 13.486,
@@ -111,7 +111,7 @@
         },
         "race_ratio": 0.86
       },
-      "rationale": "Lean has 37 acceptances. Recheck the latest promotion. Holding Rocq at zero leaderboard rows, 23 Lean rows would reverse the order at capture.",
+      "rationale": "Lean has 37 acceptances. Recheck the latest promotion. Holding Rocq at zero leaderboard rows, 13 Lean rows would reverse the order at capture.",
       "hub": null
     },
     {
@@ -121,16 +121,16 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 39.55,
+      "priority": 42.24,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.4687188153371074,
+        "momentum": 0.5763109376795363,
         "tractability": 0.41666666666666663,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 1,
+        "subs_7d": 4,
         "accept_rate": 0.16666666666666666,
         "untouched_tracks": 0,
         "contributors": 0,
@@ -148,7 +148,7 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 0,
+        "pending_evaluation": 2,
         "pending_promotion": 0,
         "verdict_latency_hours": {
           "median": 2.034,
@@ -193,7 +193,7 @@
         },
         "race_ratio": null
       },
-      "rationale": "The first accepted Rocq result retired the untouched baseline exercise. Compare the reported score and promoted source before scheduling a local reproduction. A single completed promotion gives no estimate of repeatability.",
+      "rationale": "One new submission was cancelled and two were validating. All three increase the seven-day activity count without establishing another accepted result. Recheck the promoted record before a run. Avoid repeating an optional local check that cannot change a submission decision.",
       "hub": null
     }
   ],
@@ -204,8 +204,8 @@
     "untouched_total": 0
   },
   "evaluator": {
-    "pending_evaluation": 0,
+    "pending_evaluation": 3,
     "pending_promotion": 0,
-    "note": "115 records on two selected tracks. No evaluations or promotions were pending. Verdict timing uses only published score timestamps. This sample cannot establish the platform queue."
+    "note": "119 records on two selected tracks. Three were validating. None awaited promotion. The score timing sample starts at Yukon creation and requires a published score timestamp. It cannot measure local verification delays."
   }
 }
