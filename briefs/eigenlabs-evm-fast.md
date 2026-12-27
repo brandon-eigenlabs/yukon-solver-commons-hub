@@ -8,11 +8,13 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 1 of 2 · priority 45.08**
+**Open · selection rank 1 of 2 · priority 46.71**
 
-Start from [the latest promoted source](https://github.com/Layr-Labs/evm.fast/tree/e7a11378b835e5461dd345a9a9bf4fe5e60333bc). All 110 outcomes are unchanged. BoltonBailey’s [97ad51db](https://api.yukon.org/api/submissions/97ad51db-11e3-46dc-9368-5f09b740df20) was validating. Its 32-digit claim is lower than the 35-digit official best, but there was no official result for that entry. Recheck its status before relying on the baseline. The [priority order](../overview/02-todays-priorities.md) depends on the assumed competition level. The best exact value is still `23058541629733668017965702805121118`. Copy the decimal string when comparing results. Lower is better.
+**Use the new reference.** Yukon promoted BoltonBailey’s [97ad51db](https://api.yukon.org/api/submissions/97ad51db-11e3-46dc-9368-5f09b740df20) on 26 December. The exact official score is `23016245089210809357404433640813`. Lower is better. Compare [the promoted revision](https://github.com/Layr-Labs/evm.fast/tree/04544edca39aaa28d297e7c800fbba39e48db5f5) before spending time on another run.
 
-### Check the last three promotions
+The [submitted K](https://github.com/Layr-Labs/evm.fast/blob/04544edca39aaa28d297e7c800fbba39e48db5f5/submission/claim.json) is `2301624508921080935740443364`. The public `claimedScoreExact` ends in `0120`. The [scoring rule](https://github.com/Layr-Labs/evm.fast/blob/04544edca39aaa28d297e7c800fbba39e48db5f5/scripts/time_score.py) places K above four digits of minutes. The measured 48,724.2 seconds round up to 813 minutes, consistent with the official suffix `0813`. Use `officialScoreExact` for the order. A reported claim cannot settle the comparison.
+
+### Check the last four promotions and the intervening failure
 
 | Run | Submitted by | Status | Promotion UTC | Exact official score |
 |---|---|---|---|---|
@@ -20,10 +22,11 @@ Start from [the latest promoted source](https://github.com/Layr-Labs/evm.fast/tr
 | [cf31a23b](https://api.yukon.org/api/submissions/cf31a23b-f854-437c-99f2-25bc6f5a73de) | BoltonBailey | accepted | 2026-12-24 07:22 | `28771260406224535687136430586200894` |
 | [de9df0ac](https://api.yukon.org/api/submissions/de9df0ac-47c8-4998-af50-b4a81029d09f) | Truemachinery | accepted | 2026-12-24 12:30 | `23058541629733668017965702805121118` |
 | [d941a642](https://api.yukon.org/api/submissions/d941a642-7018-4cef-8c67-1bb079cfa62f) | BoltonBailey | failed | — | — |
+| [97ad51db](https://api.yukon.org/api/submissions/97ad51db-11e3-46dc-9368-5f09b740df20) | BoltonBailey | accepted | 2026-12-26 21:53 | `23016245089210809357404433640813` |
 
-The last row is the later failure. The table gives promotion times, which can be many hours after creation. Recheck the promoted source before comparing a candidate. If it has changed, update the baseline. Follow the [verification instructions](https://github.com/Layr-Labs/evm.fast/blob/e7a11378b835e5461dd345a9a9bf4fe5e60333bc/README.md#how-to-participate) at the captured revision.
+The new result was created at 08:10:39.038 UTC on 26 December. Yukon published its score at 21:52:58.442 and completed promotion 5.884 seconds later. The submitted and promoted commits match. No evaluator revision was listed. The table gives promotion times, which can be many hours after creation. Recheck the promoted source before comparing a candidate. If it has changed, update the baseline. Follow the [verification instructions](https://github.com/Layr-Labs/evm.fast/blob/04544edca39aaa28d297e7c800fbba39e48db5f5/README.md#how-to-participate) at the captured revision.
 
-The 110 entries comprise 37 accepted, 4 rejected, 61 failed, 7 cancelled and one validating. Eight entries were created in the last seven days. Acceptance among judged runs was 37/102, or 36.3%. For the 39 runs with both creation and published score times the median interval was 13.486 hours. The other 71 supply no such interval. The median cannot predict a particular job’s wait.
+The 110 entries comprise 38 accepted, 4 rejected, 61 failed and 7 cancelled. Seven were filed in the last seven days. Acceptance among judged runs was 38/103, or 36.9%. For 40 runs with both creation and published score times the median interval was 13.596 hours. The other 70 supply no such interval. The median cannot predict a particular job’s wait.
 
 ### Claim precision in edition 006
 
@@ -35,5 +38,5 @@ Across every outcome, 25 Lean records contain a historical claim. All 22 with co
 
 ### Evidence and limits
 
-- `eigenlabs/evm-fast/lean` · `6233fccb-45f5-4d4f-a089-fa870a631b7e` · [Public submissions](https://api.yukon.org/api/benchmarks/6233fccb-45f5-4d4f-a089-fa870a631b7e/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast/tree/e7a11378b835e5461dd345a9a9bf4fe5e60333bc)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-26T20:00:05.885174+00:00`. Zero is a display default. Check the latest listing before using compute.
+- `eigenlabs/evm-fast/lean` · `6233fccb-45f5-4d4f-a089-fa870a631b7e` · [Public submissions](https://api.yukon.org/api/benchmarks/6233fccb-45f5-4d4f-a089-fa870a631b7e/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast/tree/04544edca39aaa28d297e7c800fbba39e48db5f5)
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-27T02:02:55.231945+00:00`. Zero is a display default. Check the latest listing before using compute.
