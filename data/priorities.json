@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-27T08:00:07.847517+00:00",
+  "captured_at": "2026-12-27T20:03:27.710790+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
@@ -35,16 +35,16 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 46.49,
+      "priority": 46.43,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6328945078775732,
+        "momentum": 0.6306151522925616,
         "tractability": 0.558252427184466,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 7,
+        "subs_7d": 8,
         "accept_rate": 0.36893203883495146,
         "untouched_tracks": 0,
         "contributors": 0,
@@ -62,7 +62,7 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 0,
+        "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
           "median": 13.596,
@@ -112,7 +112,7 @@
         },
         "race_ratio": 0.82
       },
-      "rationale": "Lean has 38 acceptances. With Rocq held at zero reported leaderboard rows, four hypothetical Lean rows would reverse the order at capture. Check the record before investing in another comparison.",
+      "rationale": "Lean leads with 38 acceptances in 103 judgments. Six hypothetical Lean leaderboard rows alone would reverse the ranking. Check the outstanding Lean verdict before acting.",
       "hub": null
     },
     {
@@ -122,17 +122,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 45.52,
+      "priority": 45.11,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6328205389315088,
-        "tractability": 0.51,
+        "momentum": 0.6317498163925168,
+        "tractability": 0.49090909090909085,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 6,
-        "accept_rate": 0.3,
+        "subs_7d": 7,
+        "accept_rate": 0.2727272727272727,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -199,7 +199,7 @@
         },
         "race_ratio": 0.65
       },
-      "rationale": "Three of ten judged submissions were accepted. The third promotion lowered the step bound despite a longer verifier run. Check the exact K before timing an alternative.",
+      "rationale": "Three of eleven judged submissions were accepted. The newest attempt failed without a score. Use the last promoted bound before comparing verifier times.",
       "hub": null
     }
   ],
@@ -210,8 +210,8 @@
     "untouched_total": 0
   },
   "evaluator": {
-    "pending_evaluation": 0,
+    "pending_evaluation": 1,
     "pending_promotion": 0,
-    "note": "121 records on two selected tracks. None awaited evaluation or promotion. Score timing starts at Yukon creation and requires a published score timestamp. It cannot measure local verification delays."
+    "note": "123 records on two selected tracks. One Lean filing awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
   }
 }

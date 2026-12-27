@@ -8,7 +8,9 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 1 of 2 · priority 46.49**
+**Open · selection rank 1 of 2 · priority 46.43**
+
+**Check the new filing first.** BoltonBailey’s [865505c5](https://api.yukon.org/api/submissions/865505c5-35f6-4d4e-8091-48d5810539fe) was validating at capture. This filing has a claim and no official score. If the verdict has arrived, check acceptance and promotion separately before changing the baseline.
 
 **Check the official reference.** Yukon promoted BoltonBailey’s [97ad51db](https://api.yukon.org/api/submissions/97ad51db-11e3-46dc-9368-5f09b740df20) on 26 December. The exact official score is `23016245089210809357404433640813`. Lower is better. Compare [the promoted revision](https://github.com/Layr-Labs/evm.fast/tree/04544edca39aaa28d297e7c800fbba39e48db5f5) before spending time on another run.
 
@@ -28,7 +30,7 @@ For credit, the [declaration](https://api.yukon.org/api/submissions/97ad51db-11e
 
 The result was created at 08:10:39.038 UTC on 26 December. Yukon published its score at 21:52:58.442 and completed promotion 5.884 seconds later. The submitted and promoted commits match. No evaluator revision was listed. The table gives promotion times, which can be many hours after creation. Recheck the promoted source before comparing a candidate. If it has changed, update the baseline. Follow the [verification instructions](https://github.com/Layr-Labs/evm.fast/blob/04544edca39aaa28d297e7c800fbba39e48db5f5/README.md#how-to-participate) at the captured revision.
 
-The 110 entries comprise 38 accepted, 4 rejected, 61 failed and 7 cancelled. Seven were filed in the last seven days. Acceptance among judged runs was 38/103, or 36.9%. For 40 runs with both creation and published score times the median interval was 13.596 hours. The other 70 supply no such interval. The median cannot predict a particular job’s wait.
+The 111 entries comprise 38 accepted, 4 rejected, 61 failed, 7 cancelled and 1 validating. Eight were filed in the last seven days. Acceptance among judged runs was 38/103, or 36.9%. For 40 runs with both creation and published score times the median interval was 13.596 hours. The other 71 supply no such interval. The median cannot predict a particular job’s wait.
 
 ### Claim precision in edition 006
 
@@ -36,9 +38,9 @@ The [006 priority data](https://github.com/brandon-eigenlabs/yukon-solver-common
 
 The earlier capture did not retain the exact companion field, so it cannot establish when the extra digits became available. The claim correction changes neither the official best nor the ranking. To compare official results use `officialScoreExact`.
 
-Across every outcome, 25 Lean records contain a historical claim. All 22 with companion text agree with the number when the text is converted to binary64 and formatted to 15 significant digits. Compare those claims as decimal strings by integer value, retaining the reported precision of the three numeric-only entries. None of the latter is close to the maximum. At capture both benchmarks reported `claimedScoreEnabled` as false. Historical claim fields, including the pending Lean entry’s claim, can still be present. A claim alone gives no verdict.
+Across every outcome, 26 Lean records contain a historical claim. All 23 with companion text agree with the number when the text is converted to binary64 and formatted to 15 significant digits. Compare those claims as decimal strings by integer value, retaining the reported precision of the three numeric-only entries. None of the latter is close to the maximum. At capture both benchmarks reported `claimedScoreEnabled` as false. Historical claim fields, including the pending Lean entry’s claim, can still be present. A claim alone gives no verdict.
 
 ### Evidence and limits
 
 - `eigenlabs/evm-fast/lean` · `6233fccb-45f5-4d4f-a089-fa870a631b7e` · [Public submissions](https://api.yukon.org/api/benchmarks/6233fccb-45f5-4d4f-a089-fa870a631b7e/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast/tree/04544edca39aaa28d297e7c800fbba39e48db5f5)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-27T08:00:07.847517+00:00`. Zero is a display default. Check the latest listing before using compute.
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-27T20:03:27.710790+00:00`. Zero is a display default. Check the latest listing before using compute.
