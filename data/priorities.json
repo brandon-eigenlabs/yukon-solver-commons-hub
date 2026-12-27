@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-27T02:02:55.231945+00:00",
+  "captured_at": "2026-12-27T08:00:07.847517+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
@@ -35,10 +35,10 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 46.71,
+      "priority": 46.49,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6419102923637243,
+        "momentum": 0.6328945078775732,
         "tractability": 0.558252427184466,
         "fit": 0.8,
         "urgency": 0.0
@@ -112,7 +112,7 @@
         },
         "race_ratio": 0.82
       },
-      "rationale": "Lean has 38 acceptances. Start from the latest promotion. Holding Rocq at zero reported leaderboard rows, ten hypothetical Lean rows would reverse the order at capture.",
+      "rationale": "Lean has 38 acceptances. With Rocq held at zero reported leaderboard rows, four hypothetical Lean rows would reverse the order at capture. Check the record before investing in another comparison.",
       "hub": null
     },
     {
@@ -122,17 +122,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 44.26,
+      "priority": 45.52,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6261338230967618,
-        "tractability": 0.4555555555555555,
+        "momentum": 0.6328205389315088,
+        "tractability": 0.51,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
         "subs_7d": 6,
-        "accept_rate": 0.2222222222222222,
+        "accept_rate": 0.3,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -149,31 +149,31 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 1,
+        "pending_evaluation": 0,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 2.119,
-          "p90": 10.278,
-          "max": 10.278,
-          "n": 5
+          "median": 6.175,
+          "p90": 11.359,
+          "max": 11.359,
+          "n": 6
         },
         "promotion_lag_hours": {
           "median": 0.003,
           "p90": 0.003,
           "max": 0.003,
-          "n": 2
+          "n": 3
         },
         "time_to_land_hours": {
-          "median": 10.258,
-          "p90": 10.281,
-          "max": 10.281,
-          "n": 2
+          "median": 10.281,
+          "p90": 11.362,
+          "max": 11.362,
+          "n": 3
         },
         "inter_promotion_interval_hours": {
-          "median": 20.487,
+          "median": 15.937,
           "p90": 20.487,
           "max": 20.487,
-          "n": 1
+          "n": 2
         }
       },
       "signals": {
@@ -197,9 +197,9 @@
           "suspected": true,
           "claimed_score_max": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         },
-        "race_ratio": 0.5
+        "race_ratio": 0.65
       },
-      "rationale": "Two of nine judged submissions were accepted. One more run failed without an official score. Check the validating ID and both promotions before any optional comparison.",
+      "rationale": "Three of ten judged submissions were accepted. The third promotion lowered the step bound despite a longer verifier run. Check the exact K before timing an alternative.",
       "hub": null
     }
   ],
@@ -210,8 +210,8 @@
     "untouched_total": 0
   },
   "evaluator": {
-    "pending_evaluation": 1,
+    "pending_evaluation": 0,
     "pending_promotion": 0,
-    "note": "121 records on two selected tracks. One was validating. None awaited promotion. Score timing starts at Yukon creation and requires a published score timestamp. It cannot measure local verification delays."
+    "note": "121 records on two selected tracks. None awaited evaluation or promotion. Score timing starts at Yukon creation and requires a published score timestamp. It cannot measure local verification delays."
   }
 }

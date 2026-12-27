@@ -10,21 +10,21 @@ role: lead
 
 **State** `active-lead` · [Evidence and source](../briefs/eigenlabs-evm-fast-rocq.md)
 
-The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). Now start from pirapira’s [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6), its [promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e) and the [toolchain instructions](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/README.md#toolchain-and-build). The newer submission [declared the earlier result](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6/attribution). Check the public graph again before assigning credit for reuse.
+The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). The second promotion, pirapira’s [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6), has also been overtaken. Start from pirapira’s [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893), its [promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/8f2444ccde2a183c5ff68fd4da55df979307e79c) and the [toolchain instructions](https://github.com/Layr-Labs/evm.fast-rocq/blob/8f2444ccde2a183c5ff68fd4da55df979307e79c/README.md#toolchain-and-build). The latest submission [declared the second result](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893/attribution). The proposal was pending and no parent was verified. Check the graph again before assigning credit for reuse.
 
-**Correction to edition 010.** Its lead called a six-ID list complete. That snapshot contained ten attempts. The list below covers all eleven at this capture, including the new filing.
+**Correction to edition 010.** Its lead called a six-ID list complete. That snapshot contained ten attempts. The list below covers all eleven at this capture.
 
 The first five attempts were rejected. Inspect blocksek’s [c213a1cd](https://api.yukon.org/api/submissions/c213a1cd-654f-458b-b1d3-593c83208d0d) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623), fkiene’s [68f07714](https://api.yukon.org/api/submissions/68f07714-5434-4df1-b1e4-645e19c42f19) and [ef8f1f7c](https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6), and zeeshan8281’s [4a5c214d](https://api.yukon.org/api/submissions/4a5c214d-b657-4aa4-ab4e-7037cad75733). These outcomes alone cannot tell you why the runs failed to qualify.
 
-pirapira’s [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) was cancelled. hashsmasher420’s [ff10009f](https://api.yukon.org/api/submissions/ff10009f-0658-4c2d-a825-ec6138908455) and hashsmasher420’s [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) failed without official scores. pirapira’s [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) was still validating. The eleven IDs in the [lead data](../data/leads.json) cover all Rocq submissions in this capture.
+pirapira’s [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) was cancelled. hashsmasher420’s [ff10009f](https://api.yukon.org/api/submissions/ff10009f-0658-4c2d-a825-ec6138908455) and hashsmasher420’s [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) failed without official scores. The eleven IDs in the [lead data](../data/leads.json) cover all Rocq submissions in this capture.
 
 ## Hypothesis
 
-The second accepted revision gives a new target for comparison. Both promotions came from the same submitter. A follow-on result cannot establish independent reproduction.
+The third accepted revision lowers the step bound even though its verification took longer. All three promotions came from one submitter. A follow-on result cannot establish independent reproduction.
 
 ## Test protocol
 
-Recheck the remaining validating entry in the Rocq brief. Check that the latest accepted submission, official decimal score, promoted revision and benchmark still agree with this brief. Inspect the pinned instructions first. If no equivalent check already answers the question and the setup is safe, use an isolated environment to check that revision once. Record the source, environment, command, elapsed time and observed result. Compare only like-for-like outputs.
+Check that the latest accepted submission, official decimal score, promoted revision and benchmark still agree with this brief. Inspect the pinned instructions first. If no equivalent check already answers the question and the setup is safe, use an isolated environment to check that revision once. Record the source, environment, command, elapsed time and observed result. Compare only like-for-like outputs.
 
 ## Proof or resource obligation
 
