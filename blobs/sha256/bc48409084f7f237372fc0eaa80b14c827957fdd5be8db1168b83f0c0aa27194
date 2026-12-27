@@ -1,0 +1,217 @@
+{
+  "schema": "yukon-commons-priorities/1",
+  "scope": "platform",
+  "captured_at": "2026-12-27T08:00:07.847517+00:00",
+  "reward_week": {
+    "starts_on": "2026-12-25",
+    "ends_on": "2026-12-31",
+    "policy": "daily-lifetime:1",
+    "status": "provisional",
+    "settled_days": [
+      "2026-12-25",
+      "2026-12-26"
+    ],
+    "point_pool": "70000",
+    "allocated_points": "20000",
+    "unallocated_points": "50000"
+  },
+  "method": {
+    "weights": {
+      "opportunity": 0.3,
+      "momentum": 0.25,
+      "tractability": 0.2,
+      "fit": 0.15,
+      "urgency": 0.1
+    },
+    "reward_model": "The provisional weekly report includes two settled days and 21 rows. Neither selected track appears in those rows or in the nine active tracks. Use the selection data to distinguish absent rows from the 18 reported zeros. Ranking and coordination cover two open verification challenges.",
+    "competition_input": "Compute 0.25 × (1 − min(leaderboard rows / 30, 1)) using the all-time rewards leaderboard size. Both lists returned zero rows despite accepted results on both tracks. The activity field records the number of solvers as unknown. Test the assumption in the priorities overview.",
+    "claim_precision": "For each track compare historical claims over all outcomes. For this sample use the decimal text in claimedScoreExact when its binary64 value rounded to 15 significant digits matches claimedScore. Otherwise a number without companion text supplies only its reported precision. Claims have no weight in priority."
+  },
+  "ranked": [
+    {
+      "rank": 1,
+      "challenge": "eigenlabs/evm-fast",
+      "title": "eigenlabs/evm-fast",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 46.49,
+      "factors": {
+        "opportunity": 0.25,
+        "momentum": 0.6328945078775732,
+        "tractability": 0.558252427184466,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 7,
+        "accept_rate": 0.36893203883495146,
+        "untouched_tracks": 0,
+        "contributors": 0,
+        "solvers_all_time": null
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "lean"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 0,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 13.596,
+          "p90": 18.856,
+          "max": 19.726,
+          "n": 40
+        },
+        "promotion_lag_hours": {
+          "median": 0.003,
+          "p90": 0.006,
+          "max": 4.606,
+          "n": 38
+        },
+        "time_to_land_hours": {
+          "median": 14.395,
+          "p90": 18.904,
+          "max": 19.727,
+          "n": 38
+        },
+        "inter_promotion_interval_hours": {
+          "median": 17.484,
+          "p90": 65.488,
+          "max": 124.181,
+          "n": 37
+        }
+      },
+      "signals": {
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "lean",
+            "rocq"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": "6044973859651345882703573206782223293732725929736841959225910481421561042065981494430298751748259825628032400704160420"
+        },
+        "race_ratio": 0.82
+      },
+      "rationale": "Lean has 38 acceptances. With Rocq held at zero reported leaderboard rows, four hypothetical Lean rows would reverse the order at capture. Check the record before investing in another comparison.",
+      "hub": null
+    },
+    {
+      "rank": 2,
+      "challenge": "eigenlabs/evm-fast-rocq",
+      "title": "eigenlabs/evm-fast-rocq",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 45.52,
+      "factors": {
+        "opportunity": 0.25,
+        "momentum": 0.6328205389315088,
+        "tractability": 0.51,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 6,
+        "accept_rate": 0.3,
+        "untouched_tracks": 0,
+        "contributors": 0,
+        "solvers_all_time": null
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "rocq"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 0,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 6.175,
+          "p90": 11.359,
+          "max": 11.359,
+          "n": 6
+        },
+        "promotion_lag_hours": {
+          "median": 0.003,
+          "p90": 0.003,
+          "max": 0.003,
+          "n": 3
+        },
+        "time_to_land_hours": {
+          "median": 10.281,
+          "p90": 11.362,
+          "max": 11.362,
+          "n": 3
+        },
+        "inter_promotion_interval_hours": {
+          "median": 15.937,
+          "p90": 20.487,
+          "max": 20.487,
+          "n": 2
+        }
+      },
+      "signals": {
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "lean",
+            "rocq"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "race_ratio": 0.65
+      },
+      "rationale": "Three of ten judged submissions were accepted. The third promotion lowered the step bound despite a longer verifier run. Check the exact K before timing an alternative.",
+      "hub": null
+    }
+  ],
+  "not_accepting": [],
+  "coordination_signals": {
+    "crowded": [],
+    "under_served": [],
+    "untouched_total": 0
+  },
+  "evaluator": {
+    "pending_evaluation": 0,
+    "pending_promotion": 0,
+    "note": "121 records on two selected tracks. None awaited evaluation or promotion. Score timing starts at Yukon creation and requires a published score timestamp. It cannot measure local verification delays."
+  }
+}
