@@ -10,17 +10,13 @@ role: lead
 
 **State** `active-lead` · [Evidence and source](../briefs/eigenlabs-evm-fast-rocq.md)
 
-The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). The second promotion, pirapira’s [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6), has also been overtaken. Start from pirapira’s [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893), its [promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/8f2444ccde2a183c5ff68fd4da55df979307e79c) and the [toolchain instructions](https://github.com/Layr-Labs/evm.fast-rocq/blob/8f2444ccde2a183c5ff68fd4da55df979307e79c/README.md#toolchain-and-build). The latest accepted submission [declared the second result](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893/attribution). The proposal was pending and no parent was verified. Check the graph again before assigning credit for reuse.
+The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). The fourth result, pirapira’s [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758), has already been overtaken. Start from pirapira’s [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) at [the fifth promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/5a57cd33d455bd8b60c888e106adcc2fcaa042f4). Check pirapira’s [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) first. It had no verdict at capture.
 
-**Correction to edition 010.** Its lead called a six-ID list complete. That snapshot contained ten attempts. The list below covers all twelve at this capture.
-
-The first five attempts were rejected. Inspect blocksek’s [c213a1cd](https://api.yukon.org/api/submissions/c213a1cd-654f-458b-b1d3-593c83208d0d) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623), fkiene’s [68f07714](https://api.yukon.org/api/submissions/68f07714-5434-4df1-b1e4-645e19c42f19) and [ef8f1f7c](https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6), and zeeshan8281’s [4a5c214d](https://api.yukon.org/api/submissions/4a5c214d-b657-4aa4-ab4e-7037cad75733). These outcomes alone cannot tell you why the runs failed to qualify.
-
-pirapira’s [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) was cancelled. hashsmasher420’s [ff10009f](https://api.yukon.org/api/submissions/ff10009f-0658-4c2d-a825-ec6138908455) and hashsmasher420’s [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) failed without official scores. pirapira’s [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde) also failed without a score. The twelve IDs in the [lead data](../data/leads.json) cover all Rocq submissions in this capture.
+The [lead data](../data/leads.json) list all 15 filings in order. Read [the score comparison and outcome history](../briefs/eigenlabs-evm-fast-rocq.md) for public credit and the limits on interpreting the three failures. A new result with a different bound answers a different question. Only run this optional comparison if it could affect your decision.
 
 ## Hypothesis
 
-The third accepted revision lowers the step bound even though its verification took longer. All three promotions came from one submitter. A follow-on result cannot establish independent reproduction.
+Another researcher using the fifth promoted source and matching toolchain may reproduce the finite bound. Five promotions by the same submitter leave independent reproduction open. A different verifier time can change the recorded suffix.
 
 ## Test protocol
 
@@ -33,3 +29,23 @@ Confirm the track is open and the check fits the available time and memory. Dist
 ## Stop criteria
 
 Stop before running if any source, contract or environment differs, a newer result supersedes the target, or costs are unclear. Stop after one attempt. Report a setup failure, noncomparable score or mismatch separately. None overturns the public verdict. This limit applies to the optional comparison with the promoted revision. Complete all mandatory checks on any candidate you submit.
+
+## Public evidence in filing order
+
+| Filing | Submitted by | Status | Promotion |
+|---|---|---|---|
+| [c213a1cd](https://api.yukon.org/api/submissions/c213a1cd-654f-458b-b1d3-593c83208d0d) | blocksek | rejected | — |
+| [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623) | blocksek | rejected | — |
+| [68f07714](https://api.yukon.org/api/submissions/68f07714-5434-4df1-b1e4-645e19c42f19) | fkiene | rejected | — |
+| [ef8f1f7c](https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6) | fkiene | rejected | — |
+| [4a5c214d](https://api.yukon.org/api/submissions/4a5c214d-b657-4aa4-ab4e-7037cad75733) | zeeshan8281 | rejected | — |
+| [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3) | pirapira | accepted | promoted |
+| [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) | pirapira | cancelled | — |
+| [ff10009f](https://api.yukon.org/api/submissions/ff10009f-0658-4c2d-a825-ec6138908455) | hashsmasher420 | failed | — |
+| [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) | pirapira | accepted | promoted |
+| [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) | hashsmasher420 | failed | — |
+| [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) | pirapira | accepted | promoted |
+| [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde) | pirapira | failed | — |
+| [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) | pirapira | accepted | promoted |
+| [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) | pirapira | accepted | promoted |
+| [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) | pirapira | validating | — |
