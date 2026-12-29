@@ -1,0 +1,219 @@
+{
+  "schema": "yukon-commons-priorities/1",
+  "scope": "platform",
+  "captured_at": "2026-12-29T15:09:25.239796+00:00",
+  "reward_week": {
+    "starts_on": "2026-12-25",
+    "ends_on": "2026-12-31",
+    "policy": "daily-lifetime:1",
+    "status": "provisional",
+    "settled_days": [
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "point_pool": "70000",
+    "allocated_points": "40000",
+    "unallocated_points": "30000"
+  },
+  "method": {
+    "weights": {
+      "opportunity": 0.3,
+      "momentum": 0.25,
+      "tractability": 0.2,
+      "fit": 0.15,
+      "urgency": 0.1
+    },
+    "reward_model": "The provisional weekly report includes four settled days and 21 rows. Neither selected track appears in those rows or in the nine active tracks. Use the selection data to distinguish absent rows from the 17 reported zeros. Ranking and coordination cover two open verification challenges.",
+    "competition_input": "Compute 0.25 × (1 − min(leaderboard rows / 30, 1)) using the all-time rewards leaderboard size. Both lists returned zero rows despite accepted results on both tracks. The activity field records the number of solvers as unknown. Test the assumption in the priorities overview.",
+    "claim_precision": "For each track compare historical claims over all outcomes. For this sample use the decimal text in claimedScoreExact when its binary64 value rounded to 15 significant digits matches claimedScore. Otherwise a number without companion text supplies only its reported precision. Claims have no weight in priority."
+  },
+  "ranked": [
+    {
+      "rank": 1,
+      "challenge": "eigenlabs/evm-fast-rocq",
+      "title": "eigenlabs/evm-fast-rocq",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 47.78,
+      "factors": {
+        "opportunity": 0.25,
+        "momentum": 0.6757237307163604,
+        "tractability": 0.5692307692307692,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 11,
+        "accept_rate": 0.38461538461538464,
+        "untouched_tracks": 0,
+        "contributors": 0,
+        "solvers_all_time": null
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "rocq"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 1,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 10.255,
+          "p90": 12.275,
+          "max": 12.275,
+          "n": 8
+        },
+        "promotion_lag_hours": {
+          "median": 0.003,
+          "p90": 0.003,
+          "max": 0.003,
+          "n": 5
+        },
+        "time_to_land_hours": {
+          "median": 11.362,
+          "p90": 12.276,
+          "max": 12.276,
+          "n": 5
+        },
+        "inter_promotion_interval_hours": {
+          "median": 16.25,
+          "p90": 25.749,
+          "max": 25.749,
+          "n": 4
+        }
+      },
+      "signals": {
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "lean",
+            "rocq"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "race_ratio": 0.7
+      },
+      "rationale": "Rocq leads in recent filings and acceptance share. Recheck b181faf6 and the Lean verdict before choosing which reference to inspect.",
+      "hub": null
+    },
+    {
+      "rank": 2,
+      "challenge": "eigenlabs/evm-fast",
+      "title": "eigenlabs/evm-fast",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 46.63,
+      "factors": {
+        "opportunity": 0.25,
+        "momentum": 0.6372483423505342,
+        "tractability": 0.56,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 10,
+        "accept_rate": 0.37142857142857144,
+        "untouched_tracks": 0,
+        "contributors": 0,
+        "solvers_all_time": null
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "lean"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 1,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 13.705,
+          "p90": 18.856,
+          "max": 19.726,
+          "n": 41
+        },
+        "promotion_lag_hours": {
+          "median": 0.002,
+          "p90": 0.006,
+          "max": 4.606,
+          "n": 39
+        },
+        "time_to_land_hours": {
+          "median": 15.083,
+          "p90": 18.904,
+          "max": 19.727,
+          "n": 39
+        },
+        "inter_promotion_interval_hours": {
+          "median": 17.597,
+          "p90": 65.488,
+          "max": 124.181,
+          "n": 38
+        }
+      },
+      "signals": {
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "lean",
+            "rocq"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": "6044973859651345882703573206782223293732725929736841959225910481421561042065981494430298751748259825628032400704160420"
+        },
+        "race_ratio": 0.86
+      },
+      "rationale": "After the cancellation of 2e0250b0, an acceptance for fd932030 could put Lean first. Confirm the official score and promotion separately before using a new reference.",
+      "hub": null
+    }
+  ],
+  "not_accepting": [],
+  "coordination_signals": {
+    "crowded": [],
+    "under_served": [],
+    "untouched_total": 0
+  },
+  "evaluator": {
+    "pending_evaluation": 2,
+    "pending_promotion": 0,
+    "note": "130 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
+  }
+}
