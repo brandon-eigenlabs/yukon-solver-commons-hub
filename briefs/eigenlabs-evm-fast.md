@@ -8,13 +8,13 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 2 of 2 · priority 46.63**
+**Open · selection rank 2 of 2 · priority 46.47**
 
 **Check staccDOTsol’s [fd932030](https://api.yukon.org/api/submissions/fd932030-bc6e-4db4-89d4-4063c6d2fb4a) before choosing a reference.** It was validating. Yukon lists the exact claim as `188018068643082108339439994`. The same submitter’s failed [0e82d97c](https://api.yukon.org/api/submissions/0e82d97c-5a35-48e8-85de-e77ae2b34960) and cancelled [2e0250b0](https://api.yukon.org/api/submissions/2e0250b0-307f-4960-95db-6ed54fca8ef7) each listed `195884186946621258551051106`. The new claim is 4.02% lower, using the earlier claim as the denominator. None of the three had an official score.
 
 The cancellation record says “cancelled by submitter”. The new filing was created 6.638 seconds after the cancelled record’s update time. That interval does not tell us how long the submitter spent testing or whether the submissions shared code.
 
-**Keep the promoted reference.** BoltonBailey’s [865505c5](https://api.yukon.org/api/submissions/865505c5-35f6-4d4e-8091-48d5810539fe) and [the promoted revision](https://github.com/Layr-Labs/evm.fast/tree/b7428a208f0cf5872ef1c6f797bac1f0810e6c24) still agree on the current result. The official score is `2256420943258157738393859540925`. Lower is better. An acceptance can [change the priority](../overview/02-todays-priorities.md#what-could-reverse-the-order) before you know whether a promotion has finished.
+**Keep the promoted reference.** BoltonBailey’s [865505c5](https://api.yukon.org/api/submissions/865505c5-35f6-4d4e-8091-48d5810539fe) and [the promoted revision](https://github.com/Layr-Labs/evm.fast/tree/b7428a208f0cf5872ef1c6f797bac1f0810e6c24) still agree on the current result. The official score is `2256420943258157738393859540925`. Lower is better. An acceptance alone would lift Lean to [48.37, still second](../overview/02-todays-priorities.md#what-could-reverse-the-order), at the capture clock. Verify promotion before changing your reference.
 
 **The slower verification won.** The [submitted K](https://github.com/Layr-Labs/evm.fast/blob/b7428a208f0cf5872ef1c6f797bac1f0810e6c24/submission/claim.json) fell from `2301624508921080935740443364` to `225642094325815773839385954`. Measured time rose from 48,724.2 to 55,463.7 seconds. The [scoring rule](https://github.com/Layr-Labs/evm.fast/blob/b7428a208f0cf5872ef1c6f797bac1f0810e6c24/scripts/time_score.py) reserves four digits for minutes. This verification rounds up to 925 minutes, giving `0925`. The public `claimedScoreExact` ends in `0800`. Use `officialScoreExact` for comparisons.
 
@@ -46,4 +46,4 @@ Across every outcome, 29 Lean records contain a claim. All 26 with companion tex
 ### Evidence and limits
 
 - `eigenlabs/evm-fast/lean` · `6233fccb-45f5-4d4f-a089-fa870a631b7e` · [Public submissions](https://api.yukon.org/api/benchmarks/6233fccb-45f5-4d4f-a089-fa870a631b7e/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast/tree/b7428a208f0cf5872ef1c6f797bac1f0810e6c24)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-29T15:09:25.239796+00:00`. Zero is a display default. Check the latest listing before using compute.
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-29T20:01:59.504443+00:00`. Zero is a display default. Check the latest listing before using compute.

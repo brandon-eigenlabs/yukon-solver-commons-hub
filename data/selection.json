@@ -1,8 +1,8 @@
 {
   "format_version": 1,
   "scope": "selected open challenges",
-  "edition": "edition-017",
-  "captured_at": "2026-12-29T15:09:25.239796+00:00",
+  "edition": "edition-018",
+  "captured_at": "2026-12-29T20:01:59.504443+00:00",
   "licence": "CC0-1.0",
   "shelf_life_days": 1,
   "challenge_status": {
@@ -54,22 +54,22 @@
       "challenge": "eigenlabs/evm-fast-rocq",
       "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928",
       "benchmark_name": "eigenlabs/evm-fast-rocq/rocq",
-      "source_ref": "5a57cd33d455bd8b60c888e106adcc2fcaa042f4",
+      "source_ref": "798185d0a6976b62286f6c314407de9d8bbb1df6",
       "claimed_score_enabled": false,
       "in_active_tracks": false,
       "allocation_row": null,
       "lead_id": "recheck-promoted-rocq",
-      "verification_guide": "https://github.com/Layr-Labs/evm.fast-rocq/blob/5a57cd33d455bd8b60c888e106adcc2fcaa042f4/README.md#toolchain-and-build",
-      "reference_result": "https://github.com/Layr-Labs/evm.fast-rocq/blob/5a57cd33d455bd8b60c888e106adcc2fcaa042f4/docs/baseline-positive-verifier-result.json",
+      "verification_guide": "https://github.com/Layr-Labs/evm.fast-rocq/blob/798185d0a6976b62286f6c314407de9d8bbb1df6/README.md#toolchain-and-build",
+      "reference_result": "https://github.com/Layr-Labs/evm.fast-rocq/blob/798185d0a6976b62286f6c314407de9d8bbb1df6/docs/baseline-positive-verifier-result.json",
       "reward_eligible": true,
       "closes_at": null,
       "direction": "-",
       "baseline_score_exact": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-      "current_best_score_exact": "171902604389728754397759970457",
-      "last_accepted_created_at": "2026-12-28T08:37:58.004Z",
+      "current_best_score_exact": "6730356118255919599689970625",
+      "last_accepted_created_at": "2026-12-29T03:41:22.054Z",
       "all_time_leaderboard_rows": 0,
       "outcomes": {
-        "accepted": 5,
+        "accepted": 6,
         "failed": 3,
         "cancelled": 2,
         "rejected": 5,
@@ -83,17 +83,18 @@
         37002318,
         40893854,
         43045307,
-        44188464
+        44188464,
+        53116852
       ],
       "created_dates_utc": {
         "first": "2026-11-02",
         "last": "2026-12-29"
       },
       "submissions_by_age_day": [
+        3,
         2,
-        2,
-        2,
-        4,
+        1,
+        5,
         1,
         0,
         0
@@ -101,6 +102,7 @@
       "promotion_lag_ms": [
         4861,
         5714,
+        6673,
         9536,
         9988,
         11971
@@ -110,12 +112,14 @@
         37011854,
         40903842,
         43050168,
-        44194178
+        44194178,
+        53123525
       ],
       "inter_promotion_interval_ms": [
         40989434,
         43248064,
         73754720,
+        78677407,
         92696617
       ]
     },
@@ -196,8 +200,8 @@
         1,
         1,
         1,
-        2,
-        2
+        0,
+        4
       ],
       "promotion_lag_ms": [
         2732,
@@ -340,7 +344,7 @@
     "catalog_tracks": 1110,
     "tracks_in_index": 1086,
     "sampled_tracks": 2,
-    "submission_rows": 130
+    "submission_rows": 131
   },
   "sources": {
     "weekly_report": {

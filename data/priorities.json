@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-29T15:09:25.239796+00:00",
+  "captured_at": "2026-12-29T20:01:59.504443+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
@@ -37,17 +37,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 47.78,
+      "priority": 49.18,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6757237307163604,
-        "tractability": 0.5692307692307692,
+        "momentum": 0.7073789252362623,
+        "tractability": 0.6,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 11,
-        "accept_rate": 0.38461538461538464,
+        "subs_7d": 12,
+        "accept_rate": 0.42857142857142855,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -67,28 +67,28 @@
         "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 10.255,
-          "p90": 12.275,
-          "max": 12.275,
-          "n": 8
+          "median": 10.278,
+          "p90": 14.755,
+          "max": 14.755,
+          "n": 9
         },
         "promotion_lag_hours": {
-          "median": 0.003,
+          "median": 0.002,
           "p90": 0.003,
           "max": 0.003,
-          "n": 5
+          "n": 6
         },
         "time_to_land_hours": {
-          "median": 11.362,
-          "p90": 12.276,
-          "max": 12.276,
-          "n": 5
+          "median": 11.66,
+          "p90": 14.757,
+          "max": 14.757,
+          "n": 6
         },
         "inter_promotion_interval_hours": {
-          "median": 16.25,
+          "median": 20.487,
           "p90": 25.749,
           "max": 25.749,
-          "n": 4
+          "n": 5
         }
       },
       "signals": {
@@ -112,9 +112,9 @@
           "suspected": true,
           "claimed_score_max": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         },
-        "race_ratio": 0.7
+        "race_ratio": 0.57
       },
-      "rationale": "Rocq leads in recent filings and acceptance share. Recheck b181faf6 and the Lean verdict before choosing which reference to inspect.",
+      "rationale": "Rocq leads in recent filings and acceptance share. Start with the tighter bound on b181faf6. Refresh 004b88a1 before a timing comparison.",
       "hub": null
     },
     {
@@ -124,10 +124,10 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 46.63,
+      "priority": 46.47,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6372483423505342,
+        "momentum": 0.6307651120645488,
         "tractability": 0.56,
         "fit": 0.8,
         "urgency": 0.0
@@ -201,7 +201,7 @@
         },
         "race_ratio": 0.86
       },
-      "rationale": "After the cancellation of 2e0250b0, an acceptance for fd932030 could put Lean first. Confirm the official score and promotion separately before using a new reference.",
+      "rationale": "After the Rocq promotion, accepting fd932030 alone would leave Lean second at the capture clock. Check its official result and promotion before timing another run.",
       "hub": null
     }
   ],
@@ -214,6 +214,6 @@
   "evaluator": {
     "pending_evaluation": 2,
     "pending_promotion": 0,
-    "note": "130 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
+    "note": "131 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
   }
 }
