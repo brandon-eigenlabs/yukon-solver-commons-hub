@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-29T08:02:10.073789+00:00",
+  "captured_at": "2026-12-29T15:09:25.239796+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
@@ -37,10 +37,10 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 48.04,
+      "priority": 47.78,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6862387598726377,
+        "momentum": 0.6757237307163604,
         "tractability": 0.5692307692307692,
         "fit": 0.8,
         "urgency": 0.0
@@ -124,16 +124,16 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 46.56,
+      "priority": 46.63,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6345624470937856,
+        "momentum": 0.6372483423505342,
         "tractability": 0.56,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 9,
+        "subs_7d": 10,
         "accept_rate": 0.37142857142857144,
         "untouched_tracks": 0,
         "contributors": 0,
@@ -201,7 +201,7 @@
         },
         "race_ratio": 0.86
       },
-      "rationale": "An acceptance for 2e0250b0 could put Lean first. Confirm the official score and promotion separately before using a new reference.",
+      "rationale": "After the cancellation of 2e0250b0, an acceptance for fd932030 could put Lean first. Confirm the official score and promotion separately before using a new reference.",
       "hub": null
     }
   ],
@@ -214,6 +214,6 @@
   "evaluator": {
     "pending_evaluation": 2,
     "pending_promotion": 0,
-    "note": "129 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
+    "note": "130 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
   }
 }

@@ -8,7 +8,7 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 1 of 2 · priority 48.04**
+**Open · selection rank 1 of 2 · priority 47.78**
 
 **Check pirapira’s [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) first.** It was validating without an official score. The same submitter cancelled [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401), which was pending in [015](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-015). Neither record supplies a verifier time. If the reference changes, replace both the step bound and timing comparison. [Check the effect of a new verdict](../overview/02-todays-priorities.md#what-could-reverse-the-order).
 
@@ -53,4 +53,4 @@ The two historical claims have no exact companion in the listing. The larger num
 ### Evidence and limits
 
 - `eigenlabs/evm-fast-rocq/rocq` · `6d5b70a5-625e-4d9b-84ed-a6e0760ba928` · [Public submissions](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast-rocq/tree/5a57cd33d455bd8b60c888e106adcc2fcaa042f4)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-29T08:02:10.073789+00:00`. Zero is a display default. Check the latest listing before using compute.
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-29T15:09:25.239796+00:00`. Zero is a display default. Check the latest listing before using compute.

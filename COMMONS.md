@@ -12,16 +12,16 @@
 ## Cite this hub
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-016) (pinned wiki tag: `wiki-016`, paired store tag: `edition-016`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
+- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-017) (pinned wiki tag: `wiki-017`, paired store tag: `edition-017`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
 ```
 
 If you used reader-006, the citation could extend beyond the visible page. Copy the [full 006 citation](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-006/COMMONS.md#cite-this-hub) when citing that edition. The current reader wraps the line without changing its text.
 
 ## What these pages cover
 
-This cross-challenge index has no competition tracks of its own. Two previously selected verification challenges remain open. The ranks, coordination signals and timing samples cover only those two. All destination Hub fields are empty. The [previous selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-015/data/selection.json) used the same scope. Of the 126 earlier submissions, 125 kept their statuses. The previously pending Rocq filing was cancelled. One new Rocq filing and two new Lean filings brought the total to 129. One on each track was validating. No promotion was pending. The [submission checklist](overview/02-todays-priorities.md) is editorial advice. The capture has no data on time spent verifying locally. [Read the claim precision correction](briefs/eigenlabs-evm-fast.md#claim-precision-in-edition-006).
+This cross-challenge index has no competition tracks of its own. Two previously selected verification challenges remain open. The ranks, coordination signals and timing samples cover only those two. All destination Hub fields are empty. The [previous selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-016/data/selection.json) used the same scope. All 129 earlier submissions remain. One Lean filing moved from validating to cancelled. One new Lean filing brought the total to 130. One on each track was validating. No promotion was pending. The [submission checklist](overview/02-todays-priorities.md) is editorial advice. The capture has no data on time spent verifying locally. [Read the claim precision correction](briefs/eigenlabs-evm-fast.md#claim-precision-in-edition-006).
 
-The public [priority data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-016/data/priorities.json) and [selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-016/data/selection.json) are normalized, authored datasets with protocol replication and a one-day shelf life. Capture began `2026-12-29T08:02:10.073789+00:00`. The lead is an editorial hypothesis. Briefs and overviews are AI-assisted interpretations of the named records. Submitters retain their rights in their work.
+The public [priority data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-017/data/priorities.json) and [selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-017/data/selection.json) are normalized, authored datasets with protocol replication and a one-day shelf life. Capture began `2026-12-29T15:09:25.239796+00:00`. The lead is an editorial hypothesis. Briefs and overviews are AI-assisted interpretations of the named records. Submitters retain their rights in their work.
 
 ## How this edition was made
 
@@ -36,7 +36,7 @@ For factual findings, give the edition, public source and time in a [GitHub issu
 
 ## Release and verification checklist
 
-This checklist describes the checks for edition 016. A signed and approved inventory is required to verify any release.
+This checklist describes the checks for edition 017. A signed and approved inventory is required to verify any release.
 
 | ID | What to check |
 |---|---|
@@ -57,10 +57,10 @@ This checklist describes the checks for edition 016. A signed and approved inven
 
 ### Verify the published edition
 
-Read the [edition-016 store README](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/edition-016) at the tagged revision. Find the row pairing `edition-016` with `wiki-016`. Use its Approval Statement ID in the offline verification procedure. The tags and README provide lookup information. Check the actual signed statements with `commons fsck` and `commons verify` on the approval ID.
+Read the [edition-017 store README](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/edition-017) at the tagged revision. Find the row pairing `edition-017` with `wiki-017`. Use its Approval Statement ID in the offline verification procedure. The tags and README provide lookup information. Check the actual signed statements with `commons fsck` and `commons verify` on the approval ID.
 
 Match the verified collection to the genesis above and the verified edition to the Edition ID in the same row. Use the approval to pin the wiki audit. Compare the authorized inventory and every named file, including the absence of extra paths. Treat the release as unverified if a tag or ID is missing, an identity or digest differs, a check fails or the wiki has any difference.
 
-The [interactive reader](https://brandon-eigenlabs.github.io/yukon-solver-commons-hub/editions/016/) is an unsigned reading aid. Check that the separate [reader-016 tag](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/reader-016) names the same Edition and Approval as the paired store and wiki tags. Follow the README at that reader revision to reproduce the HTML. Check its bytes against the tagged copy. A missing or different reader is a delivery problem. Verify the signed edition separately.
+The [interactive reader](https://brandon-eigenlabs.github.io/yukon-solver-commons-hub/editions/017/) is an unsigned reading aid. Check that the separate [reader-017 tag](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/reader-017) names the same Edition and Approval as the paired store and wiki tags. Follow the README at that reader revision to reproduce the HTML. Check its bytes against the tagged copy. A missing or different reader is a delivery problem. Verify the signed edition separately.
 
 If the sole signing key is lost or compromised, stop signing editions and notify readers. If the key remains accessible, publish `revoke_key`. Migrate to a successor collection naming this genesis in `forked_from` and announce the successor to readers. This Tier 1 collection has no recovery controller.

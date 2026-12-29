@@ -17,7 +17,7 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:0cf583f6064860f80f497d83f1917ce1966a3a3ee94a0f42333af81ec91325e0",
+      "@id": "urn:rc:sha256:0d6b7cf704095d958f7f7f42131c98607d07b15f1d09a5d6cae20947b8a8958a",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: Yukon Solver Guide (`yukon/solver-guide`)",
@@ -27,7 +27,7 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:b4156eba2a6e968d1955dbea41310bce36157817d9d7df5d16ca477c22cb2a3b",
+      "@id": "urn:rc:sha256:5f5146e386efca5b6934dccf941e70250a624c2beb0d389f8fdb0a9e168da166",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Yukon Solver Guide",
@@ -107,7 +107,7 @@
       "rc:role": "report"
     },
     {
-      "@id": "urn:rc:sha256:813283bd70853e588a64a4fc6358470c1e04b69dfa831810b8fa5a98610dffb3",
+      "@id": "urn:rc:sha256:35eec3f684e973a0d2bca2216ecea66dd957b6d2b9ae2457146cd682f0986088",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Brief for eigenlabs/evm-fast-rocq",
@@ -117,7 +117,7 @@
       "rc:role": "report"
     },
     {
-      "@id": "urn:rc:sha256:e168b739958efedae49ab70fa778fbb732aa934c4114070b2561f8a112325f5d",
+      "@id": "urn:rc:sha256:c1de6e3fbfdca4ac2e2366c8ccd44bcd042f8880a17234b1e6ff8e06f0d031ab",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Brief for eigenlabs/evm-fast",
@@ -387,7 +387,7 @@
       "rc:role": "report"
     },
     {
-      "@id": "urn:rc:sha256:741208ba787bef648fe6eaf4458dda430aaaf871902316238cca6853cf98f1c5",
+      "@id": "urn:rc:sha256:447a1ad877ce91fd4d253589439addd7fe49c8dc6e92adb73587b7aac6a2cf53",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -397,7 +397,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:1e9c6c17d7651a34d253abbd2b6e824146a080a47a606a3f8c6c1504dc95a498",
+      "@id": "urn:rc:sha256:2b74d23e77e230b83985a12be4ecd5a42e4b57a6acdba31a1eafb437dee9efa5",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "priorities.json",
@@ -407,7 +407,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:02819c397e82fae684aee9d4f9ebf62efeadeb3859d6ea5d2de12b0f04aa27f0",
+      "@id": "urn:rc:sha256:f7eeac18ef569cfa2b893b4cc7d12052d0257b07f081645d26324a71a7c6d56b",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "selection.json",
@@ -427,7 +427,7 @@
       "rc:role": "lead"
     },
     {
-      "@id": "urn:rc:sha256:6a13b772dacce4e31f3515c4df8b4e5f610f606b133657b06843382bf968bb81",
+      "@id": "urn:rc:sha256:bdebd1133d20176844a85d816b11f6eb7dca6d1444d68a3448758c25ef3ece7c",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Platform State",
@@ -437,7 +437,7 @@
       "rc:role": "overview"
     },
     {
-      "@id": "urn:rc:sha256:2c7e5c989f2013d2de56b137fce5e3e9fac76759b6b9ca9a600ca3206fde3dc9",
+      "@id": "urn:rc:sha256:e3abf764a7e44c321408ca9755c349f0b475332f107b5bd584cb8a5e8de5b6b0",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Reward Economics",
@@ -447,7 +447,7 @@
       "rc:role": "overview"
     },
     {
-      "@id": "urn:rc:sha256:f1f184f89b2c3e5de3c189a9667c155e51404dda33f9a90cb13a9a8c7bcf61fa",
+      "@id": "urn:rc:sha256:bdc6c3c8370e0d467b657cfc57c76cb72363d595b3a9ecc90530817e1b223072",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Today's Priorities",
@@ -457,10 +457,10 @@
       "rc:role": "overview"
     }
   ],
-  "captured_at": "2026-12-29T08:02:10.073789+00:00",
+  "captured_at": "2026-12-29T15:09:25.239796+00:00",
   "challenge": "yukon/solver-guide",
   "collection": "dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-016"
+  "tag": "edition-017"
 }
