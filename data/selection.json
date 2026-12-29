@@ -1,8 +1,8 @@
 {
   "format_version": 1,
   "scope": "selected open challenges",
-  "edition": "edition-015",
-  "captured_at": "2026-12-28T21:08:33.299353+00:00",
+  "edition": "edition-016",
+  "captured_at": "2026-12-29T08:02:10.073789+00:00",
   "licence": "CC0-1.0",
   "shelf_life_days": 1,
   "challenge_status": {
@@ -71,7 +71,7 @@
       "outcomes": {
         "accepted": 5,
         "failed": 3,
-        "cancelled": 1,
+        "cancelled": 2,
         "rejected": 5,
         "validating": 1
       },
@@ -87,13 +87,13 @@
       ],
       "created_dates_utc": {
         "first": "2026-11-02",
-        "last": "2026-12-28"
+        "last": "2026-12-29"
       },
       "submissions_by_age_day": [
+        3,
         2,
-        2,
-        5,
-        1,
+        3,
+        3,
         0,
         0,
         0
@@ -138,10 +138,10 @@
       "all_time_leaderboard_rows": 0,
       "outcomes": {
         "accepted": 39,
-        "failed": 61,
+        "failed": 62,
         "cancelled": 7,
         "rejected": 4,
-        "validating": 0
+        "validating": 1
       },
       "time_to_published_score_ms": [
         22047156,
@@ -188,16 +188,16 @@
       ],
       "created_dates_utc": {
         "first": "2026-11-02",
-        "last": "2026-12-27"
+        "last": "2026-12-29"
       },
       "submissions_by_age_day": [
+        2,
+        1,
+        1,
         0,
         1,
-        1,
-        1,
-        0,
-        4,
-        0
+        3,
+        1
       ],
       "promotion_lag_ms": [
         2732,
@@ -340,7 +340,7 @@
     "catalog_tracks": 1110,
     "tracks_in_index": 1086,
     "sampled_tracks": 2,
-    "submission_rows": 126
+    "submission_rows": 129
   },
   "sources": {
     "weekly_report": {
@@ -348,12 +348,12 @@
       "end": "2026-12-31",
       "status": "provisional",
       "track_rows": 21,
-      "allocated_points": "30000",
+      "allocated_points": "40000",
       "pool": "70000",
       "active_tracks": 9,
       "ends_at": "2027-01-01T00:00:00.000Z",
-      "unallocated_points": "40000",
-      "row_point_sum": "30000",
+      "unallocated_points": "30000",
+      "row_point_sum": "40000",
       "days": [
         {
           "date": "2026-12-25",
@@ -372,12 +372,12 @@
         },
         {
           "date": "2026-12-28",
-          "status": "in_progress",
-          "allocated_points": "0"
+          "status": "settled",
+          "allocated_points": "10000"
         },
         {
           "date": "2026-12-29",
-          "status": "upcoming",
+          "status": "in_progress",
           "allocated_points": "0"
         },
         {
@@ -409,10 +409,10 @@
         "0",
         "0",
         "0",
-        "193",
-        "4796",
-        "10068",
-        "14943"
+        "348",
+        "8339",
+        "12546",
+        "18767"
       ]
     },
     "catalog": {

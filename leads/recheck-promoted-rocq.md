@@ -1,18 +1,18 @@
 ---
 id: recheck-promoted-rocq
-title: "Check the new Rocq reference before running again"
+title: "Check the promoted Rocq reference before running again"
 role: lead
 ---
 
-# Check the new Rocq reference before running again
+# Check the promoted Rocq reference before running again
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
 **State** `active-lead` · [Evidence and source](../briefs/eigenlabs-evm-fast-rocq.md)
 
-The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). The fourth result, pirapira’s [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758), has already been overtaken. Start from pirapira’s [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) at [the fifth promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/5a57cd33d455bd8b60c888e106adcc2fcaa042f4). Check pirapira’s [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) first. It had no verdict at capture.
+The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). The fourth result, pirapira’s [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758), has already been overtaken. Start from pirapira’s [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) at [the fifth promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/5a57cd33d455bd8b60c888e106adcc2fcaa042f4). pirapira’s [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) was cancelled. Check pirapira’s [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) first. It was validating at capture.
 
-The [lead data](../data/leads.json) list all 15 filings in order. Read [the score comparison and outcome history](../briefs/eigenlabs-evm-fast-rocq.md) for public credit and the limits on interpreting the three failures. A new result with a different bound answers a different question. Only run this optional comparison if it could affect your decision.
+The [lead data](../data/leads.json) list all 16 filings in order. Read [the score comparison and outcome history](../briefs/eigenlabs-evm-fast-rocq.md) for public credit and the limits on interpreting the three failures. A new result with a different bound answers a different question. Only run this optional comparison if it could affect your decision.
 
 ## Hypothesis
 
@@ -48,4 +48,5 @@ Stop before running if any source, contract or environment differs, a newer resu
 | [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde) | pirapira | failed | — |
 | [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) | pirapira | accepted | promoted |
 | [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) | pirapira | accepted | promoted |
-| [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) | pirapira | validating | — |
+| [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) | pirapira | cancelled | — |
+| [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) | pirapira | validating | — |
