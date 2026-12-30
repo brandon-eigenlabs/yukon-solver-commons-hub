@@ -8,7 +8,7 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 1 of 2 · priority 49.18**
+**Open · selection rank 1 of 2 · priority 48.73**
 
 **Use the sixth promotion.** pirapira’s [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06), still validating in [017](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-017/briefs/eigenlabs-evm-fast-rocq.md), now has an official score and a [promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/798185d0a6976b62286f6c314407de9d8bbb1df6). Before another test, check pirapira’s [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d). It was validating with no score at capture.
 
@@ -54,4 +54,4 @@ The two historical claims have no exact companion in the listing. The larger num
 ### Evidence and limits
 
 - `eigenlabs/evm-fast-rocq/rocq` · `6d5b70a5-625e-4d9b-84ed-a6e0760ba928` · [Public submissions](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast-rocq/tree/798185d0a6976b62286f6c314407de9d8bbb1df6)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-29T20:01:59.504443+00:00`. Zero is a display default. Check the latest listing before using compute.
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2026-12-30T08:05:18.454089+00:00`. Zero is a display default. Check the latest listing before using compute.

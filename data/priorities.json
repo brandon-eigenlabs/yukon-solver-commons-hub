@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-29T20:01:59.504443+00:00",
+  "captured_at": "2026-12-30T08:05:18.454089+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
@@ -11,11 +11,12 @@
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "point_pool": "70000",
-    "allocated_points": "40000",
-    "unallocated_points": "30000"
+    "allocated_points": "50000",
+    "unallocated_points": "20000"
   },
   "method": {
     "weights": {
@@ -25,7 +26,7 @@
       "fit": 0.15,
       "urgency": 0.1
     },
-    "reward_model": "The provisional weekly report includes four settled days and 21 rows. Neither selected track appears in those rows or in the nine active tracks. Use the selection data to distinguish absent rows from the 17 reported zeros. Ranking and coordination cover two open verification challenges.",
+    "reward_model": "The provisional weekly report includes five settled days and 21 rows. Neither selected track appears in those rows or in the nine active tracks. Use the selection data to distinguish absent rows from the 17 reported zeros. Ranking and coordination cover two open verification challenges.",
     "competition_input": "Compute 0.25 × (1 − min(leaderboard rows / 30, 1)) using the all-time rewards leaderboard size. Both lists returned zero rows despite accepted results on both tracks. The activity field records the number of solvers as unknown. Test the assumption in the priorities overview.",
     "claim_precision": "For each track compare historical claims over all outcomes. For this sample use the decimal text in claimedScoreExact when its binary64 value rounded to 15 significant digits matches claimedScore. Otherwise a number without companion text supplies only its reported precision. Claims have no weight in priority."
   },
@@ -37,10 +38,10 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 49.18,
+      "priority": 48.73,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.7073789252362623,
+        "momentum": 0.6892358197386679,
         "tractability": 0.6,
         "fit": 0.8,
         "urgency": 0.0
@@ -114,7 +115,7 @@
         },
         "race_ratio": 0.57
       },
-      "rationale": "Rocq leads in recent filings and acceptance share. Start with the tighter bound on b181faf6. Refresh 004b88a1 before a timing comparison.",
+      "rationale": "Rocq leads by 0.83 points at capture. Refresh 004b88a1 and the seven-day counts before choosing a track.",
       "hub": null
     },
     {
@@ -124,17 +125,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 46.47,
+      "priority": 47.9,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6307651120645488,
-        "tractability": 0.56,
+        "momentum": 0.6846322022875897,
+        "tractability": 0.5641509433962264,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
         "subs_7d": 10,
-        "accept_rate": 0.37142857142857144,
+        "accept_rate": 0.37735849056603776,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -154,28 +155,28 @@
         "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 13.705,
+          "median": 13.721,
           "p90": 18.856,
           "max": 19.726,
-          "n": 41
+          "n": 42
         },
         "promotion_lag_hours": {
           "median": 0.002,
           "p90": 0.006,
           "max": 4.606,
-          "n": 39
+          "n": 40
         },
         "time_to_land_hours": {
-          "median": 15.083,
-          "p90": 18.904,
+          "median": 14.411,
+          "p90": 18.859,
           "max": 19.727,
-          "n": 39
+          "n": 40
         },
         "inter_promotion_interval_hours": {
-          "median": 17.597,
+          "median": 17.71,
           "p90": 65.488,
           "max": 124.181,
-          "n": 38
+          "n": 39
         }
       },
       "signals": {
@@ -199,9 +200,9 @@
           "suspected": true,
           "claimed_score_max": "6044973859651345882703573206782223293732725929736841959225910481421561042065981494430298751748259825628032400704160420"
         },
-        "race_ratio": 0.86
+        "race_ratio": 0.81
       },
-      "rationale": "After the Rocq promotion, accepting fd932030 alone would leave Lean second at the capture clock. Check its official result and promotion before timing another run.",
+      "rationale": "Use the new Lean reference from fd932030. Recheck 02a3a196 and the age of the oldest recent filing before interpreting the narrow gap.",
       "hub": null
     }
   ],
@@ -214,6 +215,6 @@
   "evaluator": {
     "pending_evaluation": 2,
     "pending_promotion": 0,
-    "note": "131 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
+    "note": "132 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
   }
 }
