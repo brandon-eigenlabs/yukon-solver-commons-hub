@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-30T08:05:18.454089+00:00",
+  "captured_at": "2026-12-30T14:05:41.271443+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
@@ -38,17 +38,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 48.73,
+      "priority": 49.83,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6892358197386679,
-        "tractability": 0.6,
+        "momentum": 0.7119709453554715,
+        "tractability": 0.6266666666666667,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 12,
-        "accept_rate": 0.42857142857142855,
+        "subs_7d": 13,
+        "accept_rate": 0.4666666666666667,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -68,28 +68,28 @@
         "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 10.278,
+          "median": 10.819,
           "p90": 14.755,
-          "max": 14.755,
-          "n": 9
+          "max": 15.794,
+          "n": 10
         },
         "promotion_lag_hours": {
-          "median": 0.002,
+          "median": 0.003,
           "p90": 0.003,
           "max": 0.003,
-          "n": 6
+          "n": 7
         },
         "time_to_land_hours": {
-          "median": 11.66,
-          "p90": 14.757,
-          "max": 14.757,
-          "n": 6
+          "median": 11.958,
+          "p90": 15.797,
+          "max": 15.797,
+          "n": 7
         },
         "inter_promotion_interval_hours": {
-          "median": 20.487,
+          "median": 18.149,
           "p90": 25.749,
           "max": 25.749,
-          "n": 5
+          "n": 6
         }
       },
       "signals": {
@@ -113,9 +113,9 @@
           "suspected": true,
           "claimed_score_max": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         },
-        "race_ratio": 0.57
+        "race_ratio": 0.66
       },
-      "rationale": "Rocq leads by 0.83 points at capture. Refresh 004b88a1 and the seven-day counts before choosing a track.",
+      "rationale": "Rocq leads by 2.47 points. Check the promotion of 004b88a1 and the outcome of 4e27c0e7 before relying on the new timing reference.",
       "hub": null
     },
     {
@@ -125,16 +125,16 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 47.9,
+      "priority": 47.36,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6846322022875897,
+        "momentum": 0.663114039817603,
         "tractability": 0.5641509433962264,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 10,
+        "subs_7d": 9,
         "accept_rate": 0.37735849056603776,
         "untouched_tracks": 0,
         "contributors": 0,
@@ -202,7 +202,7 @@
         },
         "race_ratio": 0.81
       },
-      "rationale": "Use the new Lean reference from fd932030. Recheck 02a3a196 and the age of the oldest recent filing before interpreting the narrow gap.",
+      "rationale": "The Lean record from fd932030 still stands. Recheck 02a3a196 and count the filings still in the seven-day window before comparing priorities.",
       "hub": null
     }
   ],
@@ -215,6 +215,6 @@
   "evaluator": {
     "pending_evaluation": 2,
     "pending_promotion": 0,
-    "note": "132 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
+    "note": "133 records on two selected tracks. One filing on each awaited evaluation. No promotion was pending. Score timing requires a published score timestamp. It cannot measure local verification delays."
   }
 }
