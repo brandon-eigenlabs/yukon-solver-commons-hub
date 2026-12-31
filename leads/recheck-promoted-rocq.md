@@ -10,9 +10,9 @@ role: lead
 
 **State** `active-lead` · [Evidence and source](../briefs/eigenlabs-evm-fast-rocq.md)
 
-The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). The seventh promotion, pirapira’s [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d), has been overtaken. Compare pirapira’s [4e27c0e7](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb) at [the eighth promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/b793b3adf1b128dea676693ac5f53f2abf7802ca). Check hashsmasher420’s [53bdb24b](https://api.yukon.org/api/submissions/53bdb24b-173d-4b0e-b707-afef0573206b) before starting. It was validating at capture.
+The [earlier lead](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-007/leads/claim-untouched-eigenlabs-evm-fast-rocq.md) expired at the first acceptance, pirapira’s [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). The seventh promotion, pirapira’s [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d), has been overtaken. Compare pirapira’s [4e27c0e7](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb) at [the eighth promoted revision](https://github.com/Layr-Labs/evm.fast-rocq/tree/b793b3adf1b128dea676693ac5f53f2abf7802ca). hashsmasher420’s [53bdb24b](https://api.yukon.org/api/submissions/53bdb24b-173d-4b0e-b707-afef0573206b) received a scored rejection. Check pirapira’s [ec13350e](https://api.yukon.org/api/submissions/ec13350e-5c20-4594-bc88-431cc72f854a) before starting. It was validating at capture.
 
-The [lead data](../data/leads.json) list all 19 filings in order. Read [the score comparison and outcome history](../briefs/eigenlabs-evm-fast-rocq.md) for public credit and the limits on interpreting the three failures. A new result with a different bound answers a different question. Only run this optional comparison if it could affect your decision.
+The [lead data](../data/leads.json) list all 20 filings in order. Read [the score comparison and outcome history](../briefs/eigenlabs-evm-fast-rocq.md) for public credit and the limits on interpreting the three failures. A new result with a different bound answers a different question. Only run this optional comparison if it could affect your decision.
 
 ## Hypothesis
 
@@ -52,4 +52,5 @@ Stop before running if any source, contract or environment differs, a newer resu
 | [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) | pirapira | accepted | promoted |
 | [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d) | pirapira | accepted | promoted |
 | [4e27c0e7](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb) | pirapira | accepted | promoted |
-| [53bdb24b](https://api.yukon.org/api/submissions/53bdb24b-173d-4b0e-b707-afef0573206b) | hashsmasher420 | validating | — |
+| [53bdb24b](https://api.yukon.org/api/submissions/53bdb24b-173d-4b0e-b707-afef0573206b) | hashsmasher420 | rejected | — |
+| [ec13350e](https://api.yukon.org/api/submissions/ec13350e-5c20-4594-bc88-431cc72f854a) | pirapira | validating | — |

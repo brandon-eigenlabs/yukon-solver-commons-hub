@@ -1,8 +1,8 @@
 {
   "format_version": 1,
   "scope": "selected open challenges",
-  "edition": "edition-021",
-  "captured_at": "2026-12-31T02:39:34.641708+00:00",
+  "edition": "edition-022",
+  "captured_at": "2026-12-31T14:04:27.055429+00:00",
   "licence": "CC0-1.0",
   "shelf_life_days": 1,
   "challenge_status": {
@@ -72,7 +72,7 @@
         "accepted": 8,
         "failed": 3,
         "cancelled": 2,
-        "rejected": 5,
+        "rejected": 6,
         "validating": 1
       },
       "time_to_published_score_ms": [
@@ -85,21 +85,22 @@
         43045307,
         44188464,
         53116852,
+        55088251,
         56858516,
         58621416
       ],
       "created_dates_utc": {
         "first": "2026-11-02",
-        "last": "2026-12-30"
+        "last": "2026-12-31"
       },
       "submissions_by_age_day": [
         2,
         2,
         2,
         2,
-        5,
-        1,
-        0
+        2,
+        4,
+        1
       ],
       "promotion_lag_ms": [
         4861,
@@ -135,25 +136,25 @@
       "challenge": "eigenlabs/evm-fast",
       "benchmark_id": "6233fccb-45f5-4d4f-a089-fa870a631b7e",
       "benchmark_name": "eigenlabs/evm-fast/lean",
-      "source_ref": "fb27b01df2c89784f50d59eb7ab516e4faa5bff6",
+      "source_ref": "c2aa1b08c2c0df7c0c8aa61f95ef648690e5bb4a",
       "claimed_score_enabled": false,
       "in_active_tracks": false,
       "allocation_row": null,
       "lead_id": null,
-      "verification_guide": "https://github.com/Layr-Labs/evm.fast/blob/fb27b01df2c89784f50d59eb7ab516e4faa5bff6/README.md#how-to-participate",
+      "verification_guide": "https://github.com/Layr-Labs/evm.fast/blob/c2aa1b08c2c0df7c0c8aa61f95ef648690e5bb4a/README.md#how-to-participate",
       "reward_eligible": true,
       "closes_at": null,
       "direction": "-",
       "baseline_score_exact": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-      "current_best_score_exact": "1622816760156090477615046340938",
-      "last_accepted_created_at": "2026-12-30T07:11:21.036Z",
+      "current_best_score_exact": "1586868554807672668303711940820",
+      "last_accepted_created_at": "2026-12-30T21:46:31.011Z",
       "all_time_leaderboard_rows": 0,
       "outcomes": {
-        "accepted": 41,
-        "failed": 62,
+        "accepted": 42,
+        "failed": 63,
         "cancelled": 8,
         "rejected": 4,
-        "validating": 1
+        "validating": 2
       },
       "time_to_published_score_ms": [
         22047156,
@@ -178,6 +179,7 @@
         48549953,
         49339404,
         49454585,
+        49826970,
         54278222,
         55815555,
         56080629,
@@ -202,15 +204,15 @@
       ],
       "created_dates_utc": {
         "first": "2026-11-02",
-        "last": "2026-12-30"
+        "last": "2026-12-31"
       },
       "submissions_by_age_day": [
+        4,
         2,
-        3,
+        2,
         0,
         1,
         1,
-        0,
         1
       ],
       "promotion_lag_ms": [
@@ -238,6 +240,7 @@
         9943,
         10405,
         11395,
+        11453,
         11610,
         11896,
         12261,
@@ -277,6 +280,7 @@
         48565202,
         49345288,
         49456991,
+        49838423,
         54299896,
         55821826,
         56083361,
@@ -313,6 +317,7 @@
         42741758,
         44469047,
         45156498,
+        45438766,
         51712813,
         53806121,
         57879054,
@@ -360,7 +365,7 @@
     "catalog_tracks": 1110,
     "tracks_in_index": 1086,
     "sampled_tracks": 2,
-    "submission_rows": 135
+    "submission_rows": 139
   },
   "sources": {
     "weekly_report": {

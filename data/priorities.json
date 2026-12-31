@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-31T02:39:34.641708+00:00",
+  "captured_at": "2026-12-31T14:04:27.055429+00:00",
   "reward_week": {
     "starts_on": "2026-12-25",
     "ends_on": "2026-12-31",
@@ -39,17 +39,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 50.65,
+      "priority": 50.02,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.7260646721053658,
-        "tractability": 0.6499999999999999,
+        "momentum": 0.7172500210693364,
+        "tractability": 0.6294117647058823,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 14,
-        "accept_rate": 0.5,
+        "subs_7d": 15,
+        "accept_rate": 0.47058823529411764,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -69,10 +69,10 @@
         "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 11.359,
+          "median": 11.658,
           "p90": 15.794,
           "max": 16.284,
-          "n": 11
+          "n": 12
         },
         "promotion_lag_hours": {
           "median": 0.002,
@@ -116,7 +116,7 @@
         },
         "race_ratio": 0.74
       },
-      "rationale": "Rocq leads by 3.42 displayed points. Use the eighth promotion for the timing comparison and check whether 53bdb24b has settled.",
+      "rationale": "Rocq leads this two-track comparison by 1.70 points. The scored rejection left the bound unchanged. Check the outstanding filing and the next reward week.",
       "hub": null
     },
     {
@@ -126,17 +126,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 47.23,
+      "priority": 48.32,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6547792707156128,
-        "tractability": 0.5682242990654205,
+        "momentum": 0.6970419526157916,
+        "tractability": 0.5697247706422018,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 8,
-        "accept_rate": 0.38317757009345793,
+        "subs_7d": 11,
+        "accept_rate": 0.3853211009174312,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -153,31 +153,31 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 1,
+        "pending_evaluation": 2,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 13.737,
+          "median": 13.789,
           "p90": 18.856,
           "max": 19.726,
-          "n": 43
+          "n": 44
         },
         "promotion_lag_hours": {
-          "median": 0.002,
+          "median": 0.003,
           "p90": 0.006,
           "max": 4.606,
-          "n": 41
+          "n": 42
         },
         "time_to_land_hours": {
-          "median": 15.083,
+          "median": 14.464,
           "p90": 18.859,
           "max": 19.727,
-          "n": 41
+          "n": 42
         },
         "inter_promotion_interval_hours": {
-          "median": 17.946,
+          "median": 17.71,
           "p90": 58.594,
           "max": 124.181,
-          "n": 40
+          "n": 41
         }
       },
       "signals": {
@@ -201,9 +201,9 @@
           "suspected": true,
           "claimed_score_max": "6044973859651345882703573206782223293732725929736841959225910481421561042065981494430298751748259825628032400704160420"
         },
-        "race_ratio": 0.84
+        "race_ratio": 0.82
       },
-      "rationale": "The new Lean bound improves on fd932030 despite a longer verification. Check the promotion of 02a3a196 and the verdict for 7a3babd8 before timing a rerun.",
+      "rationale": "The 42nd promotion lowered the Lean bound and cut verification time. Check both pending filings before relying on this target.",
       "hub": null
     }
   ],
@@ -214,8 +214,8 @@
     "untouched_total": 0
   },
   "evaluator": {
-    "pending_evaluation": 2,
+    "pending_evaluation": 3,
     "pending_promotion": 0,
-    "note": "135 filings on two selected tracks. One Rocq and one Lean filing awaited evaluation. No promotion was pending. Published score timestamps measure elapsed time after filing. They cannot measure local verification delays."
+    "note": "139 filings on two selected tracks. One Rocq filing and two Lean filings awaited evaluation. No promotion was pending. Published score timestamps measure elapsed time after filing. They cannot measure local verification delays."
   }
 }

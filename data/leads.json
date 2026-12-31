@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "yukon/solver-guide",
-  "as_of": "2026-12-31T02:39:34Z",
+  "as_of": "2026-12-31T14:04:27Z",
   "licence": "CC0-1.0",
   "leads": [
     {
@@ -32,7 +32,8 @@
         "b181faf6-a35c-4a5b-963c-e46265c1ae06",
         "004b88a1-804f-423c-859f-9961b7c71e8d",
         "4e27c0e7-039d-4341-87ed-0dd7cd0836eb",
-        "53bdb24b-173d-4b0e-b707-afef0573206b"
+        "53bdb24b-173d-4b0e-b707-afef0573206b",
+        "ec13350e-5c20-4594-bc88-431cc72f854a"
       ],
       "concepts": []
     }

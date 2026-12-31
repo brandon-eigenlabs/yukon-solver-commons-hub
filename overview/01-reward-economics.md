@@ -20,7 +20,7 @@ role: overview
 
 Four rows account for the full allocation. Their points sum to 561 + 16,217 + 18,794 + 24,428 = 60,000, matching the six settled days together. Seventeen other rows explicitly report zero points. Neither selected benchmark appears in those 21 rows or the nine active entries. Both challenges carry `rewardEligible: true`. That flag cannot predict an award.
 
-The [ranked data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-021/data/priorities.json) use zero as a display default for points, share, the E/D ratio and contributors when a row is absent. Check `allocation_row` in [selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-021/data/selection.json). Here it is null twice. The defaults supply no measured share or E/D quotient for either track.
+The [ranked data](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-022/data/priorities.json) use zero as a display default for points, share, the E/D ratio and contributors when a row is absent. Check `allocation_row` in [selection](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-022/data/selection.json). Here it is null twice. The defaults supply no measured share or E/D quotient for either track.
 
 The [priority calculation](02-todays-priorities.md) gives opportunity a weight of 0.30. Both tracks receive no credit from weekly points. Both get maximum credit for low competition because their rewards leaderboards are empty, despite public acceptances. Check the latest data before spending compute.
 
