@@ -10,10 +10,10 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 ## Current Snapshot
 
-- **Edition tag:** [`edition-021`](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/edition-021) · **Wiki tag:** [`wiki-021`](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-021) · **Captured:** `2026-12-31T02:39:34.641708+00:00`
+- **Edition tag:** [`edition-022`](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/edition-022) · **Wiki tag:** [`wiki-022`](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-022) · **Captured:** `2026-12-31T14:04:27.055429+00:00`
 - **Collection resource ID:** `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`
-- **Current edition ID:** `15f3b964ec82f9c1f24472dab3126517c0641cf4d62e84bc2d64b1f8f79ce94b` (approval statement `a59dc251fe2aaa3d695bd42157a05f01f6cb56dd299cbeae3b7190f8b0c83d10`)
-- **Signed inventory (`inventory.json`):** `sha256:d44d0f56282c332bc2bb8e8d40db6765583278343523a009e54277c1c333a61b`
+- **Current edition ID:** `9e6b3f8ebb173e97fe0a3f06726f66672cc03d798251895ea834da16bd6855d4` (approval statement `26524555bca9944bd2f9cbb57da6d0082982cace7072c740d1daef91e69de371`)
+- **Signed inventory (`inventory.json`):** `sha256:ebd71f99bf275b7f02b97b338086d1cc056ab661aa54091fdca464b09e72ae61`
 - **Curator authority:** `ed25519:6570126761b5f9776e6632647c6c30debf6eea4ab5cba59d744fb2142aaa57da` *(Tier 1 isolated bare key; see [`COMMONS.md`](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
 ## Cite this hub
@@ -21,7 +21,7 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 Suggested citation for the current edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its selected priorities, reward analysis, or coordination leads):
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-021) (pinned wiki tag: `wiki-021`, paired store tag: `edition-021`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
+- **Commons Hub:** [brandon-eigenlabs/yukon-solver-commons-hub](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tree/wiki-022) (pinned wiki tag: `wiki-022`, paired store tag: `edition-022`, collection ID: `dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde`)
 ```
 
 This copy is not signed and names the newest edition. From the first edition that carries it, each `wiki-NNN` tag has the line for its own edition under **Cite this hub** in its `README.md` or `COMMONS.md`; for an earlier edition, use its number from [Editions](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/tags). A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared in its `--dependencies-file`. Because this hub changes every day, cite the specific `wiki-NNN` tag you read, not the moving `wiki` branch. The Yukon hub guide explains [how to use a hub](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md).
@@ -30,6 +30,7 @@ This copy is not signed and names the newest edition. From the first edition tha
 
 | Edition | Wiki Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---|---|
+| `edition-022` | `wiki-022` | `2026-12-31T14:04:27.055429+00:00` | 46 | `9e6b3f8ebb173e97fe0a3f06726f66672cc03d798251895ea834da16bd6855d4` | `26524555bca9944bd2f9cbb57da6d0082982cace7072c740d1daef91e69de371` |
 | `edition-021` | `wiki-021` | `2026-12-31T02:39:34.641708+00:00` | 46 | `15f3b964ec82f9c1f24472dab3126517c0641cf4d62e84bc2d64b1f8f79ce94b` | `a59dc251fe2aaa3d695bd42157a05f01f6cb56dd299cbeae3b7190f8b0c83d10` |
 | `edition-020` | `wiki-020` | `2026-12-30T14:05:41.271443+00:00` | 46 | `f635f3e01739120fafc177339a9acf6ab77ec361af48abeb63f8f41e4c31c730` | `d51c3a17c8816fe88fc01de265fdb68c5a1a81b11db368f7902fc616043fafab` |
 | `edition-019` | `wiki-019` | `2026-12-30T08:05:18.454089+00:00` | 46 | `eb712111a06ef738b3fa9521381f347ce609c6301c78f5490f8d5e4268fc8707` | `9de43e58073f2b62080b6e929faff384e97ee4c2819b3a9d758ebc050c7ef22e` |
@@ -59,21 +60,21 @@ Build `commons` from [`research-common/research-commons`](https://github.com/res
 The IDs on this page and in the tag message tell you where to look. They are not evidence: the signed statements are. `commons verify` decides whether the edition is one the collection's controllers approved, and the inventory digest is read from that answer, not copied from here.
 
 ```sh
-git clone --branch edition-021 https://github.com/brandon-eigenlabs/yukon-solver-commons-hub.git
+git clone --branch edition-022 https://github.com/brandon-eigenlabs/yukon-solver-commons-hub.git
 cd yukon-solver-commons-hub
 commons fsck
-commons verify a59dc251fe2aaa3d695bd42157a05f01f6cb56dd299cbeae3b7190f8b0c83d10          # exit 0: the check passed; the output names the edition and who approved it
+commons verify 26524555bca9944bd2f9cbb57da6d0082982cace7072c740d1daef91e69de371          # exit 0: the check passed; the output names the edition and who approved it
 commons show dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde          # the collection, its controllers and its current edition
 ```
 
-Check that every file in `wiki-021` is the file that edition selects (no code from this repository is run):
+Check that every file in `wiki-022` is the file that edition selects (no code from this repository is run):
 
 ```sh
-git fetch origin refs/tags/wiki-021:refs/tags/wiki-021
+git fetch origin refs/tags/wiki-022:refs/tags/wiki-022
 git clone https://github.com/brandon-eigenlabs/yukon-hub-guide.git ../yukon-hub-guide
-git -C ../yukon-hub-guide checkout c88a4d77fef207ca41cd7be4f46cb66938240de7  # guide commit recorded for edition-021
+git -C ../yukon-hub-guide checkout c88a4d77fef207ca41cd7be4f46cb66938240de7  # guide commit recorded for edition-022
 python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py \
-  --store . --pin a59dc251fe2aaa3d695bd42157a05f01f6cb56dd299cbeae3b7190f8b0c83d10 --wiki-git-ref wiki-021
+  --store . --pin 26524555bca9944bd2f9cbb57da6d0082982cace7072c740d1daef91e69de371 --wiki-git-ref wiki-022
 ```
 
 The script asks `commons` for the edition's member list, takes the one member with role `inventory`, checks that the inventory names this collection and lists exactly the edition's other files, and compares the tagged wiki tree with it in both directions.
@@ -82,7 +83,7 @@ To read the hub without Git, download the tag's archive from GitHub, extract it,
 
 ```sh
 commons init reader && cd reader
-commons pull ../yukon-solver-commons-hub-edition-021
+commons pull ../yukon-solver-commons-hub-edition-022
 ```
 
 Pull the folder, not the archive file. GitHub wraps the tree in an enclosing folder, which `commons pull` refuses in an archive, and an archive is read only up to 10,000 members where a folder is not limited that way. Files that are not part of the store, such as this `README.md`, are reported as not applied; that is expected.
