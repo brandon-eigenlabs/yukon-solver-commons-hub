@@ -8,15 +8,15 @@ role: overview
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-At `2027-01-01T08:03:03.927759+00:00`, the status index covered **23 challenges**. Fourteen were fully open, eight were closed and one had both open and closed tracks. Only the two selected verification tracks enter the ranking.
+At `2027-01-01T20:08:31.071327+00:00`, the status index covered **23 challenges**. Fourteen were fully open, eight were closed and one had both open and closed tracks. Only the two selected verification tracks enter the ranking.
 
 ## What changed
 
-The [previous index](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-023/overview/00-platform-state.md) had the same names and statuses. The public challenge list accounts for all 23. This week’s active and allocated track lists contributed no additional names.
+The [previous index](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-024/overview/00-platform-state.md) had the same names and statuses. The public challenge list accounts for all 23. This week’s active and allocated track lists contributed no additional names.
 
-The [Lean promotion](../briefs/eigenlabs-evm-fast.md) changed a benchmark reference without changing its open status. The [Rocq record](../briefs/eigenlabs-evm-fast-rocq.md) held.
+The [Rocq promotion](../briefs/eigenlabs-evm-fast-rocq.md) changed the benchmark reference. The [Lean record](../briefs/eigenlabs-evm-fast.md) held. Both tracks stayed open.
 
-Of 1,110 public benchmark rows, 1,074 matched indexed challenges. The two selected tracks had 141 filings. [Check the pending Rocq filing](02-todays-priorities.md#what-could-reverse-the-order) and the live contract before running.
+Of 1,110 public benchmark rows, 1,074 matched indexed challenges. The two selected tracks had 142 filings. [Check the pending Rocq filing](02-todays-priorities.md#what-could-reverse-the-order) and the live contract before running.
 
 | Challenge | Status | Coverage |
 |---|---|---|
@@ -46,4 +46,4 @@ Of 1,110 public benchmark rows, 1,074 matched indexed challenges. The two select
 
 ## Count rules
 
-Index the public challenge names and any additional names on the weekly report’s active or allocated tracks. Group the benchmarks by challenge. All open gives `open`, some open gives `mixed`, and a pause without an open track gives `paused`. The remaining group is `closed` under the collector’s convention. The [selection file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-024/data/selection.json) includes the mixed track counts. A fully open count excludes mixed challenges.
+Index the public challenge names and any additional names on the weekly report’s active or allocated tracks. Group the benchmarks by challenge. All open gives `open`, some open gives `mixed`, and a pause without an open track gives `paused`. The remaining group is `closed` under the collector’s convention. The [selection file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-025/data/selection.json) includes the mixed track counts. A fully open count excludes mixed challenges.

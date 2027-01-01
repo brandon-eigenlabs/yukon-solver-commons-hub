@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2027-01-01T08:03:03.927759+00:00",
+  "captured_at": "2027-01-01T20:08:31.071327+00:00",
   "reward_week": {
     "starts_on": "2027-01-01",
     "ends_on": "2027-01-07",
@@ -30,17 +30,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 49.4,
+      "priority": 50.75,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.7070567726724724,
-        "tractability": 0.611111111111111,
+        "momentum": 0.7447614436738321,
+        "tractability": 0.631578947368421,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
         "subs_7d": 17,
-        "accept_rate": 0.4444444444444444,
+        "accept_rate": 0.47368421052631576,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -60,28 +60,28 @@
         "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 11.658,
-          "p90": 15.794,
-          "max": 16.284,
-          "n": 12
+          "median": 11.957,
+          "p90": 16.284,
+          "max": 17.96,
+          "n": 13
         },
         "promotion_lag_hours": {
           "median": 0.002,
           "p90": 0.003,
           "max": 0.003,
-          "n": 8
+          "n": 9
         },
         "time_to_land_hours": {
-          "median": 12.117,
-          "p90": 16.285,
-          "max": 16.285,
-          "n": 8
+          "median": 12.276,
+          "p90": 17.963,
+          "max": 17.963,
+          "n": 9
         },
         "inter_promotion_interval_hours": {
-          "median": 16.397,
-          "p90": 25.749,
-          "max": 25.749,
-          "n": 7
+          "median": 18.442,
+          "p90": 39.893,
+          "max": 39.893,
+          "n": 8
         }
       },
       "signals": {
@@ -105,9 +105,9 @@
           "suspected": true,
           "claimed_score_max": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         },
-        "race_ratio": 0.74
+        "race_ratio": 0.67
       },
-      "rationale": "Rocq leads by 1.34 points at capture. One filing still awaited evaluation. Check the current bound and record holder before comparing times.",
+      "rationale": "Rocq leads this pair by 3.14 priority points. Its ninth promotion cut the step bound by 92.42% despite a longer verification. Check the new bound and the pending verdict first.",
       "hub": null
     },
     {
@@ -117,10 +117,10 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 48.06,
+      "priority": 47.61,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6803932950749233,
+        "momentum": 0.6624542411713636,
         "tractability": 0.5774774774774775,
         "fit": 0.8,
         "urgency": 0.0
@@ -194,7 +194,7 @@
         },
         "race_ratio": 0.83
       },
-      "rationale": "staccDOTsol lowered the Lean bound by 44.64% while verification took longer. Check the exact bound first. Time breaks an eligible tie.",
+      "rationale": "The Lean target held. Check the bound before comparing times at equal K. Both choices remain subject to a fresh read before submission.",
       "hub": null
     }
   ],
@@ -207,6 +207,6 @@
   "evaluator": {
     "pending_evaluation": 1,
     "pending_promotion": 0,
-    "note": "One of 141 filings on the two selected tracks awaited evaluation, on Rocq. No promotion was pending. Latency here measures time from filing to a published score. It excludes local testing."
+    "note": "One of 142 filings on the two selected tracks awaited evaluation, on Rocq. No promotion was pending. Latency here measures time from filing to a published score. It excludes local testing."
   }
 }
