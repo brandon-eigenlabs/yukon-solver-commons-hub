@@ -1,23 +1,16 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2026-12-31T14:04:27.055429+00:00",
+  "captured_at": "2027-01-01T02:28:53.394741+00:00",
   "reward_week": {
-    "starts_on": "2026-12-25",
-    "ends_on": "2026-12-31",
+    "starts_on": "2027-01-01",
+    "ends_on": "2027-01-07",
     "policy": "daily-lifetime:1",
     "status": "provisional",
-    "settled_days": [
-      "2026-12-25",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30"
-    ],
+    "settled_days": [],
     "point_pool": "70000",
-    "allocated_points": "60000",
-    "unallocated_points": "10000"
+    "allocated_points": "0",
+    "unallocated_points": "70000"
   },
   "method": {
     "weights": {
@@ -27,9 +20,7 @@
       "fit": 0.15,
       "urgency": 0.1
     },
-    "reward_model": "The provisional weekly report includes six settled days and 21 rows. Neither selected track appears in those rows or in the nine active tracks. Use the selection data to distinguish absent rows from the 17 reported zeros. Ranking and coordination cover two open verification challenges.",
-    "competition_input": "Compute 0.25 × (1 − min(leaderboard rows / 30, 1)) using the all-time rewards leaderboard size. Both lists returned zero rows despite accepted results on both tracks. The activity field records the number of solvers as unknown. Test the assumption in the priorities overview.",
-    "claim_precision": "For each track compare historical claims over all outcomes. For this sample use the decimal text in claimedScoreExact when its binary64 value rounded to 15 significant digits matches claimedScore. Otherwise a number without companion text supplies only its reported precision. Claims have no weight in priority."
+    "reward_model": "The provisional week has seven active entries and no allocation rows or settled days. Neither selected verification track is in that active list. The displayed zeros are defaults. No track was assigned zero points by the report. Check again after settlement."
   },
   "ranked": [
     {
@@ -39,17 +30,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 50.02,
+      "priority": 49.59,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.7172500210693364,
-        "tractability": 0.6294117647058823,
+        "momentum": 0.7147577066184349,
+        "tractability": 0.611111111111111,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 15,
-        "accept_rate": 0.47058823529411764,
+        "subs_7d": 17,
+        "accept_rate": 0.4444444444444444,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -116,7 +107,7 @@
         },
         "race_ratio": 0.74
       },
-      "rationale": "Rocq leads this two-track comparison by 1.70 points. The scored rejection left the bound unchanged. Check the outstanding filing and the next reward week.",
+      "rationale": "Rocq leads by 1.39 points at capture. One earlier filing failed, one new filing was cancelled and one was still validating. Check the current bound and the record holder before comparing times.",
       "hub": null
     },
     {
@@ -126,17 +117,17 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 48.32,
+      "priority": 48.2,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6970419526157916,
-        "tractability": 0.5697247706422018,
+        "momentum": 0.6888973880325344,
+        "tractability": 0.5736363636363636,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 11,
-        "accept_rate": 0.3853211009174312,
+        "subs_7d": 10,
+        "accept_rate": 0.39090909090909093,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -153,31 +144,31 @@
         ]
       },
       "evaluator": {
-        "pending_evaluation": 2,
+        "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 13.789,
+          "median": 13.841,
           "p90": 18.856,
           "max": 19.726,
-          "n": 44
+          "n": 45
         },
         "promotion_lag_hours": {
-          "median": 0.003,
+          "median": 0.002,
           "p90": 0.006,
           "max": 4.606,
-          "n": 42
+          "n": 43
         },
         "time_to_land_hours": {
-          "median": 14.464,
+          "median": 14.105,
           "p90": 18.859,
           "max": 19.727,
-          "n": 42
+          "n": 43
         },
         "inter_promotion_interval_hours": {
-          "median": 17.71,
+          "median": 17.597,
           "p90": 58.594,
           "max": 124.181,
-          "n": 41
+          "n": 42
         }
       },
       "signals": {
@@ -201,9 +192,9 @@
           "suspected": true,
           "claimed_score_max": "6044973859651345882703573206782223293732725929736841959225910481421561042065981494430298751748259825628032400704160420"
         },
-        "race_ratio": 0.82
+        "race_ratio": 0.8
       },
-      "rationale": "The 42nd promotion lowered the Lean bound and cut verification time. Check both pending filings before relying on this target.",
+      "rationale": "GumbiiDigital lowered the promoted bound. One Lean filing was still validating. Recheck that outcome and the recent activity window before choosing a starting point.",
       "hub": null
     }
   ],
@@ -214,8 +205,8 @@
     "untouched_total": 0
   },
   "evaluator": {
-    "pending_evaluation": 3,
+    "pending_evaluation": 2,
     "pending_promotion": 0,
-    "note": "139 filings on two selected tracks. One Rocq filing and two Lean filings awaited evaluation. No promotion was pending. Published score timestamps measure elapsed time after filing. They cannot measure local verification delays."
+    "note": "141 filings on two selected tracks. One Rocq filing and one Lean filing awaited evaluation. No promotion was pending. Only published scores contribute to the latency measure. It does not include the time spent checking a solution locally."
   }
 }
