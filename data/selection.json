@@ -1,8 +1,8 @@
 {
   "format_version": 1,
   "scope": "selected open challenges",
-  "edition": "edition-023",
-  "captured_at": "2027-01-01T02:28:53.394741+00:00",
+  "edition": "edition-024",
+  "captured_at": "2027-01-01T08:03:03.927759+00:00",
   "licence": "CC0-1.0",
   "shelf_life_days": 1,
   "challenge_status": {
@@ -82,13 +82,13 @@
         "last": "2027-01-01"
       },
       "submissions_by_age_day": [
+        2,
+        3,
+        1,
         3,
         2,
-        2,
-        2,
-        2,
-        5,
-        1
+        3,
+        3
       ],
       "promotion_lag_ms": [
         4861,
@@ -124,25 +124,25 @@
       "challenge": "eigenlabs/evm-fast",
       "benchmark_id": "6233fccb-45f5-4d4f-a089-fa870a631b7e",
       "benchmark_name": "eigenlabs/evm-fast/lean",
-      "source_ref": "9c3d7f18b022691d499e63d532f0278da0be174b",
+      "source_ref": "38e87f0c722273ac27a10e111687621305f70eaf",
       "claimed_score_enabled": false,
       "in_active_tracks": false,
       "allocation_row": null,
       "lead_id": null,
-      "verification_guide": "https://github.com/Layr-Labs/evm.fast/blob/9c3d7f18b022691d499e63d532f0278da0be174b/README.md#how-to-participate",
+      "verification_guide": "https://github.com/Layr-Labs/evm.fast/blob/38e87f0c722273ac27a10e111687621305f70eaf/README.md#how-to-participate",
       "reward_eligible": true,
       "closes_at": null,
       "direction": "-",
       "baseline_score_exact": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-      "current_best_score_exact": "1509657025934257109544495140832",
-      "last_accepted_created_at": "2026-12-31T12:13:36.435Z",
+      "current_best_score_exact": "835808435507627750259159660934",
+      "last_accepted_created_at": "2026-12-31T12:16:07.592Z",
       "all_time_leaderboard_rows": 0,
       "outcomes": {
-        "accepted": 43,
+        "accepted": 44,
         "failed": 63,
         "cancelled": 8,
         "rejected": 4,
-        "validating": 1
+        "validating": 0
       },
       "time_to_published_score_ms": [
         22047156,
@@ -176,6 +176,7 @@
         56251946,
         56722938,
         56898237,
+        56899891,
         64425937,
         64547431,
         65396835,
@@ -196,10 +197,10 @@
         "last": "2026-12-31"
       },
       "submissions_by_age_day": [
-        3,
         2,
-        3,
-        0,
+        2,
+        2,
+        2,
         1,
         1,
         0
@@ -229,6 +230,7 @@
         8543,
         9943,
         10405,
+        10746,
         11395,
         11453,
         11610,
@@ -279,6 +281,7 @@
         56266723,
         56736754,
         56909632,
+        56910637,
         64433577,
         64554240,
         64772826,
@@ -298,6 +301,7 @@
         172129,
         5751277,
         6032413,
+        6281998,
         18472054,
         19668755,
         25745781,

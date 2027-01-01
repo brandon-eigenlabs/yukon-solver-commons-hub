@@ -1,27 +1,27 @@
 {
-  "captured_at": "2027-01-01T02:28:53.394741+00:00",
+  "captured_at": "2027-01-01T08:03:03.927759+00:00",
   "challenge": "yukon/solver-guide",
   "collection": "dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde",
   "files": [
     {
-      "content": "sha256:f2854ae0bb71154e603752a214bb615dc88de2aa87e13ed5e1bde48dafb44f69",
+      "content": "sha256:22d318c4b2b4d7ae02c19c0e4d724eca6f51556092dacdb204e6287a61c73387",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 9926,
-      "supersedes": "sha256:1c734763e4b62bbc5ecc33797938c64d2ec7bcda82016c28eb33e2a395dee0ba",
+      "size": 9642,
+      "supersedes": "sha256:f2854ae0bb71154e603752a214bb615dc88de2aa87e13ed5e1bde48dafb44f69",
       "title": "COMMONS.md: Yukon Solver Guide (`yukon/solver-guide`)",
       "type": "report"
     },
     {
-      "content": "sha256:735645a5d63e58a9154c52623e71553255c9fc8bb45c9e5a03ee21320ac26d4e",
+      "content": "sha256:8e8e5812fcb58fce470ec4f2b244f4b1647cff84d5592146e754f2ff711d37f9",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 2517,
-      "supersedes": "sha256:5e6c51492ce461b66fb411f0214aec1c7ff24361e2c7f06d3eba4453fecc7557",
+      "size": 2375,
+      "supersedes": "sha256:735645a5d63e58a9154c52623e71553255c9fc8bb45c9e5a03ee21320ac26d4e",
       "title": "Yukon Solver Guide",
       "type": "synthesis"
     },
@@ -86,24 +86,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:5fab38c71d9456c03744c5d1d0a7ffe5695a34be6061cb378e0d15b7fcda145f",
+      "content": "sha256:4efcfcf75d53d545be8ab06e6cc215f1cc46dffed8209f5f3f9ecde7e59d4f82",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "briefs/eigenlabs-evm-fast-rocq.md",
       "role": "report",
-      "size": 9848,
-      "supersedes": "sha256:603d3ee8dab62d4a40e0109b6aabbcaac28272654fb1557923ab7133b6a78839",
+      "size": 10017,
+      "supersedes": "sha256:5fab38c71d9456c03744c5d1d0a7ffe5695a34be6061cb378e0d15b7fcda145f",
       "title": "Brief for eigenlabs/evm-fast-rocq",
       "type": "synthesis"
     },
     {
-      "content": "sha256:5b7cfd5d8188d7ba9cf09920a044b64d50515cb1bfef5f7f611c073d9d05ad4f",
+      "content": "sha256:414a919a6c8cfd73d1d952256905a875e46f6cfb7068a83d5f904ddd7dbd7631",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "briefs/eigenlabs-evm-fast.md",
       "role": "report",
-      "size": 10380,
-      "supersedes": "sha256:30176c1f396ccfce53e90ad9e53352fd9dd895a5adf671a84e87bed8383d4c49",
+      "size": 10819,
+      "supersedes": "sha256:5b7cfd5d8188d7ba9cf09920a044b64d50515cb1bfef5f7f611c073d9d05ad4f",
       "title": "Brief for eigenlabs/evm-fast",
       "type": "synthesis"
     },
@@ -184,7 +184,6 @@
       "path": "briefs/eigenlabs-tpow-gpu-pow.md",
       "role": "report",
       "size": 432,
-      "supersedes": "sha256:66f45d88f369f492ac5542372a45dc52b455292244b70711f1a77917afdb61ff",
       "title": "Brief for eigenlabs/tpow-gpu-pow",
       "type": "synthesis"
     },
@@ -259,47 +258,47 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:c39c8c6c993bac648fd26952fa3a292d3a89c4e29cffaa1f5f2341aadaf1bfff",
+      "content": "sha256:a8431c7b6ab0327b8b959f024cb77aaad2e8379cf9160eb4884793edf24d7586",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
       "size": 2804,
-      "supersedes": "sha256:bca53dc4941fcaa3b57de7d574a7cf5d206a17a2e2c60508e8ec97b2c0aac644",
+      "supersedes": "sha256:c39c8c6c993bac648fd26952fa3a292d3a89c4e29cffaa1f5f2341aadaf1bfff",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:c3623bddfaa9d0be08fe15f677f7ec08a9276e8fd706d7140d366cd7db71c067",
+      "content": "sha256:1d550839f7a9b5d45512821886d2fe97cc28ec06aba73f9f00879fb5d3c2f302",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/priorities.json",
       "role": "frontier-data",
-      "size": 6181,
-      "supersedes": "sha256:c413f81d942d7a50374d51001d3994e40f44450a81a8bba8cc8102ff9621a598",
+      "size": 6047,
+      "supersedes": "sha256:c3623bddfaa9d0be08fe15f677f7ec08a9276e8fd706d7140d366cd7db71c067",
       "title": "priorities.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:946d1d4d00d20b36225b1ebd9e145ccf0d56056c85089bfee2ffab02950f39f3",
+      "content": "sha256:4d3adfe4b34bc3039d53c89fd3444e085db46308d6e24fe0c4d3c30f1fc36164",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/selection.json",
       "role": "frontier-data",
-      "size": 10335,
-      "supersedes": "sha256:27303f013f39824e9cb7b2ae8a75b878b9bec677feb655fea66a38df0294c054",
+      "size": 10402,
+      "supersedes": "sha256:946d1d4d00d20b36225b1ebd9e145ccf0d56056c85089bfee2ffab02950f39f3",
       "title": "selection.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:84107a60f1d992593cc65d57d2a24a37dc02c9c36314bfbf2f78520b2c3b3e68",
+      "content": "sha256:f8299ddd928f83fe226dfc86242af19f9427e4411d6174cfc787986808c36a88",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
       "size": 13988,
-      "supersedes": "sha256:4a3e19df496752aa8f728af1906576888bd746269d64b10b55dc260eb24d422f",
-      "title": "yukon/solver-guide Semantic Graph (edition-023)",
+      "supersedes": "sha256:84107a60f1d992593cc65d57d2a24a37dc02c9c36314bfbf2f78520b2c3b3e68",
+      "title": "yukon/solver-guide Semantic Graph (edition-024)",
       "type": "dataset"
     },
     {
@@ -309,46 +308,45 @@
       "path": "leads/recheck-promoted-rocq.md",
       "role": "lead",
       "size": 5790,
-      "supersedes": "sha256:0f06f5af85ac58bad3e36bb94ff6f59882889184c6bad2afb9734387225fcd78",
       "title": "Check the promoted Rocq reference before running again",
       "type": "synthesis"
     },
     {
-      "content": "sha256:2e5758c38dab8c74bbe261e2478352a5436e7c195763207a913ad9cedb6f4b81",
+      "content": "sha256:8d35e55baace217cf844980fa6bd68b78f4da5be68cfa3f2df70b32b5940ff9d",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/00-platform-state.md",
       "role": "overview",
-      "size": 4123,
-      "supersedes": "sha256:07b75f6ad341d1d92733dfd85ba3147942772bda112d89c684918297536ad4f8",
+      "size": 3860,
+      "supersedes": "sha256:2e5758c38dab8c74bbe261e2478352a5436e7c195763207a913ad9cedb6f4b81",
       "title": "Platform State",
       "type": "synthesis"
     },
     {
-      "content": "sha256:9dac67db5b290a7165a997fde1a2073917d03cc054028bd1381f8ba70adcdc48",
+      "content": "sha256:935d6e2990deb9241ff69be47242cbcbcb38da962cab523efdf33d5ff8ba8a69",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-reward-economics.md",
       "role": "overview",
-      "size": 2103,
-      "supersedes": "sha256:c72bcacdb89cf9b7e592a07220abb7d13929f338c7206bda13b5fb0f76e8da39",
+      "size": 2042,
+      "supersedes": "sha256:9dac67db5b290a7165a997fde1a2073917d03cc054028bd1381f8ba70adcdc48",
       "title": "Reward Economics",
       "type": "synthesis"
     },
     {
-      "content": "sha256:8725b58ecca575d8e3640986aa579b1903c3e59e69bb9e43f1a88d14e28cc282",
+      "content": "sha256:7298d8b558c49ba4cf1b468230ab1c620ac9957db773a6d230c498532c8137ee",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/02-todays-priorities.md",
       "role": "overview",
-      "size": 8496,
-      "supersedes": "sha256:2392f7c0f748a3b24773b233aaac6cc8dc4c1da31aa36013a605ad03883bf230",
+      "size": 8599,
+      "supersedes": "sha256:8725b58ecca575d8e3640986aa579b1903c3e59e69bb9e43f1a88d14e28cc282",
       "title": "Today's Priorities",
       "type": "synthesis"
     }
   ],
-  "prev_edition": "9e6b3f8ebb173e97fe0a3f06726f66672cc03d798251895ea834da16bd6855d4",
+  "prev_edition": "3ec92a423f860023bf92a2a13337ba5706cda15a0d0d1fbfba88cf1049249bf3",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-023"
+  "tag": "edition-024"
 }

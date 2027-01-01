@@ -8,7 +8,7 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 1 of 2 · priority 49.59**
+**Open · selection rank 1 of 2 · priority 49.40**
 
 **Use the eighth promotion.** pirapira’s [4e27c0e7](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb) became the [promoted reference](https://github.com/Layr-Labs/evm.fast-rocq/tree/b793b3adf1b128dea676693ac5f53f2abf7802ca) on 31 December. That record held. Recheck pirapira’s [766e3a58](https://api.yukon.org/api/submissions/766e3a58-da96-4d82-8c48-d6ad3c14c3ba), which was validating at capture.
 
@@ -39,7 +39,7 @@ The [baseline verifier result](https://github.com/Layr-Labs/evm.fast-rocq/blob/b
 
 ### What the public record establishes
 
-**Credit.** The [eighth declaration](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb/attribution), [seventh](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d/attribution) and [sixth](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06/attribution) all name [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863), [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) and [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758). The [fifth](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863/attribution) names the third and fourth. The [fourth](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758/attribution) names the third. Those twelve proposed additions were pending without verified edges. The eighth does not declare the seventh. All eight promotions came from pirapira. Neither the sequence of promotions nor a matching submitter establishes reuse. The [optional check](../leads/recheck-promoted-rocq.md) asks what another researcher can reproduce.
+**Credit.** The [eighth declaration](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb/attribution), [seventh](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d/attribution) and [sixth](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06/attribution) all name [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863), [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) and [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758). The [fifth](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863/attribution) names the third and fourth. The [fourth](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758/attribution) names the third. The [third](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893/attribution) names the second, 4e183c67. All thirteen proposed additions from the third through eighth promotions were pending without verified edges. The eighth does not declare the seventh. All eight promotions came from pirapira. Neither the sequence of promotions nor a matching submitter establishes reuse. The [optional check](../leads/recheck-promoted-rocq.md) asks what another researcher can reproduce.
 
 | Eighth promotion | UTC in December 2026 |
 |---|---|
@@ -58,4 +58,4 @@ The two historical claims have no exact companion in the listing. The larger num
 ### Evidence and limits
 
 - `eigenlabs/evm-fast-rocq/rocq` · `6d5b70a5-625e-4d9b-84ed-a6e0760ba928` · [Public submissions](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast-rocq/tree/b793b3adf1b128dea676693ac5f53f2abf7802ca)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2027-01-01T02:28:53.394741+00:00`. Zero is a display default. Check the latest listing before using compute.
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2027-01-01T08:03:03.927759+00:00`. Zero is a display default. Check the latest listing before using compute.
