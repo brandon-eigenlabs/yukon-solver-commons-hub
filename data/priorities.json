@@ -1,16 +1,18 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2027-01-01T20:08:31.071327+00:00",
+  "captured_at": "2027-01-02T02:00:09.889014+00:00",
   "reward_week": {
     "starts_on": "2027-01-01",
     "ends_on": "2027-01-07",
     "policy": "daily-lifetime:1",
     "status": "provisional",
-    "settled_days": [],
+    "settled_days": [
+      "2027-01-01"
+    ],
     "point_pool": "70000",
-    "allocated_points": "0",
-    "unallocated_points": "70000"
+    "allocated_points": "10000",
+    "unallocated_points": "60000"
   },
   "method": {
     "weights": {
@@ -20,7 +22,7 @@
       "fit": 0.15,
       "urgency": 0.1
     },
-    "reward_model": "The provisional week has seven active entries and no allocation rows or settled days. Neither selected verification track is in that active list. The displayed zeros are defaults. No track was assigned zero points by the report. Check again after settlement."
+    "reward_model": "One day has settled in a provisional week. Three of seven active tracks have positive points and four have explicit zeros. Eleven more rows have zero points on closed tracks. Neither selected track appears in either list. Its displayed zero is a default."
   },
   "ranked": [
     {
@@ -30,10 +32,10 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 50.75,
+      "priority": 50.53,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.7447614436738321,
+        "momentum": 0.7359459210145098,
         "tractability": 0.631578947368421,
         "fit": 0.8,
         "urgency": 0.0
@@ -107,7 +109,7 @@
         },
         "race_ratio": 0.67
       },
-      "rationale": "Rocq leads this pair by 3.14 priority points. Its ninth promotion cut the step bound by 92.42% despite a longer verification. Check the new bound and the pending verdict first.",
+      "rationale": "Rocq leads the two verification tracks by 3.13 priority points. One filing awaited a verdict. Its lead survives the tested changes to the clock and that verdict alone. Check the promoted bound and any new results before choosing a baseline.",
       "hub": null
     },
     {
@@ -117,10 +119,10 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 47.61,
+      "priority": 47.4,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6624542411713636,
+        "momentum": 0.6540754813445206,
         "tractability": 0.5774774774774775,
         "fit": 0.8,
         "urgency": 0.0
@@ -194,7 +196,7 @@
         },
         "race_ratio": 0.83
       },
-      "rationale": "The Lean target held. Check the bound before comparing times at equal K. Both choices remain subject to a fresh read before submission.",
+      "rationale": "The Lean target held. Neither track has an allocation row after the first day settled. Compare exact bounds before looking at equal-bound times.",
       "hub": null
     }
   ],

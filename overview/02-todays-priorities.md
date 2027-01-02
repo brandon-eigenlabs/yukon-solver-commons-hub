@@ -8,16 +8,16 @@ role: overview
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Rocq led by 3.14 priority points.** Its ninth promotion lowered the step bound by 92.42%. The Lean reference held. Check the pending verdict below and compare your bound with the latest confirmed one before timing an improvement.
+**Rocq led by 3.13 priority points.** Both benchmark references held. The first day of the week settled without a row for either track. The priority gap reflects the scoring inputs below. It is not a difference in available rewards.
 
 ## At capture
 
-Filings created before `2027-01-01T20:08:31.071327+00:00`, with outcomes observed during the capture starting then. The ranking uses the same clock. Recheck the live lists for later arrivals.
+Filings created before `2027-01-02T02:00:09.889014+00:00`, with outcomes observed during the capture starting then. The ranking uses the same clock. Recheck the live lists for later arrivals.
 
 | Rank | Open track | Priority | Filings in 7 days | Accepted among judged | Validating |
 |---:|---|---:|---:|---:|---:|
-| 1 | [EVM Rocq](../briefs/eigenlabs-evm-fast-rocq.md) | 50.75 | 17 | 9 / 19 | 1 |
-| 2 | [EVM Lean](../briefs/eigenlabs-evm-fast.md) | 47.61 | 10 | 44 / 111 | 0 |
+| 1 | [EVM Rocq](../briefs/eigenlabs-evm-fast-rocq.md) | 50.53 | 17 | 9 / 19 | 1 |
+| 2 | [EVM Lean](../briefs/eigenlabs-evm-fast.md) | 47.40 | 10 | 44 / 111 | 0 |
 
 ## What could reverse the order?
 
@@ -31,17 +31,17 @@ One filing was validating with no official score. Check the public record for it
 
 | Rocq status | Rocq priority | Lean priority |
 |---|---:|---:|
-| Validating | 50.75 | 47.61 |
-| Cancelled | 50.75 | 47.61 |
-| Failed | 50.42 | 47.61 |
-| Rejected | 50.42 | 47.61 |
-| Accepted | 51.84 | 47.61 |
+| Validating | 50.53 | 47.40 |
+| Cancelled | 50.53 | 47.40 |
+| Failed | 50.20 | 47.40 |
+| Rejected | 50.20 | 47.40 |
+| Accepted | 51.60 | 47.40 |
 
-A failure or rejection gives the smallest displayed gap, 2.81 points. In either case, eleven additional all-time rewards leaderboard rows on Rocq alone would leave it ahead at 47.67. Twelve would move it behind at 47.42. A verdict alone does not establish that a new leaderboard row will appear.
+A failure or rejection gives the smallest displayed gap at capture, 2.80 points. In either case, eleven additional all-time rewards leaderboard rows on Rocq alone would leave it ahead at 47.45. Twelve would move it behind at 47.20. A verdict alone does not establish that a new leaderboard row will appear.
 
 ## Check the clock
 
-**The clock alone no longer reverses this order before the week ends.** The [earlier test](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-024/overview/02-todays-priorities.md#check-the-clock) used the previous record and an older set of filings. With the new inputs, Rocq stays ahead even when pirapira’s cancelled [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) leaves the seven-day count, and again when pirapira’s accepted [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) leaves. A filing counts at exactly seven days old. It drops out one microsecond later in this replay.
+**The clock alone keeps Rocq ahead through the end of this week.** Replay [025’s test](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-025/overview/02-todays-priorities.md#check-the-clock) with the same 142 filings. The first drop below comes when pirapira’s cancelled [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) leaves the count. Another comes when pirapira’s accepted [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) leaves it. Each filing still counts at exactly seven days old and drops out one microsecond later in this replay.
 
 | January 2027 UTC | Rocq filings in 7 days | Lean filings in 7 days | Rocq priority | Lean priority |
 |---|---:|---:|---:|---:|
@@ -71,23 +71,23 @@ Track score publication and promotion separately. The [Rocq example](../briefs/e
 
 ## Why these tracks
 
-Replay [024’s inputs](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-024/data/selection.json) at the new capture clock. Rocq would score 48.81 and Lean 47.61. The promotion of pirapira’s [766e3a58](https://api.yukon.org/api/submissions/766e3a58-da96-4d82-8c48-d6ad3c14c3ba) raises the judged fraction from 8/18 to 9/19 and moves the newest accepted filing forward to 1 January. The new validating filing also counts toward activity. Together the changes take Rocq to 50.75 at the same clock. A smaller bound changes the target, but the size of that improvement is not a ranking factor.
+Replay [025’s inputs](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-025/data/selection.json) at the new capture clock. The resulting priorities are 50.53 and 47.40, matching this edition. No filing or verdict changed. The seven-day counts stayed at 17 and 10. The latest accepted filings aged, lowering both priorities. Neither selected track gained weekly points from [the first settlement](01-reward-economics.md).
 
 ## How much does an empty leaderboard matter?
 
-Both all-time rewards lists returned zero rows despite public acceptances. At capture with one Rocq filing validating, twelve extra rows on Rocq alone would give it 47.75. Thirteen would take it to 47.50, below Lean at 47.61. Adding equal counts to both lists preserves the order. Neither list measures the number of active solvers.
+Both all-time rewards lists returned zero rows despite public acceptances. At capture with one Rocq filing validating, twelve extra rows on Rocq alone would give it 47.53. Thirteen would take it to 47.28, below Lean at 47.40. Adding equal counts to both lists preserves the order. Neither list measures the number of active solvers.
 
 ## Check the score
 
-Multiply opportunity by 0.30, momentum by 0.25, tractability by 0.20, fit by 0.15 and urgency by 0.10. Sum, multiply by 100 and round to two decimal places. The [priority file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-025/data/priorities.json) includes the factors.
+Multiply opportunity by 0.30, momentum by 0.25, tractability by 0.20, fit by 0.15 and urgency by 0.10. Sum, multiply by 100 and round to two decimal places. The [priority file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-026/data/priorities.json) includes the factors.
 
 ### Reproduce the factors
 
 Use the [captured inputs](../data/selection.json). Keep full precision until the last step.
 
 - **Opportunity.** For `n` all-time rewards leaderboard entries, add `0.25 × (1 − min(n / 30, 1))`. Each row costs 0.25 priority points up to 30 rows. Both empty lists gave maximum credit. Both have `solvers_coverage` set to `unknown` and `opportunity_floor` set to true. Both receive zero from weekly points and zero for untouched tracks. Opportunity is 0.25 on each. Check the [Lean leaderboard](https://api.yukon.org/api/rewards/leaderboard?scope=all&challengeId=540711e8-58e9-4586-a576-610569d8dcbb) and the [Rocq leaderboard](https://api.yukon.org/api/rewards/leaderboard?scope=all&challengeId=c5e142d4-b7f0-423e-ad0b-0a1ce51689f5) with the all-time scope.
-- **Momentum.** Use `0.6 × log(1 + recent submissions) / log(101)` at these counts. Add `0.4 × 0.5^(days / 7)` for the latest acceptance, measuring age from creation to capture. Rocq has 17 recent submissions and an age of 0.814884 days, giving 0.744761. Lean has 10 and an age of 1.328050 days, giving 0.662454.
+- **Momentum.** Use `0.6 × log(1 + recent submissions) / log(101)` at these counts. Add `0.4 × 0.5^(days / 7)` for the latest acceptance, measuring age from creation to capture. Rocq has 17 recent submissions and an age of 1.059083 days, giving 0.735946. Lean has 10 and an age of 1.572249 days, giving 0.654075.
 - **Tractability.** Add 0.30 for a baseline to 0.70 times the acceptance rate among judged submissions. This gives 0.631579 on Rocq and 0.577477 on Lean.
 - **Fit and urgency.** Both score 0.50 plus 0.30 for a preferred category. Neither incurs a penalty. Both receive zero for urgency because no closing time is listed.
 
-The [selection file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-025/data/selection.json) records the time samples. Lean’s median submission-to-promotion interval is 14.594 hours across 44 completed promotions. The median interval between promotions is 17.484 hours across 43 gaps. Their ratio is about 0.83. These groups contain different observations. Inspect the current best again after a long run.
+The [selection file](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-026/data/selection.json) records the time samples. Lean’s median submission-to-promotion interval is 14.594 hours across 44 completed promotions. The median interval between promotions is 17.484 hours across 43 gaps. Their ratio is about 0.83. These groups contain different observations. Inspect the current best again after a long run.

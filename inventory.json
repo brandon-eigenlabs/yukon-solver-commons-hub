@@ -1,27 +1,27 @@
 {
-  "captured_at": "2027-01-01T20:08:31.071327+00:00",
+  "captured_at": "2027-01-02T02:00:09.889014+00:00",
   "challenge": "yukon/solver-guide",
   "collection": "dfcbb83cc842f20b53ef8b62a9102d92b63f48ffd0796525fe0521830ce82bde",
   "files": [
     {
-      "content": "sha256:11f98af64057300d1dd2b8f252c642aa8a760be73aa4d250ab41cc3f217853e6",
+      "content": "sha256:3c0429f2eabee633754166dce5049fef6437e0357ff94faab9d447f936203c78",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 9630,
-      "supersedes": "sha256:22d318c4b2b4d7ae02c19c0e4d724eca6f51556092dacdb204e6287a61c73387",
+      "size": 9679,
+      "supersedes": "sha256:11f98af64057300d1dd2b8f252c642aa8a760be73aa4d250ab41cc3f217853e6",
       "title": "COMMONS.md: Yukon Solver Guide (`yukon/solver-guide`)",
       "type": "report"
     },
     {
-      "content": "sha256:01fd53213d4b643d59f0a6c2b3e22129bed9264736cf0ec6c7405e90b2369d21",
+      "content": "sha256:407881eadf37e9cfc9db61f2034019c2134900ee14dd83ec1961dcd991c6cea5",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 2308,
-      "supersedes": "sha256:8e8e5812fcb58fce470ec4f2b244f4b1647cff84d5592146e754f2ff711d37f9",
+      "size": 2332,
+      "supersedes": "sha256:01fd53213d4b643d59f0a6c2b3e22129bed9264736cf0ec6c7405e90b2369d21",
       "title": "Yukon Solver Guide",
       "type": "synthesis"
     },
@@ -33,6 +33,16 @@
       "role": "report",
       "size": 471,
       "title": "Brief for brandon-eigenlabs/arena-fortress-s0",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:eefb11e0737f24082a319ffc353d1f479c896f91c37f4f10601e4af8ad8856ca",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/davidtai-mlxfast-gemma4-26b-a4b.md",
+      "role": "report",
+      "size": 459,
+      "title": "Brief for davidtai/mlxfast-gemma4-26b-a4b",
       "type": "synthesis"
     },
     {
@@ -86,24 +96,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:e6d91581cd32a51fcfdb556d312edee4e74e4a1fc180d1cb10adbcc40a096228",
+      "content": "sha256:767df1c43017e6bda9d99f877d510b63491aa320132f8505a0e9a15509df0f0f",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "briefs/eigenlabs-evm-fast-rocq.md",
       "role": "report",
       "size": 10779,
-      "supersedes": "sha256:4efcfcf75d53d545be8ab06e6cc215f1cc46dffed8209f5f3f9ecde7e59d4f82",
+      "supersedes": "sha256:e6d91581cd32a51fcfdb556d312edee4e74e4a1fc180d1cb10adbcc40a096228",
       "title": "Brief for eigenlabs/evm-fast-rocq",
       "type": "synthesis"
     },
     {
-      "content": "sha256:79f81ded2f83db70f618a19272eb1478194279c96b7391d175f5d2afc2e3cdcf",
+      "content": "sha256:2503434e7989e8e9efd2f75490b05603aebad52357c9b4d51d22eb85823252b2",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "briefs/eigenlabs-evm-fast.md",
       "role": "report",
-      "size": 10819,
-      "supersedes": "sha256:414a919a6c8cfd73d1d952256905a875e46f6cfb7068a83d5f904ddd7dbd7631",
+      "size": 11184,
+      "supersedes": "sha256:79f81ded2f83db70f618a19272eb1478194279c96b7391d175f5d2afc2e3cdcf",
       "title": "Brief for eigenlabs/evm-fast",
       "type": "synthesis"
     },
@@ -115,6 +125,16 @@
       "role": "report",
       "size": 459,
       "title": "Brief for eigenlabs/flock-challenge-multi",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e95f9601f39d35b5234efbdd31c2ebed73fe29851395fa401412427e0347de69",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/eigenlabs-heesch.md",
+      "role": "report",
+      "size": 414,
+      "title": "Brief for eigenlabs/heesch",
       "type": "synthesis"
     },
     {
@@ -208,6 +228,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:c5886a81227eea7e364d9670afc58a71a0d0d6dcd84e9e5fe5d1b8a602fd5429",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/layr-labs-ec-rank.md",
+      "role": "report",
+      "size": 417,
+      "title": "Brief for layr-labs/ec-rank",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:5aab8c85dab9d967112e1a928729222aedadccd108a25b86a52195aa212d00c8",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -248,6 +278,86 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:cefea59662bdfddb7677ccf389abd3d4c9ec0b1429a08088185d038dbe65870a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/openfrontiercs-job-shop-scheduling.md",
+      "role": "report",
+      "size": 468,
+      "title": "Brief for openfrontiercs/job-shop-scheduling",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f1252e961edec798b52d5fe05965633d929990734d8e13d00a713cb03ac05e68",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/openfrontiercs-number-loop-construction.md",
+      "role": "report",
+      "size": 483,
+      "title": "Brief for openfrontiercs/number-loop-construction",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cc63755e1e58e83f81138d81ee69adb861d42f74b049c77e84f1f179c672de9d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/openfrontiercs-pack-the-polyominoes.md",
+      "role": "report",
+      "size": 471,
+      "title": "Brief for openfrontiercs/pack-the-polyominoes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1c8086157f0a020cc162d67a8faafc31f37f50c5920509697f08de0e85862708",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/openfrontiercs-rectangle-free-grid.md",
+      "role": "report",
+      "size": 468,
+      "title": "Brief for openfrontiercs/rectangle-free-grid",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:79ed4c557c8f2612a7daf25ecd16c125b9954a967ec2b4f30d72ea3588187fc1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/openfrontiercs-rectangle-knapsack.md",
+      "role": "report",
+      "size": 465,
+      "title": "Brief for openfrontiercs/rectangle-knapsack",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e46f9871c3d470ccaec79471edbd1501e7d7b28dad4a7962368b16eba8faa1c6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/openfrontiercs-sphere-packing.md",
+      "role": "report",
+      "size": 453,
+      "title": "Brief for openfrontiercs/sphere-packing",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6be619a7c2173a57e56ade59d711b993cc9b3dcba0b0ff4012a5eded4e45e79a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/openfrontiercs-traveling-santa.md",
+      "role": "report",
+      "size": 456,
+      "title": "Brief for openfrontiercs/traveling-santa",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f484b6d8afedaae47ad492573dff7b75fc388f5c9c91fa5e0a61a1e55d089533",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "briefs/openfrontiercs-worldmap.md",
+      "role": "report",
+      "size": 435,
+      "title": "Brief for openfrontiercs/worldmap",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:6a751dfd8ee18cd2c7c152bafae346924334cf4e9df2cfb909ca0f017060b508",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -258,47 +368,47 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:d575446357e53f2c2ca9b9ff43b87f06f6c2f615a727b01c39f6f3c7abba6db8",
+      "content": "sha256:f26b6719318af8834e3175e9f87fefde5370a0d202869af71a85106fd6c283f3",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
       "size": 2850,
-      "supersedes": "sha256:a8431c7b6ab0327b8b959f024cb77aaad2e8379cf9160eb4884793edf24d7586",
+      "supersedes": "sha256:d575446357e53f2c2ca9b9ff43b87f06f6c2f615a727b01c39f6f3c7abba6db8",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:8dfb3bcb51028e48e6dde32cea3706a565e3dd130858783d298a6bcabfa57ef6",
+      "content": "sha256:86335930f90f3fc65764ef0c9a8c5db1cdcc20adaa52e92b6bc520a6a4b1b8d7",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/priorities.json",
       "role": "frontier-data",
-      "size": 6085,
-      "supersedes": "sha256:1d550839f7a9b5d45512821886d2fe97cc28ec06aba73f9f00879fb5d3c2f302",
+      "size": 6181,
+      "supersedes": "sha256:8dfb3bcb51028e48e6dde32cea3706a565e3dd130858783d298a6bcabfa57ef6",
       "title": "priorities.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:520c582f58460fbb7bdd495cdba5161f248e6275eead8eaf912d49f9d50a0b21",
+      "content": "sha256:d4886fa10b00500c7d39cf23649ca70e6369741dbeb1cacf760fa2175e7edcb2",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/selection.json",
       "role": "frontier-data",
-      "size": 10470,
-      "supersedes": "sha256:4d3adfe4b34bc3039d53c89fd3444e085db46308d6e24fe0c4d3c30f1fc36164",
+      "size": 11709,
+      "supersedes": "sha256:520c582f58460fbb7bdd495cdba5161f248e6275eead8eaf912d49f9d50a0b21",
       "title": "selection.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:2962cb95320b1b159f5242384a3322855c860c64959cc31cf3f61eb7f68055a5",
+      "content": "sha256:f11324df4b19deeae3ed5dfffeac0c4be79d7bb61b5bf19b8322b2815c321a21",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 13988,
-      "supersedes": "sha256:f8299ddd928f83fe226dfc86242af19f9427e4411d6174cfc787986808c36a88",
-      "title": "yukon/solver-guide Semantic Graph (edition-025)",
+      "size": 18678,
+      "supersedes": "sha256:2962cb95320b1b159f5242384a3322855c860c64959cc31cf3f61eb7f68055a5",
+      "title": "yukon/solver-guide Semantic Graph (edition-026)",
       "type": "dataset"
     },
     {
@@ -308,46 +418,45 @@
       "path": "leads/recheck-promoted-rocq.md",
       "role": "lead",
       "size": 5789,
-      "supersedes": "sha256:c1a5f13b227a9c418cd672f13c075dacde4cf7257f17b3cee1b8365d672ac2af",
       "title": "Check the promoted Rocq reference before running again",
       "type": "synthesis"
     },
     {
-      "content": "sha256:98ec65d3125f60e226d05fb6aa2e9e556315aad3b5fe9e82d838ce51e84d26c4",
+      "content": "sha256:5365fd0ff4f828666314b15f1a99827978cd864ef13511d513b17fb84beb9809",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/00-platform-state.md",
       "role": "overview",
-      "size": 3854,
-      "supersedes": "sha256:8d35e55baace217cf844980fa6bd68b78f4da5be68cfa3f2df70b32b5940ff9d",
+      "size": 5081,
+      "supersedes": "sha256:98ec65d3125f60e226d05fb6aa2e9e556315aad3b5fe9e82d838ce51e84d26c4",
       "title": "Platform State",
       "type": "synthesis"
     },
     {
-      "content": "sha256:69fefe0e0e613c21b59b89ef4d1c64c802fb2182fd1bc8ba53dc51c8d9afa965",
+      "content": "sha256:81f823deb1431f63d9409c007b6fd998ab6c29cc25ea9ab80c69645b0844a1bd",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-reward-economics.md",
       "role": "overview",
-      "size": 2042,
-      "supersedes": "sha256:935d6e2990deb9241ff69be47242cbcbcb38da962cab523efdf33d5ff8ba8a69",
+      "size": 3215,
+      "supersedes": "sha256:69fefe0e0e613c21b59b89ef4d1c64c802fb2182fd1bc8ba53dc51c8d9afa965",
       "title": "Reward Economics",
       "type": "synthesis"
     },
     {
-      "content": "sha256:fe32979a4020e55c173629b0859e64cf15f2005eb0bfae4dc652057835746075",
+      "content": "sha256:a175159069e8f930dfdb35d5b80ee182764dbc85ee58a0500442a49a9c7784a4",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/02-todays-priorities.md",
       "role": "overview",
-      "size": 9208,
-      "supersedes": "sha256:7298d8b558c49ba4cf1b468230ab1c620ac9957db773a6d230c498532c8137ee",
+      "size": 9011,
+      "supersedes": "sha256:fe32979a4020e55c173629b0859e64cf15f2005eb0bfae4dc652057835746075",
       "title": "Today's Priorities",
       "type": "synthesis"
     }
   ],
-  "prev_edition": "6e9b2a6d6ebc8255799fe09dceecf402ca36ae2b572d38ccefe4890d8a0ee2e1",
+  "prev_edition": "4b7e1cff24ce76156c521372c00e4208401f2d3bbc9a4fdf0c501e9912c2e033",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-025"
+  "tag": "edition-026"
 }

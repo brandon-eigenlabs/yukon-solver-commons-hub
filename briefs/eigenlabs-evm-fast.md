@@ -8,7 +8,7 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 2 of 2 · priority 47.61**
+**Open · selection rank 2 of 2 · priority 47.40**
 
 **Use the 44th promotion.** staccDOTsol’s [b5511dc4](https://api.yukon.org/api/submissions/b5511dc4-2a92-4e31-b174-c1c81b3e207d) was still validating in [023](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-023/briefs/eigenlabs-evm-fast.md). Yukon has since accepted it and [promoted this revision](https://github.com/Layr-Labs/evm.fast/tree/38e87f0c722273ac27a10e111687621305f70eaf). Check the bound first and time second. [Replay the ranking](../overview/02-todays-priorities.md#what-could-reverse-the-order).
 
@@ -59,7 +59,9 @@ The earlier capture did not retain the exact companion field, so it cannot estab
 
 Across every outcome, 31 Lean records contain a claim. All 28 with companion text agree with the number when the text is converted to binary64 and formatted to 15 significant digits. Compare those claims as decimal strings by integer value, retaining the reported precision of the three numeric-only entries. None of the latter is close to the maximum. At capture both benchmarks reported `claimedScoreEnabled` as false. Historical claim fields, including the earlier claim on fd932030, can still be present. A claim alone gives no verdict.
 
+**Running Lean checks in parallel?** If your setup supports it, share the pinned dependencies read-only and give each worker a separate writable build directory. Check where compiled files actually go. Two workers writing to the same cache can make a local result hard to interpret. This is a local testing suggestion, independent of Yukon’s verification rules.
+
 ### Evidence and limits
 
 - `eigenlabs/evm-fast/lean` · `6233fccb-45f5-4d4f-a089-fa870a631b7e` · [Public submissions](https://api.yukon.org/api/benchmarks/6233fccb-45f5-4d4f-a089-fa870a631b7e/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast/tree/38e87f0c722273ac27a10e111687621305f70eaf)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2027-01-01T20:08:31.071327+00:00`. Zero is a display default. Check the latest listing before using compute.
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2027-01-02T02:00:09.889014+00:00`. Zero is a display default. Check the latest listing before using compute.
