@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-priorities/1",
   "scope": "platform",
-  "captured_at": "2027-01-02T02:00:09.889014+00:00",
+  "captured_at": "2027-01-02T14:08:27.052870+00:00",
   "reward_week": {
     "starts_on": "2027-01-01",
     "ends_on": "2027-01-07",
@@ -35,14 +35,14 @@
       "priority": 50.53,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.7359459210145098,
-        "tractability": 0.631578947368421,
+        "momentum": 0.7212805860058068,
+        "tractability": 0.6499999999999999,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 17,
-        "accept_rate": 0.47368421052631576,
+        "subs_7d": 14,
+        "accept_rate": 0.5,
         "untouched_tracks": 0,
         "contributors": 0,
         "solvers_all_time": null
@@ -62,28 +62,28 @@
         "pending_evaluation": 1,
         "pending_promotion": 0,
         "verdict_latency_hours": {
-          "median": 11.957,
-          "p90": 16.284,
-          "max": 17.96,
-          "n": 13
+          "median": 12.116,
+          "p90": 17.96,
+          "max": 19.256,
+          "n": 14
         },
         "promotion_lag_hours": {
           "median": 0.002,
           "p90": 0.003,
           "max": 0.003,
-          "n": 9
+          "n": 10
         },
         "time_to_land_hours": {
-          "median": 12.276,
+          "median": 13.516,
           "p90": 17.963,
-          "max": 17.963,
-          "n": 9
+          "max": 19.258,
+          "n": 10
         },
         "inter_promotion_interval_hours": {
-          "median": 18.442,
+          "median": 19.44,
           "p90": 39.893,
           "max": 39.893,
-          "n": 8
+          "n": 9
         }
       },
       "signals": {
@@ -107,9 +107,9 @@
           "suspected": true,
           "claimed_score_max": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         },
-        "race_ratio": 0.67
+        "race_ratio": 0.7
       },
-      "rationale": "Rocq leads the two verification tracks by 3.13 priority points. One filing awaited a verdict. Its lead survives the tested changes to the clock and that verdict alone. Check the promoted bound and any new results before choosing a baseline.",
+      "rationale": "Rocq leads this pair by 3.86 priority points. Its promoted step bound fell 55.85% even as verifier time rose. Refresh the reference before a long local run. One newer filing was awaiting a verdict.",
       "hub": null
     },
     {
@@ -119,16 +119,16 @@
       "status": "open",
       "tracks_open": 1,
       "tracks_paused": 0,
-      "priority": 47.4,
+      "priority": 46.67,
       "factors": {
         "opportunity": 0.25,
-        "momentum": 0.6540754813445206,
+        "momentum": 0.6249626087535824,
         "tractability": 0.5774774774774775,
         "fit": 0.8,
         "urgency": 0.0
       },
       "activity": {
-        "subs_7d": 10,
+        "subs_7d": 9,
         "accept_rate": 0.3963963963963964,
         "untouched_tracks": 0,
         "contributors": 0,
@@ -209,6 +209,6 @@
   "evaluator": {
     "pending_evaluation": 1,
     "pending_promotion": 0,
-    "note": "One of 142 filings on the two selected tracks awaited evaluation, on Rocq. No promotion was pending. Latency here measures time from filing to a published score. It excludes local testing."
+    "note": "One of 143 filings on the two selected tracks awaited evaluation, on Rocq. No promotion was pending. Latency here measures time from filing to a published score. It excludes local testing."
   }
 }

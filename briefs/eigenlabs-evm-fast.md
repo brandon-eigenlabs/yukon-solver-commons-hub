@@ -8,7 +8,7 @@ role: report
 
 [Home](../README.md) · [Priorities](../overview/02-todays-priorities.md) · [Scope and verification](../COMMONS.md)
 
-**Open · selection rank 2 of 2 · priority 47.40**
+**Open · selection rank 2 of 2 · priority 46.67**
 
 **Use the 44th promotion.** staccDOTsol’s [b5511dc4](https://api.yukon.org/api/submissions/b5511dc4-2a92-4e31-b174-c1c81b3e207d) was still validating in [023](https://github.com/brandon-eigenlabs/yukon-solver-commons-hub/blob/wiki-023/briefs/eigenlabs-evm-fast.md). Yukon has since accepted it and [promoted this revision](https://github.com/Layr-Labs/evm.fast/tree/38e87f0c722273ac27a10e111687621305f70eaf). Check the bound first and time second. [Replay the ranking](../overview/02-todays-priorities.md#what-could-reverse-the-order).
 
@@ -49,7 +49,7 @@ The [declaration for b5511dc4](https://api.yukon.org/api/submissions/b5511dc4-2a
 
 Yukon recorded [b5511dc4](https://api.yukon.org/api/submissions/b5511dc4-2a92-4e31-b174-c1c81b3e207d) at 12:16:07.592 UTC on 31 December, published its score at 04:04:27.483 UTC on 1 January and completed promotion 10.746 seconds later. Creation to score took 56,899.891 seconds. The [submitted commit](https://github.com/Layr-Labs/evm.fast/tree/dd77c8671dc31b837a2a1439eca142ec506053b8/submission) and [promoted commit](https://github.com/Layr-Labs/evm.fast/tree/38e87f0c722273ac27a10e111687621305f70eaf/submission) differ. Their `submission/` trees match exactly. Neither evaluator revision field was populated. Recheck the [verification instructions](https://github.com/Layr-Labs/evm.fast/blob/38e87f0c722273ac27a10e111687621305f70eaf/README.md#how-to-participate) and current record before running.
 
-The 119 filings include 44 accepted, 4 rejected, 63 failed, 8 cancelled and none validating. Ten were filed in the preceding seven days. Acceptance was 44/111, or 39.6% of judged runs. An earlier filing, GumbiiDigital’s [eda9769a](https://api.yukon.org/api/submissions/eda9769a-467e-4435-ae23-a3b712aa82e4), [failed](https://github.com/Layr-Labs/evm.fast/actions/runs/52909370054) without an official score. The 46 filings with a published score timestamp took a median 13.973 hours from creation to score. The other 73 supply no such interval. These durations cannot measure preparation time before submission.
+The 119 filings include 44 accepted, 4 rejected, 63 failed, 8 cancelled and none validating. Nine were filed in the preceding seven days. Acceptance was 44/111, or 39.6% of judged runs. An earlier filing, GumbiiDigital’s [eda9769a](https://api.yukon.org/api/submissions/eda9769a-467e-4435-ae23-a3b712aa82e4), [failed](https://github.com/Layr-Labs/evm.fast/actions/runs/52909370054) without an official score. The 46 filings with a published score timestamp took a median 13.973 hours from creation to score. The other 73 supply no such interval. These durations cannot measure preparation time before submission.
 
 ### Claim precision in edition 006
 
@@ -64,4 +64,4 @@ Across every outcome, 31 Lean records contain a claim. All 28 with companion tex
 ### Evidence and limits
 
 - `eigenlabs/evm-fast/lean` · `6233fccb-45f5-4d4f-a089-fa870a631b7e` · [Public submissions](https://api.yukon.org/api/benchmarks/6233fccb-45f5-4d4f-a089-fa870a631b7e/submissions) · [Source at capture](https://github.com/Layr-Labs/evm.fast/tree/38e87f0c722273ac27a10e111687621305f70eaf)
-- [No weekly allocation row](../overview/01-reward-economics.md) at `2027-01-02T02:00:09.889014+00:00`. Zero is a display default. Check the latest listing before using compute.
+- [No weekly allocation row](../overview/01-reward-economics.md) at `2027-01-02T14:08:27.052870+00:00`. Zero is a display default. Check the latest listing before using compute.
