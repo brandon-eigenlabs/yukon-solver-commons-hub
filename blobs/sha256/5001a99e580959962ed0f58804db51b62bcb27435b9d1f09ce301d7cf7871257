@@ -1,0 +1,214 @@
+{
+  "schema": "yukon-commons-priorities/1",
+  "scope": "platform",
+  "captured_at": "2027-01-02T14:08:27.052870+00:00",
+  "reward_week": {
+    "starts_on": "2027-01-01",
+    "ends_on": "2027-01-07",
+    "policy": "daily-lifetime:1",
+    "status": "provisional",
+    "settled_days": [
+      "2027-01-01"
+    ],
+    "point_pool": "70000",
+    "allocated_points": "10000",
+    "unallocated_points": "60000"
+  },
+  "method": {
+    "weights": {
+      "opportunity": 0.3,
+      "momentum": 0.25,
+      "tractability": 0.2,
+      "fit": 0.15,
+      "urgency": 0.1
+    },
+    "reward_model": "One day has settled in a provisional week. Three of seven active tracks have positive points and four have explicit zeros. Eleven more rows have zero points on closed tracks. Neither selected track appears in either list. Its displayed zero is a default."
+  },
+  "ranked": [
+    {
+      "rank": 1,
+      "challenge": "eigenlabs/evm-fast-rocq",
+      "title": "eigenlabs/evm-fast-rocq",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 50.53,
+      "factors": {
+        "opportunity": 0.25,
+        "momentum": 0.7212805860058068,
+        "tractability": 0.6499999999999999,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 14,
+        "accept_rate": 0.5,
+        "untouched_tracks": 0,
+        "contributors": 0,
+        "solvers_all_time": null
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "rocq"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 1,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 12.116,
+          "p90": 17.96,
+          "max": 19.256,
+          "n": 14
+        },
+        "promotion_lag_hours": {
+          "median": 0.002,
+          "p90": 0.003,
+          "max": 0.003,
+          "n": 10
+        },
+        "time_to_land_hours": {
+          "median": 13.516,
+          "p90": 17.963,
+          "max": 19.258,
+          "n": 10
+        },
+        "inter_promotion_interval_hours": {
+          "median": 19.44,
+          "p90": 39.893,
+          "max": 39.893,
+          "n": 9
+        }
+      },
+      "signals": {
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "lean",
+            "rocq"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "race_ratio": 0.7
+      },
+      "rationale": "Rocq leads this pair by 3.86 priority points. Its promoted step bound fell 55.85% even as verifier time rose. Refresh the reference before a long local run. One newer filing was awaiting a verdict.",
+      "hub": null
+    },
+    {
+      "rank": 2,
+      "challenge": "eigenlabs/evm-fast",
+      "title": "eigenlabs/evm-fast",
+      "status": "open",
+      "tracks_open": 1,
+      "tracks_paused": 0,
+      "priority": 46.67,
+      "factors": {
+        "opportunity": 0.25,
+        "momentum": 0.6249626087535824,
+        "tractability": 0.5774774774774775,
+        "fit": 0.8,
+        "urgency": 0.0
+      },
+      "activity": {
+        "subs_7d": 9,
+        "accept_rate": 0.3963963963963964,
+        "untouched_tracks": 0,
+        "contributors": 0,
+        "solvers_all_time": null
+      },
+      "reward": {
+        "weekly_points": "0",
+        "share": "0.000000",
+        "e_over_d": "0.000000"
+      },
+      "capability": {
+        "gpu_required": false,
+        "categories": [
+          "lean"
+        ]
+      },
+      "evaluator": {
+        "pending_evaluation": 0,
+        "pending_promotion": 0,
+        "verdict_latency_hours": {
+          "median": 13.973,
+          "p90": 18.856,
+          "max": 19.726,
+          "n": 46
+        },
+        "promotion_lag_hours": {
+          "median": 0.003,
+          "p90": 0.006,
+          "max": 4.606,
+          "n": 44
+        },
+        "time_to_land_hours": {
+          "median": 14.594,
+          "p90": 18.859,
+          "max": 19.727,
+          "n": 44
+        },
+        "inter_promotion_interval_hours": {
+          "median": 17.484,
+          "p90": 58.594,
+          "max": 124.181,
+          "n": 43
+        }
+      },
+      "signals": {
+        "solvers_coverage": "unknown",
+        "opportunity_floor": true,
+        "momentum_saturated": false,
+        "fit_profile": {
+          "profile": "custom",
+          "prefer_categories": [
+            "lean",
+            "rocq"
+          ],
+          "avoid_keywords": [
+            "cuda",
+            "gpu",
+            "h100",
+            "h200"
+          ]
+        },
+        "score_encoding": {
+          "suspected": true,
+          "claimed_score_max": "6044973859651345882703573206782223293732725929736841959225910481421561042065981494430298751748259825628032400704160420"
+        },
+        "race_ratio": 0.83
+      },
+      "rationale": "The Lean target held. Neither track has an allocation row after the first day settled. Compare exact bounds before looking at equal-bound times.",
+      "hub": null
+    }
+  ],
+  "not_accepting": [],
+  "coordination_signals": {
+    "crowded": [],
+    "under_served": [],
+    "untouched_total": 0
+  },
+  "evaluator": {
+    "pending_evaluation": 1,
+    "pending_promotion": 0,
+    "note": "One of 143 filings on the two selected tracks awaited evaluation, on Rocq. No promotion was pending. Latency here measures time from filing to a published score. It excludes local testing."
+  }
+}
